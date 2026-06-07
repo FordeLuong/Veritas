@@ -17,9 +17,19 @@ const allowedOrigins: string[] = [
   "https://dogdexx.vercel.app",
 ];
 
-if (process.env.FRONTEND_URL) allowedOrigins.push(process.env.FRONTEND_URL);
+if (process.env.FRONTEND_URL) {
+  allowedOrigins.push(
+    ...process.env.FRONTEND_URL.split(',')
+      .map((origin) => origin.trim())
+      .filter(Boolean)
+  );
+}
 if (process.env.BACKEND_URL) allowedOrigins.push(process.env.BACKEND_URL);
 if (process.env.RENDER_EXTERNAL_URL) allowedOrigins.push(process.env.RENDER_EXTERNAL_URL);
+
+const allowedOriginPatterns = [
+  /^https:\/\/veritas(-[a-z0-9-]+)?\.vercel\.app$/,
+];
 
 const exposedHeaders = [
   'X-User-Tokens-Limit',
@@ -34,7 +44,7 @@ export const corsMiddleware = cors({
       callback(null, true);
       return;
     }
-    if (allowedOrigins.includes(origin)) {
+    if (allowedOrigins.includes(origin) || allowedOriginPatterns.some((pattern) => pattern.test(origin))) {
       callback(null, true);
     } else {
       logger.error(`[CORS] Rejected origin: ${origin}`);
