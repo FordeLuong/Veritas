@@ -1,0 +1,582 @@
+{
+  "status": "success",
+  "document_type": "CADASTRAL",
+  "type_confidence": 1.0,
+  "extracted_data": {
+    "thong_tin_gcn": {
+      "so_phat_hanh": "DB 308224",
+      "so_vao_so_cap": null,
+      "ngay_ky_cap": null,
+      "co_quan_cap": "UỶ BAN NHÂN DÂN HUYỆN"
+    },
+    "chu_so_huu": [
+      {
+        "ho_ten": "BÙI VĂ\" HÂN",
+        "nam_sinh": 1960,
+        "cmnd_so": "100190855",
+        "dia_chi_thuong_tru": "Thôn Sán Xế Nam; xã Đông Ngũ, huyện Tiên Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_goc": "Thôn Sán Xế Nam; xã Đông Ngũ, huyện Tiên Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_moi": "Thôn Sán Xế Nam; xã Đông Ngũ, huyện Tiên Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_normalized": false
+      },
+      {
+        "ho_ten": "BÙI THỊ NHẬT",
+        "nam_sinh": 1960,
+        "cmnd_so": "100299289",
+        "dia_chi_thuong_tru": "Thôn Sán Xế Nam; xã Đông Ngũ, huyện Tiên Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_goc": "Thôn Sán Xế Nam; xã Đông Ngũ, huyện Tiên Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_moi": "Thôn Sán Xế Nam; xã Đông Ngũ, huyện Tiên Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_normalized": false
+      }
+    ],
+    "thua_dat": {
+      "thua_dat_so": "167",
+      "to_ban_do_so": "167",
+      "dia_chi": "Thôn Sán Xế Nam, xã Đông Ngũ, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dia_chi_goc": "Thôn Sán Xế Nam, xã Đông Ngũ, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dia_chi_moi": "Thôn Sán Xế Nam, xã Đông Ngũ, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dien_tich_phap_ly": "1448,8 m2",
+      "dien_tich_do_dac_moi": null,
+      "hinh_thuc_su_dung": "Riêng: 400,0 m2 Đất ở tại nông thôn; 1048,8 m2 Đất trồng cây lâu năm; chung: Không",
+      "chi_tiet_su_dung": [
+        {
+          "muc_dich": "Đất ở tại nông thôn",
+          "dien_tich": "400,0 m2",
+          "thoi_han": "Lâu dài"
+        },
+        {
+          "muc_dich": "Đất trồng cây lâu năm",
+          "dien_tich": "1048,8 m2",
+          "thoi_han": "Đât ở nông thôn: Lâu dài; Đất trồng cây lâu năm trong giới HLE thôn trồng trồng Nhà"
+        }
+      ],
+      "nguon_goc": "= dụng: Công nhận QSDĐ như giao đẩt không thu tiền dụng đât",
+      "wgs84_pos": {
+        "lat": 21.31235421,
+        "lng": 107.47243251,
+        "diem": "10",
+        "google_maps_url": "https://www.google.com/maps?q=21.31235421,107.47243251"
+      }
+    },
+    "debug_field_trace": {
+      "thua_dat.to_ban_do_so": {
+        "raw_ocr": {
+          "raw_section_ii_candidate": "167"
+        },
+        "section_ii_crop": {
+          "regex_candidate": null
+        },
+        "post_process": {
+          "final": "167"
+        },
+        "issue_phase": "ok"
+      },
+      "thua_dat.dia_chi": {
+        "raw_ocr": {
+          "raw_section_ii_regex": "Thôn Sán Xế Nam, xã Đông Ngũ, huyện Tiên Yên, tỉnh Quảng Ninh. Diện tích: 1448,8 m2 (Bằng chữ: Mộ nghìn bôn trăm bôn mươi tám phây mét vuôl d) Hình thức sử dụng: Sử dụng riêng Mục đích dùng: Đất ở tại nông thôn: 400,0 m2; Đất cây lâu năm: 1...",
+          "raw_section_ii_text_preview": "[RAW_SECTION_II]\nIL. Thửa đất, nhà ở và"
+        },
+        "section_ii_crop": {
+          "section_ii_crop_preview": null,
+          "rejected_section_ii_preview": "Thửa đất số 167, địa chỉ Thôn Sán Xế Nam, xã Đông Ngũ, huyện Tiên Yên, tỉnh Quảng Ninh. Diện tích: 1448,8 m² (Bằng chữ: Mộ nghìn bôn trăm bôn mươi tám phây mét vuôl d) Hình thức sử dụng: Sử dụng riêng Mục đích dùng: Đất ở tại nông thôn: 400...",
+          "parcel_regex_candidate": "Thôn Sán Xế Nam, Đông Ngũ, huyện Tiên Yên, tỉnh Quảng Ninh",
+          "merged_candidate": "Thôn Sán Xế Nam, xã Đông Ngũ, huyện Tiên Yên, tỉnh Quảng Ninh"
+        },
+        "post_process": {
+          "dia_chi_goc": "Thôn Sán Xế Nam, xã Đông Ngũ, huyện Tiên Yên, tỉnh Quảng Ninh",
+          "dia_chi_moi": "Thôn Sán Xế Nam, xã Đông Ngũ, huyện Tiên Yên, tỉnh Quảng Ninh",
+          "final": "Thôn Sán Xế Nam, xã Đông Ngũ, huyện Tiên Yên, tỉnh Quảng Ninh"
+        },
+        "issue_phase": "ok"
+      },
+      "thua_dat.dien_tich_phap_ly": {
+        "raw_ocr": {
+          "raw_section_ii_regex": "1448,8 m2",
+          "raw_section_ii_text_preview": "[RAW_SECTION_II]\nIL. Thửa đất, nhà ở và"
+        },
+        "section_ii_crop": {
+          "section_ii_crop_preview": null,
+          "regex_candidate": "1448,8 m2",
+          "chi_tiet_area_candidates": [
+            "400,0 m2",
+            "1048,8 m2"
+          ]
+        },
+        "post_process": {
+          "sum_from_chi_tiet": "1448,8 m2",
+          "final": "1448,8 m2"
+        },
+        "issue_phase": "ok"
+      },
+      "thua_dat.hinh_thuc_su_dung": {
+        "raw_ocr": {
+          "raw_section_ii_regex": "Riêng: 400,0 m2 Đất ở tại nông thôn; 1048,8 m2 Đất trồng cây lâu năm; chung: Không",
+          "raw_section_ii_text_preview": "[RAW_SECTION_II]\nIL. Thửa đất, nhà ở và"
+        },
+        "section_ii_crop": {
+          "section_ii_crop_preview": null,
+          "regex_candidate": "Sử dụng Riêng"
+        },
+        "post_process": {
+          "normalized": "Riêng: 400,0 m2 Đất ở tại nông thôn; 1048,8 m2 Đất trồng cây lâu năm; chung: Không",
+          "final": "Riêng: 400,0 m2 Đất ở tại nông thôn; 1048,8 m2 Đất trồng cây lâu năm; chung: Không"
+        },
+        "issue_phase": "ok"
+      },
+      "thua_dat.chi_tiet_su_dung[0].muc_dich": {
+        "raw_ocr": {
+          "raw_section_ii_regex": "Đất ở tại nông thôn",
+          "raw_section_ii_text_preview": "[RAW_SECTION_II]\nIL. Thửa đất, nhà ở và"
+        },
+        "section_ii_crop": {
+          "section_ii_crop_preview": null,
+          "u_type_candidate": "Đất ở tại nông thôn: 400,0 m2; Đất trồng cây lâu năm: 1048,8 m2",
+          "split_parser_details": [
+            {
+              "muc_dich": "Đất trồng",
+              "dien_tich": "400,0 m2",
+              "thoi_han": "Lâu dài"
+            }
+          ],
+          "first_detail_candidate": "Đất ở tại nông thôn"
+        },
+        "post_process": {
+          "selection_reason": "legacy_parser",
+          "final_primary_purpose": "Đất ở tại nông thôn",
+          "final_details": [
+            {
+              "muc_dich": "Đất ở tại nông thôn",
+              "dien_tich": "400,0 m2",
+              "thoi_han": "Lâu dài"
+            },
+            {
+              "muc_dich": "Đất trồng cây lâu năm",
+              "dien_tich": "1048,8 m2",
+              "thoi_han": "Đât ở nông thôn: Lâu dài; Đất trồng cây lâu năm trong giới HLE thôn trồng trồng Nhà"
+            }
+          ]
+        },
+        "issue_phase": "ok"
+      },
+      "thua_dat.chi_tiet_su_dung[0].dien_tich": {
+        "raw_ocr": {
+          "raw_section_ii_legal_area": "1448,8 m2",
+          "raw_section_ii_detail_areas": [
+            "400,0 m2",
+            "1048,8 m2"
+          ]
+        },
+        "section_ii_crop": {
+          "legal_area_candidate": "1448,8 m2",
+          "first_detail_area_candidate": "400,0 m2"
+        },
+        "post_process": {
+          "single_purpose_area_inferred": false,
+          "final": "400,0 m2"
+        },
+        "issue_phase": "ok"
+      },
+      "thua_dat.nguon_goc": {
+        "raw_ocr": {
+          "raw_section_ii_candidate": "Công nhận QSDĐ như giao đẩt không thu tiền dụng đât"
+        },
+        "section_ii_crop": {
+          "vlm_label_raw": "= dụng: Công nhận QSDĐ như giao đẩt không thu tiền dụng đât",
+          "vlm_label_candidate": "= dụng: Công nhận QSDĐ như giao đẩt không thu tiền dụng đât",
+          "vlm_label_reject_reason": null,
+          "vlm_after_term_raw": null,
+          "vlm_after_term_candidate": null,
+          "vlm_after_term_reject_reason": "missing",
+          "regex_candidate": "= dụng: Công nhận QSDĐ như giao đẩt không thu tiền dụng đât"
+        },
+        "post_process": {
+          "selection_reason": "section_ii_vlm_labeled_origin",
+          "final": "= dụng: Công nhận QSDĐ như giao đẩt không thu tiền dụng đât"
+        },
+        "issue_phase": "ok"
+      },
+      "nha_o.cap_hang": {
+        "section_ii_crop": {
+          "house_empty_marker": true,
+          "grade_candidate": null
+        },
+        "post_process": {
+          "final": null
+        },
+        "issue_phase": "empty_house_section"
+      }
+    },
+    "nha_o": {
+      "loai_nha": "-/-",
+      "dia_chi": null,
+      "dia_chi_goc": null,
+      "dia_chi_moi": null,
+      "dien_tich_xay_dung_cu": null,
+      "dien_tich_san_cu": null,
+      "dien_tich_xay_dung_moi": null,
+      "dien_tich_san_moi": null,
+      "cap_hang": null,
+      "hinh_thuc_so_huu": null
+    },
+    "bang_toa_do_goc_ranh": {
+      "he_toa_do": "VN-2000",
+      "diem_chi_tiet": [
+        {
+          "diem": "1",
+          "x": "2357478.870",
+          "y": "471215.990",
+          "canh": "6.28",
+          "canh_source": "ocr",
+          "wgs84": {
+            "lat": 21.31261498,
+            "lng": 107.47254316
+          },
+          "google_maps_url": "https://www.google.com/maps?q=21.31261498,107.47254316"
+        },
+        {
+          "diem": "2",
+          "x": "2357475.730",
+          "y": "471221.430",
+          "canh": "6.31",
+          "canh_source": "ocr",
+          "wgs84": {
+            "lat": 21.31258671,
+            "lng": 107.47259565
+          },
+          "google_maps_url": "https://www.google.com/maps?q=21.31258671,107.47259565"
+        },
+        {
+          "diem": "3",
+          "x": "2357472.630",
+          "y": "471226.930",
+          "canh": "15.92",
+          "canh_source": "ocr",
+          "wgs84": {
+            "lat": 21.31255879,
+            "lng": 107.47264872
+          },
+          "google_maps_url": "https://www.google.com/maps?q=21.31255879,107.47264872"
+        },
+        {
+          "diem": "4",
+          "x": "2357466.110",
+          "y": "471241.450",
+          "canh": "15.02",
+          "canh_source": "ocr",
+          "wgs84": {
+            "lat": 21.31250013,
+            "lng": 107.47278879
+          },
+          "google_maps_url": "https://www.google.com/maps?q=21.31250013,107.47278879"
+        },
+        {
+          "diem": "5",
+          "x": "2357461.330",
+          "y": "471255.690",
+          "canh": "45.58",
+          "canh_source": "ocr",
+          "wgs84": {
+            "lat": 21.31245718,
+            "lng": 107.47292614
+          },
+          "google_maps_url": "https://www.google.com/maps?q=21.31245718,107.47292614"
+        },
+        {
+          "diem": "6",
+          "x": "2357424.580",
+          "y": "471228.730",
+          "canh": "16.07",
+          "canh_source": "ocr",
+          "wgs84": {
+            "lat": 21.31212481,
+            "lng": 107.47266689
+          },
+          "google_maps_url": "https://www.google.com/maps?q=21.31212481,107.47266689"
+        },
+        {
+          "diem": "7",
+          "x": "2357435.000",
+          "y": "471216.500",
+          "canh": "1.84",
+          "canh_source": "ocr",
+          "wgs84": {
+            "lat": 21.31221873,
+            "lng": 107.47254882
+          },
+          "google_maps_url": "https://www.google.com/maps?q=21.31221873,107.47254882"
+        },
+        {
+          "diem": "8",
+          "x": "2357436.650",
+          "y": "471215.690",
+          "canh": "15.79",
+          "canh_source": "ocr",
+          "wgs84": {
+            "lat": 21.31223362,
+            "lng": 107.47254099
+          },
+          "google_maps_url": "https://www.google.com/maps?q=21.31223362,107.47254099"
+        },
+        {
+          "diem": "9",
+          "x": "2357448.780",
+          "y": "471205.580",
+          "canh": "1.67",
+          "canh_source": "ocr",
+          "wgs84": {
+            "lat": 21.31234303,
+            "lng": 107.47244333
+          },
+          "google_maps_url": "https://www.google.com/maps?q=21.31234303,107.47244333"
+        },
+        {
+          "diem": "10",
+          "x": "2357450.020",
+          "y": "471204.460",
+          "canh": "2.26",
+          "canh_source": "ocr",
+          "wgs84": {
+            "lat": 21.31235421,
+            "lng": 107.47243251
+          },
+          "google_maps_url": "https://www.google.com/maps?q=21.31235421,107.47243251"
+        }
+      ],
+      "wgs84_center": {
+        "lat": 21.31261498,
+        "lng": 107.47254316,
+        "diem": "1",
+        "google_maps_url": "https://www.google.com/maps?q=21.31261498,107.47254316"
+      },
+      "google_maps_url": "https://www.google.com/maps?q=21.31261498,107.47254316",
+      "he_toa_do_wgs84": "WGS84",
+      "diem_chi_tiet_wgs84": [
+        {
+          "diem": "1",
+          "lat": "21.31261498",
+          "lng": "107.47254316",
+          "google_maps_url": "https://www.google.com/maps?q=21.31261498,107.47254316"
+        },
+        {
+          "diem": "2",
+          "lat": "21.31258671",
+          "lng": "107.47259565",
+          "google_maps_url": "https://www.google.com/maps?q=21.31258671,107.47259565"
+        },
+        {
+          "diem": "3",
+          "lat": "21.31255879",
+          "lng": "107.47264872",
+          "google_maps_url": "https://www.google.com/maps?q=21.31255879,107.47264872"
+        },
+        {
+          "diem": "4",
+          "lat": "21.31250013",
+          "lng": "107.47278879",
+          "google_maps_url": "https://www.google.com/maps?q=21.31250013,107.47278879"
+        },
+        {
+          "diem": "5",
+          "lat": "21.31245718",
+          "lng": "107.47292614",
+          "google_maps_url": "https://www.google.com/maps?q=21.31245718,107.47292614"
+        },
+        {
+          "diem": "6",
+          "lat": "21.31212481",
+          "lng": "107.47266689",
+          "google_maps_url": "https://www.google.com/maps?q=21.31212481,107.47266689"
+        },
+        {
+          "diem": "7",
+          "lat": "21.31221873",
+          "lng": "107.47254882",
+          "google_maps_url": "https://www.google.com/maps?q=21.31221873,107.47254882"
+        },
+        {
+          "diem": "8",
+          "lat": "21.31223362",
+          "lng": "107.47254099",
+          "google_maps_url": "https://www.google.com/maps?q=21.31223362,107.47254099"
+        },
+        {
+          "diem": "9",
+          "lat": "21.31234303",
+          "lng": "107.47244333",
+          "google_maps_url": "https://www.google.com/maps?q=21.31234303,107.47244333"
+        },
+        {
+          "diem": "10",
+          "lat": "21.31235421",
+          "lng": "107.47243251",
+          "google_maps_url": "https://www.google.com/maps?q=21.31235421,107.47243251"
+        }
+      ]
+    },
+    "lich_su_bien_dong": [],
+    "consultation_summary": "Sổ đỏ số DB 308224. Chủ sở hữu: BÙI VĂ\" HÂN & BÙI THỊ NHẬT. Thửa 167, diện tích 1448,8 m2. Tình trạng: Cleared. Biến động gần nhất: Không có...",
+    "mortgage_status": "None"
+  },
+  "vector_point_ids": [
+    "595c4acf-f4d6-47dc-8d72-50c288768bf2"
+  ],
+  "processing_time": 228.69807999999998,
+  "latency_breakdown_ms": {
+    "preprocessing": 13204.33,
+    "classification": 0.0,
+    "ocr_engine": 204088.1,
+    "refinement": 0.0,
+    "field_extraction": 9080.02,
+    "ai_fallback": 0.0,
+    "ocr_detail": {
+      "crops": [
+        {
+          "cluster_index": 0,
+          "section": "raw",
+          "vlm_calls": 0,
+          "status": "skipped_not_required",
+          "elapsed_ms": 0.0
+        },
+        {
+          "cluster_index": 1,
+          "section": "HEADER",
+          "vlm_calls": 0,
+          "status": "skipped_not_required",
+          "elapsed_ms": 0.0
+        },
+        {
+          "cluster_index": 2,
+          "section": "HEADER",
+          "vlm_calls": 0,
+          "status": "skipped_not_required",
+          "elapsed_ms": 0.0
+        },
+        {
+          "cluster_index": 3,
+          "section": "raw",
+          "vlm_calls": 0,
+          "status": "skipped_not_required",
+          "elapsed_ms": 0.0
+        },
+        {
+          "cluster_index": 4,
+          "section": "SECTION_I",
+          "vlm_calls": 1,
+          "status": "refined",
+          "elapsed_ms": 17429.58
+        },
+        {
+          "cluster_index": 5,
+          "section": "raw",
+          "vlm_calls": 0,
+          "status": "skipped_not_required",
+          "elapsed_ms": 0.0
+        },
+        {
+          "cluster_index": 6,
+          "section": "SECTION_II",
+          "vlm_calls": 2,
+          "status": "rejected:MISSING: g) Nguồn gốc sử dụng label",
+          "elapsed_ms": 46879.94
+        },
+        {
+          "cluster_index": 7,
+          "section": "SIGNATORY",
+          "vlm_calls": 1,
+          "status": "refined",
+          "elapsed_ms": 6873.83
+        },
+        {
+          "cluster_index": 8,
+          "section": "COORD_TABLE",
+          "vlm_calls": 0,
+          "status": "easyocr_table",
+          "elapsed_ms": 14547.21
+        },
+        {
+          "cluster_index": 9,
+          "section": "HEADER",
+          "vlm_calls": 0,
+          "status": "skipped_not_required",
+          "elapsed_ms": 0.0
+        },
+        {
+          "cluster_index": 10,
+          "section": "SECTION_IV",
+          "vlm_calls": 1,
+          "status": "refined",
+          "elapsed_ms": 5067.61
+        },
+        {
+          "cluster_index": 11,
+          "section": "raw",
+          "vlm_calls": 0,
+          "status": "skipped_not_required",
+          "elapsed_ms": 0.0
+        }
+      ],
+      "vlm_calls": [
+        {
+          "phase": "crop_refine",
+          "cluster_index": 4,
+          "section": "SECTION_I",
+          "crop_part": 0,
+          "max_num": 3,
+          "elapsed_ms": 17394.29,
+          "status": "ok"
+        },
+        {
+          "phase": "crop_refine",
+          "cluster_index": 6,
+          "section": "SECTION_II",
+          "crop_part": 0,
+          "max_num": 3,
+          "elapsed_ms": 22433.7,
+          "status": "ok"
+        },
+        {
+          "phase": "crop_refine",
+          "cluster_index": 6,
+          "section": "SECTION_II",
+          "crop_part": 1,
+          "max_num": 3,
+          "elapsed_ms": 24337.48,
+          "status": "ok"
+        },
+        {
+          "phase": "crop_refine",
+          "cluster_index": 7,
+          "section": "SIGNATORY",
+          "crop_part": 0,
+          "max_num": 3,
+          "elapsed_ms": 6848.53,
+          "status": "ok"
+        },
+        {
+          "phase": "crop_refine",
+          "cluster_index": 10,
+          "section": "SECTION_IV",
+          "crop_part": 0,
+          "max_num": 1,
+          "elapsed_ms": 4997.45,
+          "status": "ok"
+        },
+        {
+          "phase": "json_pass",
+          "cluster_index": null,
+          "section": "FULL_IMAGE",
+          "crop_part": null,
+          "max_num": 4,
+          "elapsed_ms": 105351.78,
+          "status": "ok"
+        }
+      ],
+      "vlm_call_total": 181363.23,
+      "skipped_cadastral_sections": [
+        "HEADER",
+        "raw"
+      ]
+    },
+    "total": 228698.08
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "sample_id": "CN_699_700_TN",
+  "source_file": "CN-699-700_TN.pdf",
+  "document_type": "CADASTRAL",
+  "label_status": "manual_checked_draft",
+  "label_source": "user_supplied_ocr_text",
+  "quality_tags": [
+    "has_diagram_edges",
+    "change_history",
+    "mortgage_history",
+    "noisy_ocr_history"
+  ],
+  "ground_truth": {
+    "thong_tin_gcn": {
+      "so_phat_hanh": "CH 486853",
+      "so_vao_so_cap": "CH-00481",
+      "ngay_ky_cap": "22/05/2017",
+      "co_quan_cap": "ỦY BAN NHÂN DÂN HUYỆN TIÊN YÊN"
+    },
+    "chu_so_huu": [
+      {
+        "ho_ten": "TRẦN XUÂN HẠNH",
+        "nam_sinh": "1981",
+        "cmnd_so": "215143781",
+        "dia_chi_thuong_tru": "Phường Ngõ Mây, thành phố Quy Nhơn, tỉnh Bình Định"
+      }
+    ],
+    "thua_dat": {
+      "thua_dat_so": "109",
+      "to_ban_do_so": "71",
+      "dia_chi": "Phố Đông Tiến I, thị trấn Tiên Yên, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dien_tich_phap_ly": "301,3 m2",
+      "dien_tich_do_dac_moi": null,
+      "hinh_thuc_su_dung": "Riêng: 301,3 m2 đất; chung: không m2",
+      "chi_tiet_su_dung": [
+        {
+          "muc_dich": "Đất ở tại đô thị",
+          "dien_tich": "301,3 m2",
+          "thoi_han": "Lâu dài"
+        }
+      ],
+      "nguon_goc": "Công nhận QSDĐ như giao đất có thu tiền sử dụng đất"
+    },
+    "nha_o": {
+      "loai_nha": "Nhà ở riêng lẻ thứ nhất; Nhà ở riêng lẻ thứ hai",
+      "dia_chi": null,
+      "dien_tich_xay_dung_cu": "47,8 m2",
+      "dien_tich_san_cu": "132,6 m2",
+      "dien_tich_xay_dung_moi": "74 m2",
+      "dien_tich_san_moi": "226,9 m2",
+      "cap_hang": "Cấp III, 03 tầng; Cấp III, 02 tầng",
+      "hinh_thuc_so_huu": "Riêng"
+    },
+    "bang_toa_do_goc_ranh": {
+      "he_toa_do": null,
+      "diem_chi_tiet": [
+        {
+          "diem": "1",
+          "x": null,
+          "y": null,
+          "canh": "1.37"
+        },
+        {
+          "diem": "2",
+          "x": null,
+          "y": null,
+          "canh": "15.29"
+        },
+        {
+          "diem": "3",
+          "x": null,
+          "y": null,
+          "canh": "5.33"
+        },
+        {
+          "diem": "4",
+          "x": null,
+          "y": null,
+          "canh": "0.29"
+        },
+        {
+          "diem": "5",
+          "x": null,
+          "y": null,
+          "canh": "5.05"
+        },
+        {
+          "diem": "6",
+          "x": null,
+          "y": null,
+          "canh": "10.89"
+        },
+        {
+          "diem": "7",
+          "x": null,
+          "y": null,
+          "canh": "9.28"
+        },
+        {
+          "diem": "8",
+          "x": null,
+          "y": null,
+          "canh": "17.13"
+        },
+        {
+          "diem": "9",
+          "x": null,
+          "y": null,
+          "canh": "1.47"
+        },
+        {
+          "diem": "10",
+          "x": null,
+          "y": null,
+          "canh": "4.35"
+        },
+        {
+          "diem": "11",
+          "x": null,
+          "y": null,
+          "canh": "6.70"
+        }
+      ]
+    },
+    "lich_su_bien_dong": [
+      {
+        "ngay_ky": "20/06/2017",
+        "noi_dung": "Ông Nguyễn Quốc Việt, bà Đào Xuân Hạnh thế chấp QSDĐ đất và nhà ở tại Ngân hàng Vietcombank theo hợp đồng thế chấp QSDĐ đất và nhà ở số 030/2017/TB/1880 ký ngày 19/06/2017. Xác nhận: GIÁM ĐỐC Lương Ngọc Chanh."
+      },
+      {
+        "ngay_ky": "25/08/2017",
+        "noi_dung": "Xác thực hợp ngày 20/06/2017 tại Ngân hàng Vietcombank - CN Nông Cư - PPT Tiên Yên. Xác nhận: GIÁM ĐỐC Lương Ngọc Chanh."
+      },
+      {
+        "ngay_ky": "25/08/2017",
+        "noi_dung": "Theo OCR đầu văn bản: Chú Nguyễn Quang Lập, bà Nguyễn Thị Hạnh và bên nhận thế chấp/ngân hàng TNCP Á Châu - CN Quang Vinh Hùng, hợp đồng thế chấp CĐD đất, ISDL VĐ số BĐS.BĐQ.126.2408/18, ký ngày 25/08/2017. Xác nhận có tên Lương Ngọc Thanh."
+      },
+      {
+        "ngay_ky": "80/08/2018",
+        "noi_dung": "OCR nhiễu: 'Đất Xã \"Long An\" - Ay Lập'. Xác nhận có tên Lương Ngọc Thanh."
+      }
+    ],
+    "mortgage_status": "Có lịch sử thế chấp; tình trạng giải chấp/xóa thế chấp không rõ từ OCR."
+  },
+  "_review": {
+    "required": true,
+    "notes": "Created from user-supplied OCR text. Some change-history lines are noisy or appear before the certificate cover content; preserved with review notes.",
+    "fields": {
+      "signer": {
+        "issue_signer": "Lương Ái Phát",
+        "position": "PHÓ CHỦ TỊCH"
+      },
+      "ghi_chu": [
+        "Không.",
+        "Tổng diện tích là 301,3 m2 đất, giới hạn bởi các điểm 1,2,3,...,11."
+      ],
+      "nha_o_chi_tiet": [
+        {
+          "loai_nha": "Nhà ở riêng lẻ thứ nhất",
+          "dien_tich_xay_dung": "47,8 m2",
+          "dien_tich_san": "132,6 m2",
+          "hinh_thuc_so_huu": "Riêng",
+          "cap_hang": "Cấp III, 03 tầng",
+          "thoi_han_so_huu": "-/-"
+        },
+        {
+          "loai_nha": "Nhà ở riêng lẻ thứ hai",
+          "dien_tich_xay_dung": "74 m2",
+          "dien_tich_san": "226,9 m2",
+          "hinh_thuc_so_huu": "Riêng",
+          "cap_hang": "Cấp III, 02 tầng",
+          "thoi_han_so_huu": "-/-"
+        }
+      ],
+      "ocr_uncertain_text": {
+        "so_vao_so_cap": "OCR ghi 'CH-00484...'; giữ nguyên vì phần cuối bị thiếu/không rõ.",
+        "history_25_08_2017_top": "Dòng OCR đầu văn bản rất nhiễu: 'Chú Nguyễn Quang Lập, bà Nguyễn Thị Hạnh ... Ngân hàng TNCP A Châu - CN Quang Vinh Hùng ...'. Giữ trong lịch sử biến động theo nghĩa gần nhất.",
+        "history_80_08_2018": "Ngày '80/8/2018' không hợp lệ nhưng được giữ theo OCR người dùng gửi.",
+        "history_names_mismatch": "Biến động nhắc ông Nguyễn Quốc Việt/bà Đào Xuân Hạnh, khác với chủ sử dụng chính Trần Xuân Hạnh; giữ nguyên theo OCR."
+      }
+    }
+  }
+}

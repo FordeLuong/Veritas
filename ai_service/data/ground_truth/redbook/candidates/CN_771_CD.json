@@ -1,0 +1,319 @@
+{
+  "sample_id": "CN_771_CD",
+  "source_file": "CN-771_CD.pdf",
+  "document_type": "CADASTRAL",
+  "prediction_source": "hybrid_api",
+  "engine": "hybrid",
+  "extracted_data": {
+    "thong_tin_gcn": {
+      "so_phat_hanh": "DB 308224",
+      "so_vao_so_cap": null,
+      "ngay_ky_cap": null,
+      "co_quan_cap": "UỶ BAN NHÂN DÂN HUYỆN"
+    },
+    "chu_so_huu": [
+      {
+        "ho_ten": "BÙI VĂ\" HÂN",
+        "nam_sinh": 1960,
+        "cmnd_so": "100190855",
+        "dia_chi_thuong_tru": "Thôn Sán Xế Nam; xã Đông Ngũ, huyện Tiên Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_goc": "Thôn Sán Xế Nam; xã Đông Ngũ, huyện Tiên Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_moi": "Thôn Sán Xế Nam; xã Đông Ngũ, huyện Tiên Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_normalized": false
+      },
+      {
+        "ho_ten": "BÙI THỊ NHẬT",
+        "nam_sinh": 1960,
+        "cmnd_so": "100299289",
+        "dia_chi_thuong_tru": "Thôn Sán Xế Nam; xã Đông Ngũ, huyện Tiên Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_goc": "Thôn Sán Xế Nam; xã Đông Ngũ, huyện Tiên Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_moi": "Thôn Sán Xế Nam; xã Đông Ngũ, huyện Tiên Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_normalized": false
+      }
+    ],
+    "thua_dat": {
+      "thua_dat_so": "167",
+      "to_ban_do_so": "167",
+      "dia_chi": "Thôn Sán Xế Nam, xã Đông Ngũ, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dien_tich_phap_ly": "1448,8 m2",
+      "dien_tich_do_dac_moi": null,
+      "hinh_thuc_su_dung": "Riêng: 400,0 m2 Đất ở tại nông thôn; 1048,8 m2 Đất trồng cây lâu năm; chung: Không",
+      "chi_tiet_su_dung": [
+        {
+          "muc_dich": "Đất ở tại nông thôn",
+          "dien_tich": "400,0 m2",
+          "thoi_han": "Lâu dài"
+        },
+        {
+          "muc_dich": "Đất trồng cây lâu năm",
+          "dien_tich": "1048,8 m2",
+          "thoi_han": "Đât ở nông thôn: Lâu dài; Đất trồng cây lâu năm trong giới HLE thôn trồng trồng Nhà"
+        }
+      ],
+      "nguon_goc": "= dụng: Công nhận QSDĐ như giao đẩt không thu tiền dụng đât",
+      "dia_chi_goc": "Thôn Sán Xế Nam, xã Đông Ngũ, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dia_chi_moi": "Thôn Sán Xế Nam, xã Đông Ngũ, huyện Tiên Yên, tỉnh Quảng Ninh"
+    },
+    "nha_o": {
+      "loai_nha": "-/-",
+      "dia_chi": null,
+      "dien_tich_xay_dung_cu": null,
+      "dien_tich_san_cu": null,
+      "dien_tich_xay_dung_moi": null,
+      "dien_tich_san_moi": null,
+      "cap_hang": null,
+      "hinh_thuc_so_huu": null,
+      "dia_chi_goc": null,
+      "dia_chi_moi": null
+    },
+    "bang_toa_do_goc_ranh": {
+      "he_toa_do": "VN-2000",
+      "diem_chi_tiet": [
+        {
+          "diem": "1",
+          "x": "2357478.870",
+          "y": "471215.990",
+          "canh": "6.28",
+          "canh_source": "ocr"
+        },
+        {
+          "diem": "2",
+          "x": "2357475.730",
+          "y": "471221.430",
+          "canh": "6.31",
+          "canh_source": "ocr"
+        },
+        {
+          "diem": "3",
+          "x": "2357472.630",
+          "y": "471226.930",
+          "canh": "15.92",
+          "canh_source": "ocr"
+        },
+        {
+          "diem": "4",
+          "x": "2357466.110",
+          "y": "471241.450",
+          "canh": "15.02",
+          "canh_source": "ocr"
+        },
+        {
+          "diem": "5",
+          "x": "2357461.330",
+          "y": "471255.690",
+          "canh": "45.58",
+          "canh_source": "ocr"
+        },
+        {
+          "diem": "6",
+          "x": "2357424.580",
+          "y": "471228.730",
+          "canh": "16.07",
+          "canh_source": "ocr"
+        },
+        {
+          "diem": "7",
+          "x": "2357435.000",
+          "y": "471216.500",
+          "canh": "1.84",
+          "canh_source": "ocr"
+        },
+        {
+          "diem": "8",
+          "x": "2357436.650",
+          "y": "471215.690",
+          "canh": "15.79",
+          "canh_source": "ocr"
+        },
+        {
+          "diem": "9",
+          "x": "2357448.780",
+          "y": "471205.580",
+          "canh": "1.67",
+          "canh_source": "ocr"
+        },
+        {
+          "diem": "10",
+          "x": "2357450.020",
+          "y": "471204.460",
+          "canh": "2.26",
+          "canh_source": "ocr"
+        }
+      ]
+    },
+    "lich_su_bien_dong": [
+      {
+        "ngay_ky": null,
+        "noi_dung": null
+      }
+    ],
+    "mortgage_status": "None"
+  },
+  "_meta": {
+    "status": "success",
+    "api_status": "success",
+    "vector_point_ids": [
+      "595c4acf-f4d6-47dc-8d72-50c288768bf2"
+    ],
+    "processing_time": 228.69807999999998,
+    "latency_breakdown_ms": {
+      "preprocessing": 13204.33,
+      "classification": 0.0,
+      "ocr_engine": 204088.1,
+      "refinement": 0.0,
+      "field_extraction": 9080.02,
+      "ai_fallback": 0.0,
+      "ocr_detail": {
+        "crops": [
+          {
+            "cluster_index": 0,
+            "section": "raw",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          },
+          {
+            "cluster_index": 1,
+            "section": "HEADER",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          },
+          {
+            "cluster_index": 2,
+            "section": "HEADER",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          },
+          {
+            "cluster_index": 3,
+            "section": "raw",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          },
+          {
+            "cluster_index": 4,
+            "section": "SECTION_I",
+            "vlm_calls": 1,
+            "status": "refined",
+            "elapsed_ms": 17429.58
+          },
+          {
+            "cluster_index": 5,
+            "section": "raw",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          },
+          {
+            "cluster_index": 6,
+            "section": "SECTION_II",
+            "vlm_calls": 2,
+            "status": "rejected:MISSING: g) Nguồn gốc sử dụng label",
+            "elapsed_ms": 46879.94
+          },
+          {
+            "cluster_index": 7,
+            "section": "SIGNATORY",
+            "vlm_calls": 1,
+            "status": "refined",
+            "elapsed_ms": 6873.83
+          },
+          {
+            "cluster_index": 8,
+            "section": "COORD_TABLE",
+            "vlm_calls": 0,
+            "status": "easyocr_table",
+            "elapsed_ms": 14547.21
+          },
+          {
+            "cluster_index": 9,
+            "section": "HEADER",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          },
+          {
+            "cluster_index": 10,
+            "section": "SECTION_IV",
+            "vlm_calls": 1,
+            "status": "refined",
+            "elapsed_ms": 5067.61
+          },
+          {
+            "cluster_index": 11,
+            "section": "raw",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          }
+        ],
+        "vlm_calls": [
+          {
+            "phase": "crop_refine",
+            "cluster_index": 4,
+            "section": "SECTION_I",
+            "crop_part": 0,
+            "max_num": 3,
+            "elapsed_ms": 17394.29,
+            "status": "ok"
+          },
+          {
+            "phase": "crop_refine",
+            "cluster_index": 6,
+            "section": "SECTION_II",
+            "crop_part": 0,
+            "max_num": 3,
+            "elapsed_ms": 22433.7,
+            "status": "ok"
+          },
+          {
+            "phase": "crop_refine",
+            "cluster_index": 6,
+            "section": "SECTION_II",
+            "crop_part": 1,
+            "max_num": 3,
+            "elapsed_ms": 24337.48,
+            "status": "ok"
+          },
+          {
+            "phase": "crop_refine",
+            "cluster_index": 7,
+            "section": "SIGNATORY",
+            "crop_part": 0,
+            "max_num": 3,
+            "elapsed_ms": 6848.53,
+            "status": "ok"
+          },
+          {
+            "phase": "crop_refine",
+            "cluster_index": 10,
+            "section": "SECTION_IV",
+            "crop_part": 0,
+            "max_num": 1,
+            "elapsed_ms": 4997.45,
+            "status": "ok"
+          },
+          {
+            "phase": "json_pass",
+            "cluster_index": null,
+            "section": "FULL_IMAGE",
+            "crop_part": null,
+            "max_num": 4,
+            "elapsed_ms": 105351.78,
+            "status": "ok"
+          }
+        ],
+        "vlm_call_total": 181363.23,
+        "skipped_cadastral_sections": [
+          "HEADER",
+          "raw"
+        ]
+      },
+      "total": 228698.08
+    },
+    "raw_response_file": "candidates_raw/CN_771_CD.raw.json"
+  }
+}

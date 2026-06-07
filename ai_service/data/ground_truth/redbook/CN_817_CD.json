@@ -1,0 +1,206 @@
+{
+  "sample_id": "CN_817_CD",
+  "source_file": "CN-817_CD.pdf",
+  "document_type": "CADASTRAL",
+  "label_status": "manual_checked_draft",
+  "label_source": "user_supplied_ocr_text",
+  "quality_tags": [
+    "has_coordinate_table",
+    "change_history",
+    "transfer_history",
+    "partial_transfer_history"
+  ],
+  "ground_truth": {
+    "thong_tin_gcn": {
+      "so_phat_hanh": "CU 499066",
+      "so_vao_so_cap": "CH-02689",
+      "ngay_ky_cap": "16/09/2020",
+      "co_quan_cap": "ỦY BAN NHÂN DÂN HUYỆN TIÊN YÊN"
+    },
+    "chu_so_huu": [
+      {
+        "ho_ten": "VŨ VĂN HOÀNG",
+        "nam_sinh": "1990",
+        "cmnd_so": "101087782",
+        "dia_chi_thuong_tru": "Thôn Đông Châu, xã Tiên Lãng, huyện Tiên Yên, tỉnh Quảng Ninh"
+      },
+      {
+        "ho_ten": "CHIU THỊ THU",
+        "nam_sinh": "1992",
+        "cmnd_so": "101087367",
+        "dia_chi_thuong_tru": "Thôn Đông Châu, xã Tiên Lãng, huyện Tiên Yên, tỉnh Quảng Ninh"
+      }
+    ],
+    "thua_dat": {
+      "thua_dat_so": "510",
+      "to_ban_do_so": "72",
+      "dia_chi": "Thôn Đông Châu, xã Tiên Lãng, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dien_tich_phap_ly": "400 m2",
+      "dien_tich_do_dac_moi": null,
+      "hinh_thuc_su_dung": "Riêng: 400 m2; chung: Không",
+      "chi_tiet_su_dung": [
+        {
+          "muc_dich": "Đất ở tại nông thôn",
+          "dien_tich": "400 m2",
+          "thoi_han": "Ổn định lâu dài"
+        }
+      ],
+      "nguon_goc": "Nhà nước giao đất có thu tiền sử dụng đất"
+    },
+    "nha_o": {
+      "loai_nha": "-/-",
+      "dia_chi": null,
+      "dien_tich_xay_dung_cu": null,
+      "dien_tich_san_cu": null,
+      "dien_tich_xay_dung_moi": null,
+      "dien_tich_san_moi": null,
+      "cap_hang": null,
+      "hinh_thuc_so_huu": null
+    },
+    "bang_toa_do_goc_ranh": {
+      "he_toa_do": "VN-2000",
+      "diem_chi_tiet": [
+        {
+          "diem": "1",
+          "x": "2357631.083",
+          "y": "485669.549",
+          "canh": "4.06"
+        },
+        {
+          "diem": "2",
+          "x": "2357627.246",
+          "y": "485669.857",
+          "canh": "9.62"
+        },
+        {
+          "diem": "3",
+          "x": "2357627.246",
+          "y": "485674.857",
+          "canh": "20.06"
+        },
+        {
+          "diem": "4",
+          "x": "2357638.993",
+          "y": "485674.875",
+          "canh": "19.06"
+        },
+        {
+          "diem": "5",
+          "x": "2357639.300",
+          "y": "485692.139",
+          "canh": "7.38"
+        },
+        {
+          "diem": "6",
+          "x": "2357639.400",
+          "y": "485692.020",
+          "canh": "7.54"
+        },
+        {
+          "diem": "7",
+          "x": "2357639.400",
+          "y": "485692.020",
+          "canh": "7.54"
+        },
+        {
+          "diem": "8",
+          "x": "2357632.850",
+          "y": "485698.310",
+          "canh": "7.08"
+        },
+        {
+          "diem": "9",
+          "x": "2357631.140",
+          "y": "485687.260",
+          "canh": "8.38"
+        },
+        {
+          "diem": "1",
+          "x": "2357631.083",
+          "y": "485669.549",
+          "canh": "11.46"
+        }
+      ]
+    },
+    "lich_su_bien_dong": [
+      {
+        "ngay_ky": "14/01/2021",
+        "noi_dung": "Đã chuyển nhượng toàn bộ diện tích là 400 m2 đất ở cho ông Lê Văn Bình, sinh năm 1973, CMND số 100630227, cùng vợ là bà Nguyễn Thị Bắc, sinh năm 1975, CMND số 100646248, thường trú thôn Đông Châu, xã Tiên Lãng, huyện Tiên Yên, tỉnh Quảng Ninh. Theo mã biên nhận hồ sơ số 201990403020 do Trung tâm hành chính công nhập ngày 30/12/2020. Xác nhận: Lương Ngọc Thanh."
+      },
+      {
+        "ngay_ky": "04/05/2021",
+        "noi_dung": "Đã chuyển nhượng quyền sử dụng một phần diện tích là 91,3 m2 đất ở cho ông Lê Văn Hán, sinh năm 1961, CMND số 100317675, địa chỉ tại thôn Thủy Cơ, xã Tiên Lãng, huyện Tiên Yên, tỉnh Quảng Ninh theo Hợp đồng chuyển nhượng quyền sử dụng đất số 93 được UBND xã Tiên Lãng chứng thực ngày 16/04/2021. Tổng diện tích sử dụng còn lại của ông Bình, bà Bắc là 308,7 m2 đất ở. Xác nhận: PHÓ GIÁM ĐỐC Nguyễn Kim Khôi."
+      },
+      {
+        "ngay_ky": "09/12/2021",
+        "noi_dung": "Đã chuyển nhượng quyền sử dụng một phần diện tích là 120 m2 đất ở cho ông Hoàng Văn Hiền, sinh năm 1988, CCCD 02088006177, cùng vợ là bà Nguyễn Thùy Linh, sinh năm 1994, CMND 101204265, địa chỉ tại Thác Bưởi 2, xã Tiên Lãng, huyện Tiên Yên, tỉnh Quảng Ninh, theo hợp đồng chuyển nhượng QSD đất số 569 được UBND xã Tiên Lãng chứng thực ngày 23/11/2021. Tổng diện tích sử dụng còn lại của ông Bình, bà Bắc là 188,7 m2 đất ở. Xác nhận: PHÓ GIÁM ĐỐC Nguyễn Kim Khôi."
+      }
+    ],
+    "mortgage_status": null
+  },
+  "_review": {
+    "required": true,
+    "notes": "Created from user-supplied OCR text. Change-history text appears before and after the certificate body; entries were ordered by date.",
+    "fields": {
+      "signer": {
+        "issue_signer": "Phạm Văn Hoài",
+        "position": "PHÓ CHỦ TỊCH"
+      },
+      "ghi_chu": [
+        "Chuyển mục đích sử dụng đất từ đất TSN.",
+        "Thửa 510 tách từ thửa 385, tờ bản đồ 72."
+      ],
+      "post_transfer_parties": {
+        "full_transfer_2021": [
+          {
+            "ho_ten": "LÊ VĂN BÌNH",
+            "nam_sinh": "1973",
+            "cmnd_so": "100630227"
+          },
+          {
+            "ho_ten": "NGUYỄN THỊ BẮC",
+            "nam_sinh": "1975",
+            "cmnd_so": "100646248"
+          }
+        ],
+        "partial_transfer_04_05_2021": {
+          "ho_ten": "LÊ VĂN HÁN",
+          "nam_sinh": "1961",
+          "cmnd_so": "100317675",
+          "dien_tich_nhan_chuyen_nhuong": "91,3 m2"
+        },
+        "partial_transfer_09_12_2021": [
+          {
+            "ho_ten": "HOÀNG VĂN HIỀN",
+            "nam_sinh": "1988",
+            "cmnd_so": "02088006177",
+            "dien_tich_nhan_chuyen_nhuong": "120 m2"
+          },
+          {
+            "ho_ten": "NGUYỄN THÙY LINH",
+            "nam_sinh": "1994",
+            "cmnd_so": "101204265"
+          }
+        ]
+      },
+      "remaining_area_after_change": [
+        {
+          "ngay_ky": "04/05/2021",
+          "tong_dien_tich": "308,7 m2",
+          "muc_dich": "Đất ở"
+        },
+        {
+          "ngay_ky": "09/12/2021",
+          "tong_dien_tich": "188,7 m2",
+          "muc_dich": "Đất ở"
+        }
+      ],
+      "ocr_uncertain_text": {
+        "so_vao_so_cap": "Không thấy số vào sổ cấp GCN trong OCR text người dùng gửi.",
+        "coordinate_table": "OCR headers 'Km', 'Vĩ độ', 'Cán cân' were interpreted as x, y, canh respectively.",
+        "coordinate_duplicate": "Bảng có hai dòng điểm '1': dòng đầu và dòng khép thửa cuối, giữ nguyên theo OCR.",
+        "owner_name": "Tên bà 'Chiu Thị Thu' giữ đúng theo OCR."
+      }
+    }
+  }
+}

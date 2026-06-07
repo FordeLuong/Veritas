@@ -1,0 +1,407 @@
+{
+  "status": "success",
+  "document_type": "CADASTRAL",
+  "type_confidence": 1.0,
+  "extracted_data": {
+    "thong_tin_gcn": {
+      "so_phat_hanh": "CH 486853",
+      "so_vao_so_cap": "CH-484.15",
+      "ngay_ky_cap": "22/05/2017",
+      "co_quan_cap": "ỦY BAN NHÂN DÂN HUYỆN TIÊN YÊN"
+    },
+    "chu_so_huu": [
+      {
+        "ho_ten": "TRẨN XUÂN HANH",
+        "nam_sinh": 1981,
+        "cmnd_so": "215143781",
+        "dia_chi_thuong_tru": "Dịa chỉ chưòng trú: phưrờng Ngô Mây, thành phố Quy Nhơn, tỉnh Bình Định",
+        "dia_chi_thuong_tru_goc": "Dịa chỉ chưòng trú: phưrờng Ngô Mây, thành phố Quy Nhơn, tỉnh Bình Định",
+        "dia_chi_thuong_tru_moi": "Dịa chỉ chưòng trú: phưrờng Ngô Mây, thành phố Quy Nhơn, tỉnh Bình Định",
+        "dia_chi_thuong_tru_normalized": false
+      }
+    ],
+    "thua_dat": {
+      "thua_dat_so": "109",
+      "to_ban_do_so": "71",
+      "dia_chi": "Phố Đông Tiến I, thị trấn Tiên Yên, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dia_chi_goc": "Phố Đông Tiến I, thị trấn Tiên Yên, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dia_chi_moi": "Phố Đông Tiến I, thị trấn Tiên Yên, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dien_tich_phap_ly": "301,3 m2",
+      "dien_tich_do_dac_moi": null,
+      "hinh_thuc_su_dung": "Riêng: 301,3 m2; chung: Không",
+      "chi_tiet_su_dung": [
+        {
+          "muc_dich": "Huyện Tiên Yên, tỉnh Quảng Ninh. Diện tích",
+          "dien_tich": "301,3 m2",
+          "thoi_han": null
+        }
+      ],
+      "nguon_goc": "dung Công nhân QSDĐ như giao đất tiền sử dung đất",
+      "wgs84_pos": null
+    },
+    "debug_field_trace": {
+      "thua_dat.to_ban_do_so": {
+        "raw_ocr": {
+          "raw_section_ii_candidate": "71"
+        },
+        "section_ii_crop": {
+          "regex_candidate": null
+        },
+        "post_process": {
+          "final": "71"
+        },
+        "issue_phase": "ok"
+      },
+      "thua_dat.dia_chi": {
+        "raw_ocr": {
+          "raw_section_ii_regex": "Phố Đông Tiến I, thị trấn Tiên Yên; huyện Tiên Yên, tỉnh Quảng Ninh. Diện tích: 301,3 m2 (Bằng chữ: Ba trăm lẻ một phẩy ba mét vuông), Hình thức dung: 301,3 m2 đất; chung: không m, đ) Muc đích sử dụng đất: Đất ở tai Thài sử dụng đất: Lâu ~h...",
+          "raw_section_ii_text_preview": "[RAW_SECTION_II]\nThửa đất nhà ớ và tài sản   gắn liên   đất:\nThwa đât:\nThứa   109   bản đồ số: 71\nb) Đia chỉ: Phố Đông Tiến I, thị trấn Tiên Yên; huyện Tiên Yên, tỉnh Quảng Ninh,\nDiện tích: 301,3 m, (Bằng chữ: Ba trăm lẻ một phẩy ba mét vuô..."
+        },
+        "section_ii_crop": {
+          "section_ii_crop_preview": null,
+          "rejected_section_ii_preview": "Thửa đất số 109, địa chỉ: Phố Đông Tiến I, thị trấn Tiên Yên; huyện Tiên Yên, tỉnh Quảng Ninh. Diện tích: 301,3 m (Bằng chữ: Ba trăm lẻ một phẩy ba mét vuông), Hình thức dung: 301,3 m đất; chung: không m, đ) Muc đích sử dụng đất: Đất ở tai...",
+          "parcel_regex_candidate": "Phố Đông Tiến I, thị trấn Tiên Yên, huyện Tiên Yên, tỉnh Quảng Ninh",
+          "merged_candidate": "Phố Đông Tiến I, thị trấn Tiên Yên, huyện Tiên Yên, tỉnh Quảng Ninh"
+        },
+        "post_process": {
+          "dia_chi_goc": "Phố Đông Tiến I, thị trấn Tiên Yên, huyện Tiên Yên, tỉnh Quảng Ninh",
+          "dia_chi_moi": "Phố Đông Tiến I, thị trấn Tiên Yên, huyện Tiên Yên, tỉnh Quảng Ninh",
+          "final": "Phố Đông Tiến I, thị trấn Tiên Yên, huyện Tiên Yên, tỉnh Quảng Ninh"
+        },
+        "issue_phase": "ok"
+      },
+      "thua_dat.dien_tich_phap_ly": {
+        "raw_ocr": {
+          "raw_section_ii_regex": "301,3 m2",
+          "raw_section_ii_text_preview": "[RAW_SECTION_II]\nThửa đất nhà ớ và tài sản   gắn liên   đất:\nThwa đât:\nThứa   109   bản đồ số: 71\nb) Đia chỉ: Phố Đông Tiến I, thị trấn Tiên Yên; huyện Tiên Yên, tỉnh Quảng Ninh,\nDiện tích: 301,3 m, (Bằng chữ: Ba trăm lẻ một phẩy ba mét vuô..."
+        },
+        "section_ii_crop": {
+          "section_ii_crop_preview": null,
+          "regex_candidate": "301,3 m2",
+          "chi_tiet_area_candidates": [
+            "301,3 m2"
+          ]
+        },
+        "post_process": {
+          "sum_from_chi_tiet": "301,3 m2",
+          "final": "301,3 m2"
+        },
+        "issue_phase": "ok"
+      },
+      "thua_dat.hinh_thuc_su_dung": {
+        "raw_ocr": {
+          "raw_section_ii_regex": null,
+          "raw_section_ii_text_preview": "[RAW_SECTION_II]\nThửa đất nhà ớ và tài sản   gắn liên   đất:\nThwa đât:\nThứa   109   bản đồ số: 71\nb) Đia chỉ: Phố Đông Tiến I, thị trấn Tiên Yên; huyện Tiên Yên, tỉnh Quảng Ninh,\nDiện tích: 301,3 m, (Bằng chữ: Ba trăm lẻ một phẩy ba mét vuô..."
+        },
+        "section_ii_crop": {
+          "section_ii_crop_preview": null,
+          "regex_candidate": "Sử dụng riêng"
+        },
+        "post_process": {
+          "normalized": "Riêng: 301,3 m2; chung: Không",
+          "final": "Riêng: 301,3 m2; chung: Không"
+        },
+        "issue_phase": "ok"
+      },
+      "thua_dat.chi_tiet_su_dung[0].muc_dich": {
+        "raw_ocr": {
+          "raw_section_ii_regex": "Huyện Tiên Yên, tỉnh Quảng Ninh. Diện tích",
+          "raw_section_ii_text_preview": "[RAW_SECTION_II]\nThửa đất nhà ớ và tài sản   gắn liên   đất:\nThwa đât:\nThứa   109   bản đồ số: 71\nb) Đia chỉ: Phố Đông Tiến I, thị trấn Tiên Yên; huyện Tiên Yên, tỉnh Quảng Ninh,\nDiện tích: 301,3 m, (Bằng chữ: Ba trăm lẻ một phẩy ba mét vuô..."
+        },
+        "section_ii_crop": {
+          "section_ii_crop_preview": null,
+          "u_type_candidate": "Muc đích sử dụng đất: Đất ở tai Thài sử dụng đất: Lâu ~hur 226 m2 gốc sử dụng Công nhân QSDĐ như giao đất tiền sử dung đất, Nhà - Diên tích tích Loai nhà ở Hình thức",
+          "split_parser_details": [
+            {
+              "muc_dich": "Nghề gốc Công nhân QSDĐ như giao đất tiền sử dung đất, Nhà - Diên tích tích Loai nhà ở Hình thức",
+              "dien_tich": "226 m2",
+              "thoi_han": null
+            }
+          ],
+          "first_detail_candidate": "Huyện Tiên Yên, tỉnh Quảng Ninh. Diện tích"
+        },
+        "post_process": {
+          "selection_reason": "legacy_parser",
+          "final_primary_purpose": "Huyện Tiên Yên, tỉnh Quảng Ninh. Diện tích",
+          "final_details": [
+            {
+              "muc_dich": "Huyện Tiên Yên, tỉnh Quảng Ninh. Diện tích",
+              "dien_tich": "301,3 m2",
+              "thoi_han": null
+            }
+          ]
+        },
+        "issue_phase": "ok"
+      },
+      "thua_dat.chi_tiet_su_dung[0].dien_tich": {
+        "raw_ocr": {
+          "raw_section_ii_legal_area": "301,3 m2",
+          "raw_section_ii_detail_areas": [
+            "301,3 m2"
+          ]
+        },
+        "section_ii_crop": {
+          "legal_area_candidate": "301,3 m2",
+          "first_detail_area_candidate": "301,3 m2"
+        },
+        "post_process": {
+          "single_purpose_area_inferred": false,
+          "final": "301,3 m2"
+        },
+        "issue_phase": "ok"
+      },
+      "thua_dat.nguon_goc": {
+        "raw_ocr": {
+          "raw_section_ii_candidate": "Nguôn gốc dung Công nhân QSDĐ như giao đất tiền sử dung đất Nhà - Diên tích Diện tích Hình thức Thời han"
+        },
+        "section_ii_crop": {
+          "vlm_label_raw": "dung Công nhân QSDĐ như giao đất tiền sử dung đất",
+          "vlm_label_candidate": "dung Công nhân QSDĐ như giao đất tiền sử dung đất",
+          "vlm_label_reject_reason": null,
+          "vlm_after_term_raw": null,
+          "vlm_after_term_candidate": null,
+          "vlm_after_term_reject_reason": "missing",
+          "regex_candidate": "dung Công nhân QSDĐ như giao đất tiền sử dung đất"
+        },
+        "post_process": {
+          "selection_reason": "section_ii_vlm_labeled_origin",
+          "final": "dung Công nhân QSDĐ như giao đất tiền sử dung đất"
+        },
+        "issue_phase": "ok"
+      },
+      "nha_o.cap_hang": {
+        "section_ii_crop": {
+          "house_empty_marker": false,
+          "grade_candidate": null
+        },
+        "post_process": {
+          "final": null
+        },
+        "issue_phase": "raw_ocr"
+      }
+    },
+    "nha_o": {
+      "loai_nha": null,
+      "dia_chi": "Phố Đông Tiến I, thị trấn Tiên Yên, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dia_chi_goc": "Phố Đông Tiến I, thị trấn Tiên Yên, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dia_chi_moi": "Phố Đông Tiến I, thị trấn Tiên Yên, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dien_tich_xay_dung_cu": null,
+      "dien_tich_san_cu": null,
+      "dien_tich_xay_dung_moi": null,
+      "dien_tich_san_moi": null,
+      "cap_hang": null,
+      "hinh_thuc_so_huu": null
+    },
+    "bang_toa_do_goc_ranh": {
+      "he_toa_do": null,
+      "diem_chi_tiet": []
+    },
+    "lich_su_bien_dong": [
+      {
+        "ngay_ky": "20/06/1978",
+        "noi_dung": "Ông Nguyễn Quốc Việt, bố trí tất cả các lần thay đổi ghi trong ảnh (kể cả thế chấp đã xóa). Tuyệt đối không được tóm tắt, không gộp các lần thay đổi, không tự giải thích. Chép chính xác từng chữ số, tên người, ngày ký, cơ quan xác nhận. Nội dung thay đổi và cơ sở pháp lý Ngày 20/6/1978: Ông Nguyễn Quốc Việt, bố trí tất cả các lần thay đổi ghi trong ảnh (kể cả thế chấp đã xóa). Tuyệt đối không được tóm tắt, không gộp các lần thay đổi, không tự giải thích. Chép chính xác từng chữ số, tên người, ngày ký, cơ quan xác nhận. Người được câp Giây chứng nhận không được sửa chữa tâv xóa hoãc sung kỳ nội dung nào trong Giây chứng nhận; khi bị mât hoặc hu lỎng G 1 chứng nhận phải khai báo ngay với cơquan câp Giây. CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập Tự do Hanh phúc [ĐÃ THU HỒI Trần Xuân Hanh, 1981 215143781 phưrờng Ngô thành phố Quy Nhơn, tỉnh Bình Định CH 486853 Thửa đất nhà ớ và tài sản gắn liên đất: Thwa đât: Thứa 109 bản đồ số: 71 b) Đia chỉ: Phố Đông Tiến I, thị trấn Tiên Yên; huyện Ti..."
+      },
+      {
+        "ngay_ky": "01/05/2024",
+        "noi_dung": "Xóa nội dung thế chấp/ngăn chặn không hợp lệ liên quan đăng ký ngày 08/05/2023; mã OCR: 0862 11.000777.XC VP, ngày 01/05/2024."
+      }
+    ],
+    "consultation_summary": "Sổ đỏ số CH 486853. Chủ sở hữu: TRẨN XUÂN HANH. Thửa 109, diện tích 301,3 m2. Tình trạng: Cleared. Biến động gần nhất: Xóa nội dung thế chấp/ngăn chặn không hợp lệ liên quan đăng ...",
+    "mortgage_status": "Đã xóa nội dung thế chấp/ngăn chặn theo biến động ngày 20/06/1978"
+  },
+  "vector_point_ids": [
+    "c97aae93-7417-47eb-8978-993014d2fbac"
+  ],
+  "processing_time": 311.77771,
+  "latency_breakdown_ms": {
+    "preprocessing": 9897.42,
+    "classification": 0.0,
+    "ocr_engine": 300215.8,
+    "refinement": 0.0,
+    "field_extraction": 671.16,
+    "ai_fallback": 0.0,
+    "ocr_detail": {
+      "crops": [
+        {
+          "cluster_index": 0,
+          "section": "SIGNATORY",
+          "vlm_calls": 1,
+          "status": "refined",
+          "elapsed_ms": 121881.56
+        },
+        {
+          "cluster_index": 1,
+          "section": "raw",
+          "vlm_calls": 0,
+          "status": "skipped_not_required",
+          "elapsed_ms": 0.0
+        },
+        {
+          "cluster_index": 2,
+          "section": "raw",
+          "vlm_calls": 0,
+          "status": "skipped_not_required",
+          "elapsed_ms": 0.0
+        },
+        {
+          "cluster_index": 3,
+          "section": "HEADER",
+          "vlm_calls": 0,
+          "status": "skipped_not_required",
+          "elapsed_ms": 0.0
+        },
+        {
+          "cluster_index": 4,
+          "section": "raw",
+          "vlm_calls": 0,
+          "status": "skipped_not_required",
+          "elapsed_ms": 0.0
+        },
+        {
+          "cluster_index": 5,
+          "section": "SECTION_I",
+          "vlm_calls": 1,
+          "status": "refined",
+          "elapsed_ms": 4399.85
+        },
+        {
+          "cluster_index": 6,
+          "section": "raw",
+          "vlm_calls": 0,
+          "status": "skipped_not_required",
+          "elapsed_ms": 0.0
+        },
+        {
+          "cluster_index": 7,
+          "section": "SECTION_II",
+          "vlm_calls": 2,
+          "status": "rejected:MISSING: Thời hạn sử dụng (mục e/g)",
+          "elapsed_ms": 130994.47
+        },
+        {
+          "cluster_index": 8,
+          "section": "SIGNATORY",
+          "vlm_calls": 1,
+          "status": "refined",
+          "elapsed_ms": 6185.97
+        },
+        {
+          "cluster_index": 9,
+          "section": "Sovaoso",
+          "vlm_calls": 0,
+          "status": "skipped_not_required",
+          "elapsed_ms": 0.0
+        },
+        {
+          "cluster_index": 10,
+          "section": "raw",
+          "vlm_calls": 0,
+          "status": "skipped_not_required",
+          "elapsed_ms": 0.0
+        },
+        {
+          "cluster_index": 11,
+          "section": "raw",
+          "vlm_calls": 0,
+          "status": "skipped_not_required",
+          "elapsed_ms": 0.0
+        },
+        {
+          "cluster_index": 12,
+          "section": "SECTION_IV",
+          "vlm_calls": 1,
+          "status": "refined",
+          "elapsed_ms": 8859.12
+        },
+        {
+          "cluster_index": 13,
+          "section": "SIGNATORY",
+          "vlm_calls": 1,
+          "status": "empty_vlm_output",
+          "elapsed_ms": 11752.42
+        }
+      ],
+      "vlm_calls": [
+        {
+          "phase": "crop_refine",
+          "cluster_index": 0,
+          "section": "SIGNATORY",
+          "crop_part": 0,
+          "max_num": 3,
+          "elapsed_ms": 121841.77,
+          "status": "ok"
+        },
+        {
+          "phase": "crop_refine",
+          "cluster_index": 5,
+          "section": "SECTION_I",
+          "crop_part": 0,
+          "max_num": 3,
+          "elapsed_ms": 4361.27,
+          "status": "ok"
+        },
+        {
+          "phase": "crop_refine",
+          "cluster_index": 7,
+          "section": "SECTION_II",
+          "crop_part": 0,
+          "max_num": 3,
+          "elapsed_ms": 122080.27,
+          "status": "ok"
+        },
+        {
+          "phase": "crop_refine",
+          "cluster_index": 7,
+          "section": "SECTION_II",
+          "crop_part": 1,
+          "max_num": 3,
+          "elapsed_ms": 8819.26,
+          "status": "ok"
+        },
+        {
+          "phase": "crop_refine",
+          "cluster_index": 8,
+          "section": "SIGNATORY",
+          "crop_part": 0,
+          "max_num": 3,
+          "elapsed_ms": 6171.12,
+          "status": "ok"
+        },
+        {
+          "phase": "crop_refine",
+          "cluster_index": 12,
+          "section": "SECTION_IV",
+          "crop_part": 0,
+          "max_num": 1,
+          "elapsed_ms": 8813.83,
+          "status": "ok"
+        },
+        {
+          "phase": "crop_refine",
+          "cluster_index": 13,
+          "section": "SIGNATORY",
+          "crop_part": 0,
+          "max_num": 3,
+          "elapsed_ms": 11713.65,
+          "status": "ok"
+        },
+        {
+          "phase": "json_pass",
+          "cluster_index": null,
+          "section": "FULL_IMAGE",
+          "crop_part": null,
+          "max_num": 4,
+          "elapsed_ms": 10293.66,
+          "status": "ok"
+        }
+      ],
+      "vlm_call_total": 294094.83,
+      "skipped_cadastral_sections": [
+        "HEADER",
+        "Sovaoso",
+        "raw"
+      ]
+    },
+    "total": 311777.71
+  }
+}

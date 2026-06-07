@@ -1,0 +1,315 @@
+{
+  "sample_id": "CN_829_830_TN",
+  "source_file": "CN-829-830_TN.pdf",
+  "document_type": "CADASTRAL",
+  "prediction_source": "hybrid_api",
+  "engine": "hybrid",
+  "extracted_data": {
+    "thong_tin_gcn": {
+      "so_phat_hanh": "CX 447125",
+      "so_vao_so_cap": null,
+      "ngay_ky_cap": null,
+      "co_quan_cap": "ỦY BAN NHÂN DÂN HUYỆN TIÊN YÊN"
+    },
+    "chu_so_huu": [
+      {
+        "ho_ten": "BÙI THỊ HÒA",
+        "nam_sinh": 1974,
+        "cmnd_so": "100630050",
+        "dia_chi_thuong_tru": "Thôn Thượng, xã Đông Rui, huyện Tiên Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_goc": "Thôn Thượng, xã Đông Rui, huyện Tiên Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_moi": "Thôn Thượng, xã Đông Rui, huyện Tiên Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_normalized": false
+      }
+    ],
+    "thua_dat": {
+      "thua_dat_so": "89",
+      "to_ban_do_so": "69",
+      "dia_chi": "Thôn Thượng, xã Đồng Rui, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dien_tich_phap_ly": "713,9 m2",
+      "dien_tich_do_dac_moi": null,
+      "hinh_thuc_su_dung": "Riêng: 400,0 m2 Đất ở tại nông thôn; chung: Không",
+      "chi_tiet_su_dung": [
+        {
+          "muc_dich": "Đất ở tại nông thôn",
+          "dien_tich": "400,0 m2",
+          "thoi_han": "Lâu dài"
+        }
+      ],
+      "nguon_goc": "Công nhận QSDĐ như giao đất không thu tiền sử dụng đất",
+      "dia_chi_goc": "Thôn Thượng, xã Đồng Rui, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dia_chi_moi": "Thôn Thượng, xã Đồng Rui, huyện Tiên Yên, tỉnh Quảng Ninh"
+    },
+    "nha_o": {
+      "loai_nha": null,
+      "dia_chi": "Thôn Thượng, xã Đồng Rui, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dien_tich_xay_dung_cu": null,
+      "dien_tich_san_cu": null,
+      "dien_tich_xay_dung_moi": null,
+      "dien_tich_san_moi": null,
+      "cap_hang": null,
+      "hinh_thuc_so_huu": null,
+      "dia_chi_goc": "Thôn Thượng, xã Đồng Rui, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dia_chi_moi": "Thôn Thượng, xã Đồng Rui, huyện Tiên Yên, tỉnh Quảng Ninh"
+    },
+    "bang_toa_do_goc_ranh": {
+      "he_toa_do": "VN-2000",
+      "diem_chi_tiet": [
+        {
+          "diem": "1",
+          "x": "2345946.610",
+          "y": "461287.440",
+          "canh": "33.86",
+          "canh_source": "calculated"
+        },
+        {
+          "diem": "2",
+          "x": "2345951.940",
+          "y": "461254.000",
+          "canh": "12.87",
+          "canh_source": "calculated"
+        },
+        {
+          "diem": "3",
+          "x": "2345964.170",
+          "y": "461258.010",
+          "canh": "17.65",
+          "canh_source": "calculated"
+        },
+        {
+          "diem": "4",
+          "x": "2345977.960",
+          "y": "461269.020",
+          "canh": "31.33",
+          "canh_source": "calculated"
+        },
+        {
+          "diem": "5",
+          "x": "2345957.650",
+          "y": "461292.870",
+          "canh": "11.77",
+          "canh_source": "calculated"
+        },
+        {
+          "diem": "6",
+          "x": "2345947.160",
+          "y": "461287.540",
+          "canh": "0.77",
+          "canh_source": "calculated"
+        },
+        {
+          "diem": "7",
+          "x": "2345946.610",
+          "y": "461287.000",
+          "canh": "32.53",
+          "canh_source": "calculated"
+        },
+        {
+          "diem": "9",
+          "x": "2345951.940",
+          "y": "461254.910",
+          "canh": "32.96",
+          "canh_source": "calculated"
+        }
+      ]
+    },
+    "lich_su_bien_dong": [
+      {
+        "ngay_ky": null,
+        "noi_dung": null
+      }
+    ],
+    "mortgage_status": "None"
+  },
+  "_meta": {
+    "status": "success",
+    "api_status": "success",
+    "vector_point_ids": [
+      "3721b888-cca4-492f-a658-359eb8c13ba0"
+    ],
+    "processing_time": 103.37025,
+    "latency_breakdown_ms": {
+      "preprocessing": 5303.56,
+      "classification": 0.0,
+      "ocr_engine": 92324.27,
+      "refinement": 0.0,
+      "field_extraction": 4878.5,
+      "ai_fallback": 0.0,
+      "ocr_detail": {
+        "crops": [
+          {
+            "cluster_index": 0,
+            "section": "SECTION_IV",
+            "vlm_calls": 1,
+            "status": "refined",
+            "elapsed_ms": 2204.38
+          },
+          {
+            "cluster_index": 1,
+            "section": "SUPPLEMENT",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          },
+          {
+            "cluster_index": 2,
+            "section": "SUPPLEMENT",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          },
+          {
+            "cluster_index": 3,
+            "section": "HEADER",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          },
+          {
+            "cluster_index": 4,
+            "section": "raw",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          },
+          {
+            "cluster_index": 5,
+            "section": "SECTION_I",
+            "vlm_calls": 1,
+            "status": "refined",
+            "elapsed_ms": 9273.06
+          },
+          {
+            "cluster_index": 6,
+            "section": "raw",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          },
+          {
+            "cluster_index": 7,
+            "section": "SECTION_II",
+            "vlm_calls": 2,
+            "status": "rejected:MISSING: Thời hạn sử dụng (mục e/g)",
+            "elapsed_ms": 42622.14
+          },
+          {
+            "cluster_index": 8,
+            "section": "SIGNATORY",
+            "vlm_calls": 1,
+            "status": "refined",
+            "elapsed_ms": 6510.95
+          },
+          {
+            "cluster_index": 9,
+            "section": "raw",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          },
+          {
+            "cluster_index": 10,
+            "section": "raw",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          },
+          {
+            "cluster_index": 11,
+            "section": "raw",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          },
+          {
+            "cluster_index": 12,
+            "section": "COORD_TABLE",
+            "vlm_calls": 0,
+            "status": "easyocr_table",
+            "elapsed_ms": 6195.22
+          },
+          {
+            "cluster_index": 13,
+            "section": "SECTION_IV",
+            "vlm_calls": 1,
+            "status": "refined",
+            "elapsed_ms": 2494.25
+          }
+        ],
+        "vlm_calls": [
+          {
+            "phase": "crop_refine",
+            "cluster_index": 0,
+            "section": "SECTION_IV",
+            "crop_part": 0,
+            "max_num": 1,
+            "elapsed_ms": 2193.11,
+            "status": "ok"
+          },
+          {
+            "phase": "crop_refine",
+            "cluster_index": 5,
+            "section": "SECTION_I",
+            "crop_part": 0,
+            "max_num": 3,
+            "elapsed_ms": 9237.7,
+            "status": "ok"
+          },
+          {
+            "phase": "crop_refine",
+            "cluster_index": 7,
+            "section": "SECTION_II",
+            "crop_part": 0,
+            "max_num": 3,
+            "elapsed_ms": 17206.76,
+            "status": "ok"
+          },
+          {
+            "phase": "crop_refine",
+            "cluster_index": 7,
+            "section": "SECTION_II",
+            "crop_part": 1,
+            "max_num": 3,
+            "elapsed_ms": 25354.56,
+            "status": "ok"
+          },
+          {
+            "phase": "crop_refine",
+            "cluster_index": 8,
+            "section": "SIGNATORY",
+            "crop_part": 0,
+            "max_num": 3,
+            "elapsed_ms": 6500.66,
+            "status": "ok"
+          },
+          {
+            "phase": "crop_refine",
+            "cluster_index": 13,
+            "section": "SECTION_IV",
+            "crop_part": 0,
+            "max_num": 1,
+            "elapsed_ms": 2472.25,
+            "status": "ok"
+          },
+          {
+            "phase": "json_pass",
+            "cluster_index": null,
+            "section": "FULL_IMAGE",
+            "crop_part": null,
+            "max_num": 4,
+            "elapsed_ms": 18690.4,
+            "status": "ok"
+          }
+        ],
+        "vlm_call_total": 81655.44,
+        "skipped_cadastral_sections": [
+          "HEADER",
+          "SUPPLEMENT",
+          "raw"
+        ]
+      },
+      "total": 103370.25
+    },
+    "raw_response_file": "candidates_raw/CN_829_830_TN.raw.json"
+  }
+}

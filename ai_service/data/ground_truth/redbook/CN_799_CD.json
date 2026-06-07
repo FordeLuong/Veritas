@@ -1,0 +1,139 @@
+{
+  "sample_id": "CN_799_CD",
+  "source_file": "CN-799_CD.pdf",
+  "document_type": "CADASTRAL",
+  "label_status": "manual_checked_draft",
+  "label_source": "user_supplied_ocr_text",
+  "quality_tags": [
+    "has_diagram_edges",
+    "legacy_transfer_note",
+    "no_change_history",
+    "noisy_ocr_text"
+  ],
+  "ground_truth": {
+    "thong_tin_gcn": {
+      "so_phat_hanh": "BD 820719",
+      "so_vao_so_cap": "CH-48",
+      "ngay_ky_cap": "13/06/2011",
+      "co_quan_cap": "ỦY BAN NHÂN DÂN HUYỆN TIÊN YÊN"
+    },
+    "chu_so_huu": [
+      {
+        "ho_ten": "QUÁCH THỊ THÙY",
+        "nam_sinh": "1987",
+        "cmnd_so": "100868579",
+        "dia_chi_thuong_tru": "Thôn Sản Sẻ Đông, xã Đông Ngũ, huyện Tiên Yên, tỉnh Quảng Ninh"
+      },
+      {
+        "ho_ten": "ĐOÀN VĂN PHÚ",
+        "nam_sinh": "1987",
+        "cmnd_so": "151614391",
+        "dia_chi_thuong_tru": "Thôn Sản Sẻ Đông, xã Đông Ngũ, huyện Tiên Yên, tỉnh Quảng Ninh"
+      }
+    ],
+    "thua_dat": {
+      "thua_dat_so": null,
+      "to_ban_do_so": null,
+      "dia_chi": "Thôn Đông Danh, xã Đông Ngũ, huyện Tiên Yên",
+      "dien_tich_phap_ly": "100 m2",
+      "dien_tich_do_dac_moi": null,
+      "hinh_thuc_su_dung": "Riêng: 100 m2 đất ở; chung: Không",
+      "chi_tiet_su_dung": [
+        {
+          "muc_dich": "Đất ở",
+          "dien_tich": "100 m2",
+          "thoi_han": "Lâu dài"
+        }
+      ],
+      "nguon_goc": "Nhà nước giao đất có thu tiền sử dụng đất"
+    },
+    "nha_o": {
+      "loai_nha": "-/-",
+      "dia_chi": null,
+      "dien_tich_xay_dung_cu": null,
+      "dien_tich_san_cu": null,
+      "dien_tich_xay_dung_moi": null,
+      "dien_tich_san_moi": null,
+      "cap_hang": null,
+      "hinh_thuc_so_huu": null
+    },
+    "bang_toa_do_goc_ranh": {
+      "he_toa_do": null,
+      "diem_chi_tiet": [
+        {
+          "diem": "AB",
+          "x": null,
+          "y": null,
+          "canh": "10,5"
+        },
+        {
+          "diem": "DC",
+          "x": null,
+          "y": null,
+          "canh": "10,5"
+        },
+        {
+          "diem": "AD",
+          "x": null,
+          "y": null,
+          "canh": "9,5"
+        },
+        {
+          "diem": "BC",
+          "x": null,
+          "y": null,
+          "canh": "9,5"
+        }
+      ]
+    },
+    "lich_su_bien_dong": [],
+    "mortgage_status": null
+  },
+  "_review": {
+    "required": true,
+    "notes": "Created from user-supplied OCR text. Change-history table is present but has no entries in the provided OCR.",
+    "fields": {
+      "signer": {
+        "issue_signer": "Vũ Hùng Thắng",
+        "position": "PHÓ CHỦ TỊCH"
+      },
+      "cmnd_issue_info": [
+        {
+          "ho_ten": "QUÁCH THỊ THÙY",
+          "cmnd_so": "100868579",
+          "ngay_cap": "13/06/2002",
+          "noi_cap": "CA Quảng Ninh"
+        },
+        {
+          "ho_ten": "ĐOÀN VĂN PHÚ",
+          "cmnd_so": "151614391",
+          "ngay_cap": "07/12/2002",
+          "noi_cap": "CA Thái Bình"
+        }
+      ],
+      "ghi_chu": [
+        "Nhận chuyển nhượng một phần diện tích của ông Vi Lương Phúc, SĐ BD 820663, vào sổ cấp GCNQSD đất số CH - 44 được UBND huyện Tiên Yên cấp ngày 06/06/2011.",
+        "Tổng diện tích: 100 m2; trong đó 100 m2 đất ở.",
+        "Sơ đồ tỷ lệ 1:500; giáp/mốc OCR: Đất nông nghiệp, đi Tiên Yên, mép đường QL 18A, đi trung tâm xã."
+      ],
+      "adjacent_or_diagram_labels": [
+        "Đất nông nghiệp",
+        "Đi Tiên Yên",
+        "Mép đường QL 18A",
+        "Đi trung tâm xã",
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "ocr_uncertain_text": {
+        "thua_dat_so": "OCR dòng 'Thửa đất số' bị trống, không có số thửa.",
+        "to_ban_do_so": "OCR dòng 'Tờ bản đồ số' bị trống, không có tờ bản đồ.",
+        "so_vao_so_cap": "OCR ghi 'CH-48......'; giữ nguyên vì phần cuối bị thiếu/không rõ.",
+        "co_quan_cap": "OCR ghi 'HUYỆN TIÊN YẾN'; chuẩn hóa theo ngữ cảnh bộ mẫu thành 'HUYỆN TIÊN YÊN'.",
+        "area_in_words": "OCR ghi 'Mười trăm mét vuông', giữ diện tích số 100 m2.",
+        "nguon_goc": "OCR có dấu nháy rời trước cụm nguồn gốc; map cụm rõ nghĩa 'Nhà nước giao đất có thu tiền sử dụng đất'."
+      }
+    }
+  }
+}

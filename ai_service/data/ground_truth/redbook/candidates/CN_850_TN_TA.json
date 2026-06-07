@@ -1,0 +1,370 @@
+{
+  "sample_id": "CN_850_TN_TA",
+  "source_file": "CN-850_TN_TA.pdf",
+  "document_type": "CADASTRAL",
+  "prediction_source": "hybrid_api",
+  "engine": "hybrid",
+  "extracted_data": {
+    "thong_tin_gcn": {
+      "so_phat_hanh": "DB 308702",
+      "so_vao_so_cap": "CH 00125",
+      "ngay_ky_cap": null,
+      "co_quan_cap": "UỶ BAN NHÂN DÂN HUYỆN TIÊN"
+    },
+    "chu_so_huu": [
+      {
+        "ho_ten": "ĐÀO VĂN HUỲNH",
+        "nam_sinh": 1966,
+        "cmnd_so": "00445862",
+        "dia_chi_thuong_tru": "Thôn Hội Phổ, xã Đông Hải, Huyện Tiên Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_goc": "Thôn Hội Phổ, xã Đông Hải, Huyện Tiên Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_moi": "Thôn Hội Phổ, xã Đông Hải, Huyện Tiên Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_normalized": false
+      },
+      {
+        "ho_ten": "ĐÀO THỊ CÚC",
+        "nam_sinh": 1968,
+        "cmnd_so": "00513463",
+        "dia_chi_thuong_tru": "Thôn Hội Phổ, xã Đông Hải, Huyện Tiên Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_goc": "Thôn Hội Phổ, xã Đông Hải, Huyện Tiên Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_moi": "Thôn Hội Phổ, xã Đông Hải, Huyện Tiên Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_normalized": false
+      }
+    ],
+    "thua_dat": {
+      "thua_dat_so": "555",
+      "to_ban_do_so": "113",
+      "dia_chi": "Thôn Hội Phô xã Đông Hải, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dien_tich_phap_ly": "729,0 m2",
+      "dien_tich_do_dac_moi": null,
+      "hinh_thuc_su_dung": "Riêng: 300,0 m2 Đất ở tại nông thôn; 429,0 m2 Đất trồng cây lâu năm; chung: Không",
+      "chi_tiet_su_dung": [
+        {
+          "muc_dich": "Đất ở tại nông thôn",
+          "dien_tich": "300,0 m2",
+          "thoi_han": "Lâu dài"
+        },
+        {
+          "muc_dich": "Đất trồng cây lâu năm",
+          "dien_tich": "429,0 m2",
+          "thoi_han": "01/07/2064"
+        }
+      ],
+      "nguon_goc": "Công nhận QSDĐ như giao đất không tiền sử dụng đât",
+      "dia_chi_goc": "Thôn Hội Phô xã Đông Hải, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dia_chi_moi": "Thôn Hội Phô xã Đông Hải, huyện Tiên Yên, tỉnh Quảng Ninh"
+    },
+    "nha_o": {
+      "loai_nha": null,
+      "dia_chi": "Thôn Hội Phô xã Đông Hải, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dien_tich_xay_dung_cu": null,
+      "dien_tich_san_cu": null,
+      "dien_tich_xay_dung_moi": null,
+      "dien_tich_san_moi": null,
+      "cap_hang": null,
+      "hinh_thuc_so_huu": null,
+      "dia_chi_goc": "Thôn Hội Phô xã Đông Hải, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dia_chi_moi": "Thôn Hội Phô xã Đông Hải, huyện Tiên Yên, tỉnh Quảng Ninh"
+    },
+    "bang_toa_do_goc_ranh": {
+      "he_toa_do": "VN-2000",
+      "diem_chi_tiet": [
+        {
+          "diem": "2",
+          "x": "2358055.570",
+          "y": "473661.760",
+          "canh": "72.68",
+          "canh_source": "ocr"
+        },
+        {
+          "diem": "2",
+          "x": "2358028.480",
+          "y": "473639.580",
+          "canh": "4.71",
+          "canh_source": "ocr"
+        },
+        {
+          "diem": "2",
+          "x": "2358048.660",
+          "y": "473664.470",
+          "canh": "36.64",
+          "canh_source": "calculated"
+        },
+        {
+          "diem": "2",
+          "x": "2358026.447",
+          "y": "473635.330",
+          "canh": "3.24",
+          "canh_source": "ocr"
+        },
+        {
+          "diem": "3",
+          "x": "2358027.487",
+          "y": "473632.260",
+          "canh": "6.84",
+          "canh_source": "ocr"
+        },
+        {
+          "diem": "2",
+          "x": "2358034.271",
+          "y": "473633.090",
+          "canh": "5.00",
+          "canh_source": "ocr"
+        },
+        {
+          "diem": "2",
+          "x": "2358037.030",
+          "y": "473667.010",
+          "canh": "36.13",
+          "canh_source": "calculated"
+        },
+        {
+          "diem": "2",
+          "x": "2358038.780",
+          "y": "473630.920",
+          "canh": "8.35",
+          "canh_source": "ocr"
+        },
+        {
+          "diem": "2",
+          "x": "2358029.920",
+          "y": "473660.010",
+          "canh": "27.01",
+          "canh_source": "calculated"
+        },
+        {
+          "diem": "2",
+          "x": "2358044.330",
+          "y": "473637.160",
+          "canh": "9.75",
+          "canh_source": "ocr"
+        },
+        {
+          "diem": "2",
+          "x": "2358029.150",
+          "y": "473658.170",
+          "canh": "22.82",
+          "canh_source": "calculated"
+        },
+        {
+          "diem": "2",
+          "x": "2358048.450",
+          "y": "473646.000",
+          "canh": "3.97",
+          "canh_source": "ocr"
+        },
+        {
+          "diem": "2",
+          "x": "2358049.950",
+          "y": "473649.680",
+          "canh": "7.50",
+          "canh_source": "ocr"
+        },
+        {
+          "diem": "2",
+          "x": "2358024.510",
+          "y": "473654.230",
+          "canh": "5.82",
+          "canh_source": "ocr"
+        },
+        {
+          "diem": "2",
+          "x": "2358022.750",
+          "y": "473650.890",
+          "canh": "34.57",
+          "canh_source": "calculated"
+        }
+      ]
+    },
+    "lich_su_bien_dong": [
+      {
+        "ngay_ky": "23/05/2025",
+        "noi_dung": "Chuyển đích 100 m2 đất trồng cây lâu năm ở theo Quyết đinh 919/QĐ-UBND ngày 16/04/2025 m2 gôc thàỉhĂnG KP] nước giao đât thu tiên sử dụng đât, thời hạn sử dụng đất Idiện m tích hiện tại là: 400 m2 đất ở; 329 đất trồng cây năm Mã hồ QụlpasQ21 Jaoc Shank Guóng ~ 23/05/2025: Chuyển mục đích 100 m2 đất trồng cây lâu năm sang thành theo Quyết định số 919/QĐ-UBND ngày 16/04/2025. Nguồn gốc thàỉhĂnG KP] nước giao đât thu tiên sử dụng đât, thời hạn sử dụng đất Idiện m tích hiện tại là: 400 m2 đất ở; 329 m2 đất trồng cây lâu năm. Mã hồ QụlpasQ21 Jaoc Shank Guóng ~ Những thay đổi sau khi cấp"
+      }
+    ],
+    "mortgage_status": "None"
+  },
+  "_meta": {
+    "status": "success",
+    "api_status": "success",
+    "vector_point_ids": [
+      "be326b62-f8be-48ae-b977-5719ab495182"
+    ],
+    "processing_time": 139.4411,
+    "latency_breakdown_ms": {
+      "preprocessing": 7814.65,
+      "classification": 0.0,
+      "ocr_engine": 121712.05,
+      "refinement": 0.0,
+      "field_extraction": 8511.43,
+      "ai_fallback": 0.0,
+      "ocr_detail": {
+        "crops": [
+          {
+            "cluster_index": 0,
+            "section": "raw",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          },
+          {
+            "cluster_index": 1,
+            "section": "HEADER",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          },
+          {
+            "cluster_index": 2,
+            "section": "HEADER",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          },
+          {
+            "cluster_index": 3,
+            "section": "raw",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          },
+          {
+            "cluster_index": 4,
+            "section": "HEADER",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          },
+          {
+            "cluster_index": 5,
+            "section": "SECTION_I",
+            "vlm_calls": 1,
+            "status": "refined",
+            "elapsed_ms": 9586.48
+          },
+          {
+            "cluster_index": 6,
+            "section": "raw",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          },
+          {
+            "cluster_index": 7,
+            "section": "SECTION_II",
+            "vlm_calls": 2,
+            "status": "refined",
+            "elapsed_ms": 32142.79
+          },
+          {
+            "cluster_index": 8,
+            "section": "SIGNATORY",
+            "vlm_calls": 1,
+            "status": "refined",
+            "elapsed_ms": 5732.62
+          },
+          {
+            "cluster_index": 9,
+            "section": "COORD_TABLE",
+            "vlm_calls": 0,
+            "status": "easyocr_table",
+            "elapsed_ms": 12134.19
+          },
+          {
+            "cluster_index": 10,
+            "section": "raw",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          },
+          {
+            "cluster_index": 11,
+            "section": "SECTION_IV",
+            "vlm_calls": 1,
+            "status": "refined",
+            "elapsed_ms": 11201.12
+          },
+          {
+            "cluster_index": 12,
+            "section": "SIGNATORY",
+            "vlm_calls": 1,
+            "status": "refined",
+            "elapsed_ms": 11059.56
+          }
+        ],
+        "vlm_calls": [
+          {
+            "phase": "crop_refine",
+            "cluster_index": 5,
+            "section": "SECTION_I",
+            "crop_part": 0,
+            "max_num": 3,
+            "elapsed_ms": 9557.92,
+            "status": "ok"
+          },
+          {
+            "phase": "crop_refine",
+            "cluster_index": 7,
+            "section": "SECTION_II",
+            "crop_part": 0,
+            "max_num": 3,
+            "elapsed_ms": 18194.69,
+            "status": "ok"
+          },
+          {
+            "phase": "crop_refine",
+            "cluster_index": 7,
+            "section": "SECTION_II",
+            "crop_part": 1,
+            "max_num": 3,
+            "elapsed_ms": 13859.5,
+            "status": "ok"
+          },
+          {
+            "phase": "crop_refine",
+            "cluster_index": 8,
+            "section": "SIGNATORY",
+            "crop_part": 0,
+            "max_num": 3,
+            "elapsed_ms": 5712.05,
+            "status": "ok"
+          },
+          {
+            "phase": "crop_refine",
+            "cluster_index": 11,
+            "section": "SECTION_IV",
+            "crop_part": 0,
+            "max_num": 1,
+            "elapsed_ms": 11140.47,
+            "status": "ok"
+          },
+          {
+            "phase": "crop_refine",
+            "cluster_index": 12,
+            "section": "SIGNATORY",
+            "crop_part": 0,
+            "max_num": 3,
+            "elapsed_ms": 11033.28,
+            "status": "ok"
+          },
+          {
+            "phase": "json_pass",
+            "cluster_index": null,
+            "section": "FULL_IMAGE",
+            "crop_part": null,
+            "max_num": 4,
+            "elapsed_ms": 34382.69,
+            "status": "ok"
+          }
+        ],
+        "vlm_call_total": 103880.6,
+        "skipped_cadastral_sections": [
+          "HEADER",
+          "raw"
+        ]
+      },
+      "total": 139441.1
+    },
+    "raw_response_file": "candidates_raw/CN_850_TN_TA.raw.json"
+  }
+}

@@ -1,0 +1,220 @@
+{
+  "sample_id": "CN_840_CD",
+  "source_file": "CN-840_CD.pdf",
+  "document_type": "CADASTRAL",
+  "label_status": "manual_checked_draft",
+  "label_source": "user_supplied_ocr_text",
+  "quality_tags": [
+    "legacy_certificate_replacement_note",
+    "has_diagram_edges",
+    "no_change_history",
+    "area_conflict_in_ocr"
+  ],
+  "ground_truth": {
+    "thong_tin_gcn": {
+      "so_phat_hanh": "CH 486599",
+      "so_vao_so_cap": "CH 01461",
+      "ngay_ky_cap": "14/09/2017",
+      "co_quan_cap": "ỦY BAN NHÂN DÂN HUYỆN TIÊN YÊN"
+    },
+    "chu_so_huu": [
+      {
+        "ho_ten": "NGUYỄN VĂN PHẬT",
+        "nam_sinh": "1955",
+        "cmnd_so": "190280650",
+        "dia_chi_thuong_tru": "Thôn Thác Bưởi 1, xã Tiên Lãng, huyện Tiên Yên, tỉnh Quảng Ninh"
+      }
+    ],
+    "thua_dat": {
+      "thua_dat_so": "98",
+      "to_ban_do_so": "40",
+      "dia_chi": "Thôn Xóm Nương, xã Tiên Lãng, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dien_tich_phap_ly": "651,1 m2",
+      "dien_tich_do_dac_moi": null,
+      "hinh_thuc_su_dung": "Riêng: đất ở 162,2 m2; đất trồng cây lâu năm 488,5 m2; chung: không m2",
+      "chi_tiet_su_dung": [
+        {
+          "muc_dich": "Đất ở tại nông thôn",
+          "dien_tich": "162,2 m2",
+          "thoi_han": "Lâu dài"
+        },
+        {
+          "muc_dich": "Đất trồng cây lâu năm",
+          "dien_tich": "488,5 m2",
+          "thoi_han": "Sử dụng đến ngày 12/11/2053"
+        }
+      ],
+      "nguon_goc": "Công nhận QSDĐ như giao đất không thu tiền sử dụng đất"
+    },
+    "nha_o": {
+      "loai_nha": "-/-",
+      "dia_chi": null,
+      "dien_tich_xay_dung_cu": null,
+      "dien_tich_san_cu": null,
+      "dien_tich_xay_dung_moi": null,
+      "dien_tich_san_moi": null,
+      "cap_hang": null,
+      "hinh_thuc_so_huu": null
+    },
+    "bang_toa_do_goc_ranh": {
+      "he_toa_do": null,
+      "diem_chi_tiet": [
+        {
+          "diem": "1",
+          "x": null,
+          "y": null,
+          "canh": "2.17"
+        },
+        {
+          "diem": "2",
+          "x": null,
+          "y": null,
+          "canh": "4.15"
+        },
+        {
+          "diem": "3",
+          "x": null,
+          "y": null,
+          "canh": "3.44"
+        },
+        {
+          "diem": "4",
+          "x": null,
+          "y": null,
+          "canh": "4.44"
+        },
+        {
+          "diem": "5",
+          "x": null,
+          "y": null,
+          "canh": "8.07"
+        },
+        {
+          "diem": "6",
+          "x": null,
+          "y": null,
+          "canh": "8.48"
+        },
+        {
+          "diem": "7",
+          "x": null,
+          "y": null,
+          "canh": "7.22"
+        },
+        {
+          "diem": "8",
+          "x": null,
+          "y": null,
+          "canh": "4.20"
+        },
+        {
+          "diem": "9",
+          "x": null,
+          "y": null,
+          "canh": "4.34"
+        },
+        {
+          "diem": "10",
+          "x": null,
+          "y": null,
+          "canh": "4.17"
+        },
+        {
+          "diem": "11",
+          "x": null,
+          "y": null,
+          "canh": "8.47"
+        },
+        {
+          "diem": "12",
+          "x": null,
+          "y": null,
+          "canh": "7.76"
+        },
+        {
+          "diem": "13",
+          "x": null,
+          "y": null,
+          "canh": "4.50"
+        },
+        {
+          "diem": "14",
+          "x": null,
+          "y": null,
+          "canh": "19.40"
+        },
+        {
+          "diem": "15",
+          "x": null,
+          "y": null,
+          "canh": "4.52"
+        },
+        {
+          "diem": "16",
+          "x": null,
+          "y": null,
+          "canh": "19.40"
+        },
+        {
+          "diem": "17",
+          "x": null,
+          "y": null,
+          "canh": "9.31"
+        },
+        {
+          "diem": "18",
+          "x": null,
+          "y": null,
+          "canh": "19.80"
+        },
+        {
+          "diem": "19",
+          "x": null,
+          "y": null,
+          "canh": "3.60"
+        },
+        {
+          "diem": "20",
+          "x": null,
+          "y": null,
+          "canh": "27.82"
+        },
+        {
+          "diem": "21",
+          "x": null,
+          "y": null,
+          "canh": "2.16"
+        },
+        {
+          "diem": "22",
+          "x": null,
+          "y": null,
+          "canh": "9.82"
+        }
+      ]
+    },
+    "lich_su_bien_dong": [],
+    "mortgage_status": null
+  },
+  "_review": {
+    "required": true,
+    "notes": "Created from user-supplied OCR text. Change-history table is blank in the provided OCR.",
+    "fields": {
+      "signer": {
+        "issue_signer": "Lương Ái Phát",
+        "position": "PHÓ CHỦ TỊCH"
+      },
+      "ghi_chu": [
+        "Không.",
+        "Thay thế GCNQSD đất số BQ 609444 do UBND huyện Tiên Yên cấp ngày 26/12/2016; số thứ tự vào sổ cấp giấy: 01366.",
+        "Tổng diện tích thửa đất: 651,1 m2."
+      ],
+      "ocr_uncertain_text": {
+        "so_vao_so_cap": "OCR ghi 'C.CN. CH 01461...'; giữ nguyên vì phần cuối không rõ.",
+        "diagram_table": "Bảng sơ đồ có cột 'Diện tích' nhưng giá trị dạng độ dài cạnh; mapped vào canh, để x/y null.",
+        "area_conflict": "Mục II ghi đất ở 162,2 m2 và đất trồng cây lâu năm 488,5 m2; ghi chú sơ đồ ghi đất ở 162,6 m2 và đất trồng cây lâu năm 488,6 m2. Map chi tiết sử dụng theo mục II, lưu khác biệt này để review.",
+        "area_in_words": "OCR bằng chữ ghi 'Sáu trăm năm mươi một mét vuông', thiếu phần phẩy một so với diện tích số 651,1 m2."
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "output": {
+    "filePath": "repomix-output.md",
+    "style": "markdown",
+    "removeComments": true,
+    "removeEmptyLines": true,
+    "showLineNumbers": true,
+    "copyToClipboard": false,
+    "topFilesLength": 5
+  },
+  "include": ["**/*"],
+  "ignore": {
+    "customPatterns": [
+      "**/node_modules/**",
+      "**/.next/**",
+      "**/.*",
+      "pnpm-lock.yaml",
+      "package-lock.json",
+      "yarn.lock",
+      "repomix-output.md",
+      "tsconfig.tsbuildinfo",
+      "public/**"
+    ],
+    "useGitignore": true,
+    "useDefaultPatterns": true
+  },
+  "security": {
+    "enableSecurityCheck": true
+  }
+}

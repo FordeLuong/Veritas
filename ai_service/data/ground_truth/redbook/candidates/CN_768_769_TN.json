@@ -1,0 +1,461 @@
+{
+  "sample_id": "CN_768_769_TN",
+  "source_file": "CN-768-769_TN..pdf",
+  "document_type": "CADASTRAL",
+  "prediction_source": "hybrid_api",
+  "engine": "hybrid",
+  "extracted_data": {
+    "thong_tin_gcn": {
+      "so_phat_hanh": "DB 308707",
+      "so_vao_so_cap": "CH 00130",
+      "ngay_ky_cap": "31/12/2021",
+      "co_quan_cap": "ỦY BAN NHÂN DÂN HUYỆN TIÊN YÊN"
+    },
+    "chu_so_huu": [
+      {
+        "ho_ten": "ĐỖ THANH DIỆN",
+        "nam_sinh": 1957,
+        "cmnd_so": "100710100",
+        "dia_chi_thuong_tru": "Thôn Hội Phố, xã Đông Hải, Huyện Tiên Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_goc": "Thôn Hội Phố, xã Đông Hải, Huyện Tiên Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_moi": "Thôn Hội Phố, xã Đông Hải, Huyện Tiên Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_normalized": false
+      },
+      {
+        "ho_ten": "NGUYỄN THỊ MINH",
+        "nam_sinh": 1963,
+        "cmnd_so": "100107835",
+        "dia_chi_thuong_tru": "Thôn Hội Phố, xã Đông Hải, huyện Tiên Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_goc": "Thôn Hội Phố, xã Đông Hải, huyện Tiên Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_moi": "Thôn Hội Phố, xã Đông Hải, huyện Tiên Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_normalized": false
+      }
+    ],
+    "thua_dat": {
+      "thua_dat_so": "666",
+      "to_ban_do_so": "114",
+      "dia_chi": "Thôn Hội Phố, xã Đông Hải, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dien_tich_phap_ly": "1657,2 m2",
+      "dien_tich_do_dac_moi": null,
+      "hinh_thuc_su_dung": "Riêng: 1457,2 m2 Đất trồng cây lâu năm; 92,8 m2 Cấp đổi",
+      "chi_tiet_su_dung": [
+        {
+          "muc_dich": "Thôn Hội Phố, xã Đông Hải, huyện Tiên Yên, tỉnh Quảng Ninh. Diện tích",
+          "dien_tich": "1657,2 m2",
+          "thoi_han": null
+        },
+        {
+          "muc_dich": "Đất trồng cây lâu năm",
+          "dien_tich": "1457,2 m2",
+          "thoi_han": "Lâu dài"
+        },
+        {
+          "muc_dich": "Cấp đổi",
+          "dien_tich": "92,8 m2",
+          "thoi_han": null
+        }
+      ],
+      "nguon_goc": "Công nhận QSDĐ như giao không tiên sử dụng đẩt",
+      "dia_chi_goc": "Thôn Hội Phố, xã Đông Hải, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dia_chi_moi": "Thôn Hội Phố, xã Đông Hải, huyện Tiên Yên, tỉnh Quảng Ninh"
+    },
+    "nha_o": {
+      "loai_nha": null,
+      "dia_chi": "Thôn Hội Phố, xã Đông Hải, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dien_tich_xay_dung_cu": null,
+      "dien_tich_san_cu": null,
+      "dien_tich_xay_dung_moi": null,
+      "dien_tich_san_moi": null,
+      "cap_hang": null,
+      "hinh_thuc_so_huu": null,
+      "dia_chi_goc": "Thôn Hội Phố, xã Đông Hải, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dia_chi_moi": "Thôn Hội Phố, xã Đông Hải, huyện Tiên Yên, tỉnh Quảng Ninh"
+    },
+    "bang_toa_do_goc_ranh": {
+      "he_toa_do": "VN-2000",
+      "diem_chi_tiet": [
+        {
+          "diem": "1",
+          "x": "2358098.430",
+          "y": "474086.440",
+          "canh": "27.00",
+          "canh_source": "ocr"
+        },
+        {
+          "diem": "1",
+          "x": "2358137.230",
+          "y": "474050.810",
+          "canh": "28.00",
+          "canh_source": "ocr"
+        },
+        {
+          "diem": "2",
+          "x": "2358131.640",
+          "y": "474065.480",
+          "canh": "37.17",
+          "canh_source": "calculated"
+        },
+        {
+          "diem": "2",
+          "x": "2358099.670",
+          "y": "474084.440",
+          "canh": "2.13",
+          "canh_source": "ocr"
+        },
+        {
+          "diem": "22",
+          "x": "2358102.910",
+          "y": "474039.830",
+          "canh": "29.00",
+          "canh_source": "ocr"
+        },
+        {
+          "diem": "22",
+          "x": "2358100.671",
+          "y": "474082.650",
+          "canh": "33.18",
+          "canh_source": "calculated"
+        },
+        {
+          "diem": "22",
+          "x": "2358130.130",
+          "y": "474067.390",
+          "canh": "30.00",
+          "canh_source": "ocr"
+        },
+        {
+          "diem": "4",
+          "x": "2358100.721",
+          "y": "474082.640",
+          "canh": "122287.95",
+          "canh_source": "calculated"
+        },
+        {
+          "diem": "22",
+          "x": "2235812.773",
+          "y": "474070.440",
+          "canh": "31.00",
+          "canh_source": "ocr"
+        },
+        {
+          "diem": "2",
+          "x": "2358099.230",
+          "y": "474080.830",
+          "canh": "21.34",
+          "canh_source": "calculated"
+        },
+        {
+          "diem": "2",
+          "x": "2358120.190",
+          "y": "474076.820",
+          "canh": "32.00",
+          "canh_source": "ocr"
+        },
+        {
+          "diem": "2",
+          "x": "2358097.651",
+          "y": "474079.200",
+          "canh": "18.94",
+          "canh_source": "calculated"
+        },
+        {
+          "diem": "2",
+          "x": "2358116.570",
+          "y": "474080.060",
+          "canh": "33.00",
+          "canh_source": "ocr"
+        },
+        {
+          "diem": "2",
+          "x": "2358096.500",
+          "y": "474080.110",
+          "canh": "17.13",
+          "canh_source": "calculated"
+        },
+        {
+          "diem": "2",
+          "x": "2358112.940",
+          "y": "474084.920",
+          "canh": "14.21",
+          "canh_source": "ocr"
+        },
+        {
+          "diem": "2",
+          "x": "2358124.590",
+          "y": "474043.170",
+          "canh": "34.00",
+          "canh_source": "ocr"
+        },
+        {
+          "diem": "2",
+          "x": "2358093.470",
+          "y": "474084.320",
+          "canh": "16.19",
+          "canh_source": "calculated"
+        },
+        {
+          "diem": "2",
+          "x": "2358106.970",
+          "y": "474093.260",
+          "canh": "35.00",
+          "canh_source": "ocr"
+        },
+        {
+          "diem": "2",
+          "x": "2358081.980",
+          "y": "474076.160",
+          "canh": "28.87",
+          "canh_source": "calculated"
+        },
+        {
+          "diem": "2",
+          "x": "2358105.710",
+          "y": "474092.600",
+          "canh": "36.00",
+          "canh_source": "ocr"
+        },
+        {
+          "diem": "2",
+          "x": "2358127.450",
+          "y": "474049.510",
+          "canh": "48.29",
+          "canh_source": "calculated"
+        },
+        {
+          "diem": "2",
+          "x": "2358104.680",
+          "y": "474092.100",
+          "canh": "9.87",
+          "canh_source": "ocr"
+        },
+        {
+          "diem": "2",
+          "x": "2358091.630",
+          "y": "474053.480",
+          "canh": "11.82",
+          "canh_source": "calculated"
+        },
+        {
+          "diem": "2",
+          "x": "2358103.144",
+          "y": "474050.810",
+          "canh": "7.43",
+          "canh_source": "calculated"
+        },
+        {
+          "diem": "12",
+          "x": "2358097.150",
+          "y": "474046.420",
+          "canh": "43.11",
+          "canh_source": "calculated"
+        },
+        {
+          "diem": "2",
+          "x": "2358101.950",
+          "y": "474089.260",
+          "canh": "122291.96",
+          "canh_source": "calculated"
+        },
+        {
+          "diem": "13",
+          "x": "2235810.000",
+          "y": "474042.800",
+          "canh": "122289.78",
+          "canh_source": "calculated"
+        },
+        {
+          "diem": "2",
+          "x": "2358099.770",
+          "y": "474087.550",
+          "canh": "1.74",
+          "canh_source": "calculated"
+        }
+      ]
+    },
+    "lich_su_bien_dong": [
+      {
+        "ngay_ky": null,
+        "noi_dung": "Thế chấp tại nông thôn: 200"
+      },
+      {
+        "ngay_ky": "01/05/2024",
+        "noi_dung": "Xóa nội dung thế chấp/ngăn chặn không hợp lệ liên quan đăng ký ngày 08/05/2023; mã OCR: 0862 11.000777.XC VP, ngày 01/05/2024."
+      }
+    ],
+    "mortgage_status": "Đã xóa nội dung thế chấp/ngăn chặn theo biến động ngày 01/05/2024"
+  },
+  "_meta": {
+    "status": "success",
+    "api_status": "success",
+    "vector_point_ids": [
+      "0e402bf1-5ef1-41d9-93d8-19ece817699f"
+    ],
+    "processing_time": 203.05754000000002,
+    "latency_breakdown_ms": {
+      "preprocessing": 12599.29,
+      "classification": 0.0,
+      "ocr_engine": 165907.11,
+      "refinement": 0.0,
+      "field_extraction": 22394.65,
+      "ai_fallback": 0.0,
+      "ocr_detail": {
+        "crops": [
+          {
+            "cluster_index": 0,
+            "section": "raw",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          },
+          {
+            "cluster_index": 1,
+            "section": "HEADER",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          },
+          {
+            "cluster_index": 2,
+            "section": "HEADER",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          },
+          {
+            "cluster_index": 3,
+            "section": "raw",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          },
+          {
+            "cluster_index": 4,
+            "section": "HEADER",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          },
+          {
+            "cluster_index": 5,
+            "section": "SECTION_I",
+            "vlm_calls": 1,
+            "status": "refined",
+            "elapsed_ms": 15096.63
+          },
+          {
+            "cluster_index": 6,
+            "section": "raw",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          },
+          {
+            "cluster_index": 7,
+            "section": "SECTION_II",
+            "vlm_calls": 2,
+            "status": "rejected:numerical_hallucination_detected (New number: 2064)",
+            "elapsed_ms": 60112.11
+          },
+          {
+            "cluster_index": 8,
+            "section": "SIGNATORY",
+            "vlm_calls": 1,
+            "status": "refined",
+            "elapsed_ms": 10648.55
+          },
+          {
+            "cluster_index": 9,
+            "section": "raw",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          },
+          {
+            "cluster_index": 10,
+            "section": "raw",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          },
+          {
+            "cluster_index": 11,
+            "section": "COORD_TABLE",
+            "vlm_calls": 0,
+            "status": "easyocr_table",
+            "elapsed_ms": 20577.46
+          },
+          {
+            "cluster_index": 12,
+            "section": "SECTION_IV",
+            "vlm_calls": 1,
+            "status": "refined",
+            "elapsed_ms": 36635.12
+          }
+        ],
+        "vlm_calls": [
+          {
+            "phase": "crop_refine",
+            "cluster_index": 5,
+            "section": "SECTION_I",
+            "crop_part": 0,
+            "max_num": 3,
+            "elapsed_ms": 15054.92,
+            "status": "ok"
+          },
+          {
+            "phase": "crop_refine",
+            "cluster_index": 7,
+            "section": "SECTION_II",
+            "crop_part": 0,
+            "max_num": 3,
+            "elapsed_ms": 47304.77,
+            "status": "ok"
+          },
+          {
+            "phase": "crop_refine",
+            "cluster_index": 7,
+            "section": "SECTION_II",
+            "crop_part": 1,
+            "max_num": 3,
+            "elapsed_ms": 11779.18,
+            "status": "ok"
+          },
+          {
+            "phase": "crop_refine",
+            "cluster_index": 8,
+            "section": "SIGNATORY",
+            "crop_part": 0,
+            "max_num": 3,
+            "elapsed_ms": 10633.22,
+            "status": "ok"
+          },
+          {
+            "phase": "crop_refine",
+            "cluster_index": 12,
+            "section": "SECTION_IV",
+            "crop_part": 0,
+            "max_num": 1,
+            "elapsed_ms": 36543.94,
+            "status": "ok"
+          },
+          {
+            "phase": "json_pass",
+            "cluster_index": null,
+            "section": "FULL_IMAGE",
+            "crop_part": null,
+            "max_num": 4,
+            "elapsed_ms": 12966.24,
+            "status": "ok"
+          }
+        ],
+        "vlm_call_total": 134282.27,
+        "skipped_cadastral_sections": [
+          "HEADER",
+          "raw"
+        ]
+      },
+      "total": 203057.54
+    },
+    "raw_response_file": "candidates_raw/CN_768_769_TN.raw.json"
+  }
+}

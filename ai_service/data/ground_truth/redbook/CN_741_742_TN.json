@@ -1,0 +1,170 @@
+{
+  "sample_id": "CN_741_742_TN",
+  "source_file": "CN-741-742_TN.pdf",
+  "document_type": "CADASTRAL",
+  "label_status": "manual_checked_draft",
+  "label_source": "user_supplied_first_two_pages_text",
+  "quality_tags": [
+    "first_two_pages_only",
+    "cap_doi_gcn",
+    "land_use_conversion",
+    "split_transfer_history"
+  ],
+  "ground_truth": {
+    "thong_tin_gcn": {
+      "so_phat_hanh": "CH 475891",
+      "so_vao_so_cap": "CH-02220",
+      "ngay_ky_cap": "27/12/2018",
+      "co_quan_cap": "ỦY BAN NHÂN DÂN HUYỆN TIÊN YÊN"
+    },
+    "chu_so_huu": [
+      {
+        "ho_ten": "LÊ VĂN CƯỜNG",
+        "nam_sinh": "1968",
+        "cmnd_so": "100513219",
+        "dia_chi_thuong_tru": "Thôn Thác Bưởi 1, xã Tiên Lãng, huyện Tiên Yên, tỉnh Quảng Ninh"
+      },
+      {
+        "ho_ten": "HÀ NGỌC HỒI",
+        "nam_sinh": "1971",
+        "cmnd_so": "100593290",
+        "dia_chi_thuong_tru": "Thôn Thác Bưởi 1, xã Tiên Lãng, huyện Tiên Yên, tỉnh Quảng Ninh"
+      }
+    ],
+    "thua_dat": {
+      "thua_dat_so": "43",
+      "to_ban_do_so": "48",
+      "dia_chi": "Thôn Thác Bưởi 1, xã Tiên Lãng, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dien_tich_phap_ly": "470,6 m2",
+      "dien_tich_do_dac_moi": null,
+      "hinh_thuc_su_dung": "Riêng: 470,6 m2; chung: Không",
+      "chi_tiet_su_dung": [
+        {
+          "muc_dich": "Đất ở",
+          "dien_tich": "378,2 m2",
+          "thoi_han": "Lâu dài"
+        },
+        {
+          "muc_dich": "Đất trồng cây lâu năm",
+          "dien_tich": "92,4 m2",
+          "thoi_han": "Đến ngày 21/08/2053"
+        }
+      ],
+      "nguon_goc": "Công nhận QSD đất như Nhà nước giao đất không thu tiền sử dụng đất"
+    },
+    "nha_o": {
+      "loai_nha": "-/-",
+      "dia_chi": null,
+      "dien_tich_xay_dung_cu": null,
+      "dien_tich_san_cu": null,
+      "dien_tich_xay_dung_moi": null,
+      "dien_tich_san_moi": null,
+      "cap_hang": null,
+      "hinh_thuc_so_huu": null
+    },
+    "bang_toa_do_goc_ranh": {
+      "he_toa_do": null,
+      "diem_chi_tiet": [
+        {
+          "diem": "1",
+          "x": null,
+          "y": null,
+          "canh": "17.00"
+        },
+        {
+          "diem": "2",
+          "x": null,
+          "y": null,
+          "canh": "15.24"
+        },
+        {
+          "diem": "3",
+          "x": null,
+          "y": null,
+          "canh": "3.49"
+        },
+        {
+          "diem": "4",
+          "x": null,
+          "y": null,
+          "canh": "11.31"
+        },
+        {
+          "diem": "5",
+          "x": null,
+          "y": null,
+          "canh": "11.49"
+        },
+        {
+          "diem": "6",
+          "x": null,
+          "y": null,
+          "canh": "1.49"
+        },
+        {
+          "diem": "7",
+          "x": null,
+          "y": null,
+          "canh": "11.79"
+        },
+        {
+          "diem": "8",
+          "x": null,
+          "y": null,
+          "canh": "4.58"
+        },
+        {
+          "diem": "9",
+          "x": null,
+          "y": null,
+          "canh": "2.21"
+        },
+        {
+          "diem": "10",
+          "x": null,
+          "y": null,
+          "canh": "13.72"
+        }
+      ]
+    },
+    "lich_su_bien_dong": [
+      {
+        "ngay_ky": "06/01/2021",
+        "noi_dung": "Đã tách thửa để chuyển nhượng một phần diện tích 83,4 m2 đất ở cho ông Dương Hỷ Năm, sinh năm 1953, CMND số 100107147, và bà Nông Thanh Xuân, sinh năm 1956, CMND số 101186195, thường trú thôn 7, Hải Yên, Móng Cái, tỉnh Quảng Ninh. Theo giấy biên nhận hồ sơ số 2019900402939 của Trung tâm Hành chính công huyện ngày 22/12/2020. Diện tích còn lại của ông Cường, bà Hồi: 294,8 m2 đất ở và 92,4 m2 đất trồng cây lâu năm."
+      },
+      {
+        "ngay_ky": "31/07/2025",
+        "noi_dung": "Chuyển mục đích 92,4 m2 đất trồng cây lâu năm thành đất ở theo Quyết định số 1454/QĐ-UBND ngày 09/06/2025 của UBND huyện Tiên Yên."
+      }
+    ],
+    "mortgage_status": null
+  },
+  "_review": {
+    "required": true,
+    "notes": "Remapped strictly from the user-supplied first-two-pages text only. No later-page/current-certificate fields were used.",
+    "fields": {
+      "replaced_certificate": {
+        "so_phat_hanh": "X 623634",
+        "ngay_cap": "21/08/2003",
+        "so_vao_so_cap": "584",
+        "co_quan_cap": "UBND huyện Tiên Yên"
+      },
+      "signer": {
+        "position": "PHÓ CHỦ TỊCH",
+        "name": "Lương Ái Phát"
+      },
+      "ghi_chu": [
+        "Cấp đổi lại giấy chứng nhận quyền sử dụng đất",
+        "Giấy chứng nhận này thay thế cho giấy chứng nhận quyền sử dụng đất ở số X 623634 do UBND huyện cấp ngày 21/08/2003; số vào sổ cấp giấy: 584"
+      ],
+      "area_text_conflict": {
+        "numeric": "470,6 m2",
+        "words": "Bốn trăm bảy mươi sáu mét vuông",
+        "used": "numeric"
+      },
+      "ocr_uncertain_text": {
+        "land_use_conversion_tail": "Đoạn sau quyết định chuyển mục đích có lỗi OCR, chỉ giữ phần chắc chắn về diện tích, quyết định và ngày quyết định."
+      }
+    }
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "sample_id": "CN_768_769_TN",
+  "source_file": "CN-768-769_TN..pdf",
+  "document_type": "CADASTRAL",
+  "label_status": "manual_checked_draft",
+  "label_source": "user_supplied_first_two_pages_text",
+  "quality_tags": [
+    "first_two_pages_only",
+    "revoked_certificate",
+    "cap_doi_gcn",
+    "has_coordinate_table",
+    "land_use_conversion"
+  ],
+  "ground_truth": {
+    "thong_tin_gcn": {
+      "so_phat_hanh": "DB 308707",
+      "so_vao_so_cap": "CH 00130",
+      "ngay_ky_cap": "31/12/2021",
+      "co_quan_cap": "ỦY BAN NHÂN DÂN HUYỆN TIÊN YÊN"
+    },
+    "chu_so_huu": [
+      {
+        "ho_ten": "ĐỖ THANH DIỆN",
+        "nam_sinh": "1957",
+        "cmnd_so": "100710100",
+        "dia_chi_thuong_tru": "Thôn Hội Phố, xã Đông Hải, huyện Tiên Yên, tỉnh Quảng Ninh"
+      },
+      {
+        "ho_ten": "NGUYỄN THỊ MINH",
+        "nam_sinh": "1963",
+        "cmnd_so": "100107835",
+        "dia_chi_thuong_tru": "Thôn Hội Phố, xã Đông Hải, huyện Tiên Yên, tỉnh Quảng Ninh"
+      }
+    ],
+    "thua_dat": {
+      "thua_dat_so": "666",
+      "to_ban_do_so": "114",
+      "dia_chi": "Thôn Hội Phố, xã Đông Hải, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dien_tich_phap_ly": "1657,2 m2",
+      "dien_tich_do_dac_moi": null,
+      "hinh_thuc_su_dung": "Sử dụng riêng",
+      "chi_tiet_su_dung": [
+        {
+          "muc_dich": "Đất ở tại nông thôn",
+          "dien_tich": "200,0 m2",
+          "thoi_han": "Lâu dài"
+        },
+        {
+          "muc_dich": "Đất trồng cây lâu năm",
+          "dien_tich": "1457,2 m2",
+          "thoi_han": "Đến ngày 01/07/2064"
+        }
+      ],
+      "nguon_goc": "Công nhận QSDĐ như giao đất không thu tiền sử dụng đất"
+    },
+    "nha_o": {
+      "loai_nha": "-/-",
+      "dia_chi": null,
+      "dien_tich_xay_dung_cu": null,
+      "dien_tich_san_cu": null,
+      "dien_tich_xay_dung_moi": null,
+      "dien_tich_san_moi": null,
+      "cap_hang": null,
+      "hinh_thuc_so_huu": null
+    },
+    "bang_toa_do_goc_ranh": {
+      "he_toa_do": "VN-2000",
+      "diem_chi_tiet": [
+        { "diem": "1", "x": "2538137.25", "y": "474045.81", "canh": "15.70" },
+        { "diem": "2", "x": "2538131.16", "y": "474045.45", "canh": "2.42" },
+        { "diem": "3", "x": "2538130.17", "y": "474045.39", "canh": "1.77" },
+        { "diem": "4", "x": "2538127.75", "y": "474047.44", "canh": "3.89" },
+        { "diem": "5", "x": "2538120.12", "y": "474047.82", "canh": "9.88" },
+        { "diem": "6", "x": "2538116.45", "y": "474048.06", "canh": "4.86" },
+        { "diem": "7", "x": "2538115.29", "y": "474048.92", "canh": "6.07" },
+        { "diem": "8", "x": "2538106.80", "y": "474049.26", "canh": "10.26" },
+        { "diem": "9", "x": "2538105.71", "y": "474049.60", "canh": "1.42" },
+        { "diem": "10", "x": "2538104.68", "y": "474092.16", "canh": "1.14" },
+        { "diem": "11", "x": "2538101.44", "y": "474090.26", "canh": "1.75" },
+        { "diem": "12", "x": "2538101.95", "y": "474089.26", "canh": "2.33" },
+        { "diem": "13", "x": "2538099.77", "y": "474087.53", "canh": "2.77" },
+        { "diem": "14", "x": "2538098.43", "y": "474086.64", "canh": "1.74" },
+        { "diem": "15", "x": "2538099.96", "y": "474084.44", "canh": "2.35" },
+        { "diem": "16", "x": "2538100.67", "y": "474082.65", "canh": "2.05" },
+        { "diem": "17", "x": "2538100.72", "y": "474082.64", "canh": "0.05" },
+        { "diem": "18", "x": "2538102.23", "y": "474080.83", "canh": "2.34" },
+        { "diem": "19", "x": "2538102.65", "y": "474079.20", "canh": "2.27" },
+        { "diem": "20", "x": "2538096.56", "y": "474081.11", "canh": "1.47" },
+        { "diem": "21", "x": "2538093.91", "y": "474084.32", "canh": "5.22" },
+        { "diem": "22", "x": "2538091.96", "y": "474076.16", "canh": "14.04" },
+        { "diem": "23", "x": "2538085.85", "y": "474067.32", "canh": "7.53" },
+        { "diem": "24", "x": "2538091.15", "y": "474053.48", "canh": "15.10" },
+        { "diem": "25", "x": "2538097.13", "y": "474046.42", "canh": "0.96" },
+        { "diem": "26", "x": "2538100.05", "y": "474042.80", "canh": "4.64" },
+        { "diem": "27", "x": "2535101.66", "y": "474042.78", "canh": "0.61" },
+        { "diem": "28", "x": "2535101.97", "y": "474041.74", "canh": "1.67" },
+        { "diem": "29", "x": "2535102.99", "y": "474039.83", "canh": "2.13" },
+        { "diem": "30", "x": "2535101.53", "y": "474040.19", "canh": "0.72" },
+        { "diem": "31", "x": "2535103.98", "y": "474041.54", "canh": "2.00" },
+        { "diem": "32", "x": "2535101.87", "y": "474042.35", "canh": "2.06" },
+        { "diem": "33", "x": "2535116.46", "y": "474042.36", "canh": "2.53" },
+        { "diem": "34", "x": "2535124.59", "y": "474042.17", "canh": "14.21" },
+        { "diem": "35", "x": "2535126.53", "y": "474048.46", "canh": "16.65" },
+        { "diem": "36", "x": "2535127.49", "y": "474049.51", "canh": "13.88" },
+        { "diem": "1", "x": "2538137.23", "y": "474050.81", "canh": "9.87" }
+      ]
+    },
+    "lich_su_bien_dong": [
+      {
+        "ngay_ky": "31/10/2025",
+        "noi_dung": "Chuyển mục đích 300 m2 đất trồng cây lâu năm sang đất ở theo giấy phép/quyết định số 1341/GP-UBND ngày 21/01/2021. Diện tích hiện tại: 400 m2 đất ở và 1257,2 m2 đất trồng cây lâu năm."
+      }
+    ],
+    "mortgage_status": null
+  },
+  "_review": {
+    "required": true,
+    "notes": "Mapped strictly from the user-supplied first-two-pages text only. No later-page/current-certificate fields were used.",
+    "fields": {
+      "revoked_status": "ĐÃ THU HỒI",
+      "replaced_certificate": {
+        "so_phat_hanh": "T 990390",
+        "ngay_cap": "25/02/2003"
+      },
+      "signer": {
+        "position": "PHÓ CHỦ TỊCH",
+        "name": "Vi Quốc Phương"
+      },
+      "ghi_chu": [
+        "Cấp đổi giấy chứng nhận QSD đất này thay thế cho giấy chứng nhận QSD đất số T 990390 cấp ngày 25/02/2003.",
+        "Thửa đất có 92,8 m2 đất ở và 176,3 m2 đất trồng cây lâu năm nằm trong chỉ giới HLD thôn.",
+        "Được giới hạn bởi các điểm 1,2,...,36,1."
+      ],
+      "area_text_conflict": {
+        "numeric": "1657,2 m2",
+        "words": "Một nghìn sáu trăm năm mươi bảy mét vuông",
+        "used": "numeric"
+      },
+      "coordinate_normalization": "Coordinate values were normalized from OCR form like '2,538,137,25' to decimal strings like '2538137.25'. Values are kept as supplied even where OCR appears suspicious.",
+      "uncertain_fields": {
+        "coordinate_points_27_to_36": "Supplied OCR uses X values beginning 2,535,... while surrounding points use 2,538,...; kept as supplied.",
+        "point_10_y": "Supplied OCR reads 474,092,16; kept as 474092.16.",
+        "land_use_conversion_text": "OCR text for the 31/10/2025 conversion row is noisy; normalized only the clear date, area, decision/permit code, and resulting areas."
+      }
+    }
+  }
+}

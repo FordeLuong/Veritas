@@ -1,0 +1,267 @@
+{
+  "sample_id": "CN_745_746_TN",
+  "source_file": "CN-745_746_TN.pdf",
+  "document_type": "CADASTRAL",
+  "prediction_source": "hybrid_api",
+  "engine": "hybrid",
+  "extracted_data": {
+    "thong_tin_gcn": {
+      "so_phat_hanh": "DH 599452",
+      "so_vao_so_cap": "CH-0229",
+      "ngay_ky_cap": "23/02/2023",
+      "co_quan_cap": "ỦY BAN NHÂN DÂN HUYỆN TIÊN YÊN"
+    },
+    "chu_so_huu": [
+      {
+        "ho_ten": "THỊ MÚI",
+        "nam_sinh": 1986,
+        "cmnd_so": "022186007213",
+        "dia_chi_thuong_tru": "thôn Hà Đông, xã Hải Lạng, huyện Tiên Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_goc": "thôn Hà Đông, xã Hải Lạng, huyện Tiên Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_moi": "thôn Hà Đông, xã Hải Lạng, huyện Tiên Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_normalized": false
+      },
+      {
+        "ho_ten": "LÝ VĂN NAM",
+        "nam_sinh": 1980,
+        "cmnd_so": "020080000911",
+        "dia_chi_thuong_tru": "thôn Hà Dong Hải Lang huyện Tiên Yên tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_goc": "thôn Hà Dong Hải Lang huyện Tiên Yên tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_moi": "thôn Hà Dong Hải Lang huyện Tiên Yên tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_normalized": false
+      }
+    ],
+    "thua_dat": {
+      "thua_dat_so": "25",
+      "to_ban_do_so": null,
+      "dia_chi": "thôn Bình h, xã Hải Lang, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dien_tich_phap_ly": "250876 m2",
+      "dien_tich_do_dac_moi": null,
+      "hinh_thuc_su_dung": "Riêng: 2000,0 m2 m2 trồng thủy sản; 5087,6 m2 m2 trồng thủy sản; chung: Không",
+      "chi_tiet_su_dung": [
+        {
+          "muc_dich": "Nuôi trồng thủy sản",
+          "dien_tich": "2000,0 m2",
+          "thoi_han": "Đến ngày 01/7/2064",
+          "hinh_thuc": "Giao đất"
+        },
+        {
+          "muc_dich": "Nuôi trồng thủy sản",
+          "dien_tich": "5087,6 m2",
+          "thoi_han": "Từ ngày 01/01/2022 đến ngày 01/01/2042",
+          "hinh_thuc": "Thuê đất"
+        }
+      ],
+      "nguon_goc": "Nhà nước giao đất không thu tiền sử dụng đất diện tích 20000 m2; Nhà nước cho thuê đất trả tiền hằng năm diện tích 5087,6 m2",
+      "dia_chi_goc": "thôn Bình h, xã Hải Lang, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dia_chi_moi": "thôn Bình h, xã Hải Lang, huyện Tiên Yên, tỉnh Quảng Ninh"
+    },
+    "nha_o": {
+      "loai_nha": "-/-",
+      "dia_chi": null,
+      "dien_tich_xay_dung_cu": null,
+      "dien_tich_san_cu": null,
+      "dien_tich_xay_dung_moi": null,
+      "dien_tich_san_moi": null,
+      "cap_hang": null,
+      "hinh_thuc_so_huu": null,
+      "dia_chi_goc": null,
+      "dia_chi_moi": null
+    },
+    "bang_toa_do_goc_ranh": {
+      "he_toa_do": null,
+      "diem_chi_tiet": [
+        {
+          "diem": null,
+          "x": null,
+          "y": null,
+          "canh": null
+        }
+      ]
+    },
+    "lich_su_bien_dong": [
+      {
+        "ngay_ky": null,
+        "noi_dung": null
+      }
+    ],
+    "mortgage_status": "None"
+  },
+  "_meta": {
+    "status": "success",
+    "api_status": "success",
+    "vector_point_ids": [
+      "126fe6d0-53f1-443f-98b2-45605d727e55"
+    ],
+    "processing_time": 62.93078,
+    "latency_breakdown_ms": {
+      "preprocessing": 8318.96,
+      "classification": 0.0,
+      "ocr_engine": 52556.36,
+      "refinement": 0.0,
+      "field_extraction": 621.77,
+      "ai_fallback": 0.0,
+      "ocr_detail": {
+        "crops": [
+          {
+            "cluster_index": 0,
+            "section": "SUPPLEMENT",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          },
+          {
+            "cluster_index": 1,
+            "section": "SUPPLEMENT",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          },
+          {
+            "cluster_index": 2,
+            "section": "raw",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          },
+          {
+            "cluster_index": 3,
+            "section": "HEADER",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          },
+          {
+            "cluster_index": 4,
+            "section": "raw",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          },
+          {
+            "cluster_index": 5,
+            "section": "SECTION_I",
+            "vlm_calls": 1,
+            "status": "refined",
+            "elapsed_ms": 7966.26
+          },
+          {
+            "cluster_index": 6,
+            "section": "raw",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          },
+          {
+            "cluster_index": 7,
+            "section": "SECTION_II",
+            "vlm_calls": 2,
+            "status": "rejected:area_discrepancy (VLM:20.000 vs OCR:25.087)",
+            "elapsed_ms": 18894.9
+          },
+          {
+            "cluster_index": 8,
+            "section": "SIGNATORY",
+            "vlm_calls": 1,
+            "status": "refined",
+            "elapsed_ms": 5845.84
+          },
+          {
+            "cluster_index": 9,
+            "section": "SECTION_II",
+            "vlm_calls": 1,
+            "status": "rejected:MISSING: Mục đích sử dụng (mục đ)",
+            "elapsed_ms": 3023.31
+          },
+          {
+            "cluster_index": 10,
+            "section": "raw",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          },
+          {
+            "cluster_index": 11,
+            "section": "SECTION_IV",
+            "vlm_calls": 1,
+            "status": "refined",
+            "elapsed_ms": 2134.05
+          }
+        ],
+        "vlm_calls": [
+          {
+            "phase": "crop_refine",
+            "cluster_index": 5,
+            "section": "SECTION_I",
+            "crop_part": 0,
+            "max_num": 3,
+            "elapsed_ms": 7917.62,
+            "status": "ok"
+          },
+          {
+            "phase": "crop_refine",
+            "cluster_index": 7,
+            "section": "SECTION_II",
+            "crop_part": 0,
+            "max_num": 3,
+            "elapsed_ms": 13401.82,
+            "status": "ok"
+          },
+          {
+            "phase": "crop_refine",
+            "cluster_index": 7,
+            "section": "SECTION_II",
+            "crop_part": 1,
+            "max_num": 3,
+            "elapsed_ms": 5387.29,
+            "status": "ok"
+          },
+          {
+            "phase": "crop_refine",
+            "cluster_index": 8,
+            "section": "SIGNATORY",
+            "crop_part": 0,
+            "max_num": 3,
+            "elapsed_ms": 5822.96,
+            "status": "ok"
+          },
+          {
+            "phase": "crop_refine",
+            "cluster_index": 9,
+            "section": "SECTION_II",
+            "crop_part": 0,
+            "max_num": 3,
+            "elapsed_ms": 3011.64,
+            "status": "ok"
+          },
+          {
+            "phase": "crop_refine",
+            "cluster_index": 11,
+            "section": "SECTION_IV",
+            "crop_part": 0,
+            "max_num": 1,
+            "elapsed_ms": 2121.8,
+            "status": "ok"
+          },
+          {
+            "phase": "json_pass",
+            "cluster_index": null,
+            "section": "FULL_IMAGE",
+            "crop_part": null,
+            "max_num": 4,
+            "elapsed_ms": 9857.71,
+            "status": "ok"
+          }
+        ],
+        "vlm_call_total": 47520.84,
+        "skipped_cadastral_sections": [
+          "HEADER",
+          "SUPPLEMENT",
+          "raw"
+        ]
+      },
+      "total": 62930.78
+    },
+    "raw_response_file": "candidates_raw/CN_745_746_TN.raw.json"
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "sample_id": "CN_689_690_TN",
+  "source_file": "CN-689-690_TN.pdf",
+  "document_type": "CADASTRAL",
+  "label_status": "manual_checked_draft",
+  "label_source": "user_supplied_ocr_text",
+  "quality_tags": [
+    "legacy_certificate_replacement_note",
+    "change_history",
+    "partial_transfer_history"
+  ],
+  "ground_truth": {
+    "thong_tin_gcn": {
+      "so_phat_hanh": "CU 499271",
+      "so_vao_so_cap": "CH-018/02",
+      "ngay_ky_cap": "23/09/2020",
+      "co_quan_cap": "ỦY BAN NHÂN DÂN HUYỆN TIÊN YÊN"
+    },
+    "chu_so_huu": [
+      {
+        "ho_ten": "VŨ VĂN KHÔI",
+        "nam_sinh": "1964",
+        "cmnd_so": "100394500",
+        "dia_chi_thuong_tru": "Thôn Thượng, xã Đồng Rui, huyện Tiên Yên, tỉnh Quảng Ninh"
+      },
+      {
+        "ho_ten": "BÙI THỊ MAI",
+        "nam_sinh": "1967",
+        "cmnd_so": "100431256",
+        "dia_chi_thuong_tru": "Thôn Thượng, xã Đồng Rui, huyện Tiên Yên, tỉnh Quảng Ninh"
+      }
+    ],
+    "thua_dat": {
+      "thua_dat_so": "39",
+      "to_ban_do_so": "66",
+      "dia_chi": "Thôn Thường, xã Đồng Rui, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dien_tich_phap_ly": "722,8 m2",
+      "dien_tich_do_dac_moi": null,
+      "hinh_thuc_su_dung": "Riêng: 722,8 m2; chung: Không",
+      "chi_tiet_su_dung": [
+        {
+          "muc_dich": "Đất ở nông thôn",
+          "dien_tich": "300 m2",
+          "thoi_han": "Ổn định lâu dài"
+        },
+        {
+          "muc_dich": "Đất trồng cây lâu năm",
+          "dien_tich": "422,8 m2",
+          "thoi_han": "50 năm kể từ ngày ký"
+        }
+      ],
+      "nguon_goc": "Nhà nước CNQSD đất như giao đất không thu tiền"
+    },
+    "nha_o": {
+      "loai_nha": "-/-",
+      "dia_chi": null,
+      "dien_tich_xay_dung_cu": null,
+      "dien_tich_san_cu": null,
+      "dien_tich_xay_dung_moi": null,
+      "dien_tich_san_moi": null,
+      "cap_hang": null,
+      "hinh_thuc_so_huu": null
+    },
+    "bang_toa_do_goc_ranh": {
+      "he_toa_do": null,
+      "diem_chi_tiet": []
+    },
+    "lich_su_bien_dong": [
+      {
+        "ngay_ky": "06/09/2021",
+        "noi_dung": "Đã tách thửa để chuyển nhượng một phần diện tích là 240,5 m2, gồm 100 m2 đất ở và 140,5 m2 đất trồng cây lâu năm, cho ông Vũ Thế Anh, sinh năm 1986, CCCD số 02208006387, thường trú thôn Thường, xã Đồng Rui, huyện Tiên Yên, tỉnh Quảng Ninh. Diện tích còn lại của ông Khôi, bà Mai là 482,3 m2, gồm 200 m2 đất ở và 282,3 m2 đất trồng cây lâu năm. Theo mã biên nhận hồ sơ Hành chính công số 2119900401835 ngày 29/07/2021. Xác nhận: GIÁM ĐỐC Lương Ngọc Chanh."
+      }
+    ],
+    "mortgage_status": null
+  },
+  "_review": {
+    "required": true,
+    "notes": "Created from user-supplied OCR text. Coordinate/diagram data was not provided as structured values, so coordinate fields are left null/empty.",
+    "fields": {
+      "signer": {
+        "issue_signer": "Vì Quốc Phương",
+        "position": "PHÓ CHỦ TỊCH"
+      },
+      "ghi_chu": [
+        "Giấy chứng nhận này thay thế cho giấy chứng nhận quyền sử dụng đất ở số X 492029 do UBND huyện cấp ngày 17/07/2003; số vào sổ cấp giấy: CH - 319/07b."
+      ],
+      "post_transfer_parties": {
+        "transferee_2021": {
+          "ho_ten": "VŨ THẾ ANH",
+          "nam_sinh": "1986",
+          "cmnd_so": "02208006387",
+          "dia_chi_thuong_tru": "Thôn Thường, xã Đồng Rui, huyện Tiên Yên, tỉnh Quảng Ninh",
+          "dien_tich_nhan_chuyen_nhuong": "240,5 m2"
+        }
+      },
+      "remaining_area_after_change": {
+        "ngay_ky": "06/09/2021",
+        "tong_dien_tich": "482,3 m2",
+        "dat_o": "200 m2",
+        "dat_trong_cay_lau_nam": "282,3 m2"
+      },
+      "ocr_uncertain_text": {
+        "so_vao_so_cap": "OCR ghi 'CH-...A.11102'; giữ nguyên vì phần giữa bị thiếu/không rõ.",
+        "dia_chi_thua_dat": "OCR ghi thửa đất ở 'thôn Thường, xã Đồng Rui', trong khi địa chỉ chủ sử dụng là 'thôn Thượng, xã Đồng Rui'; giữ theo từng đoạn OCR."
+      }
+    }
+  }
+}

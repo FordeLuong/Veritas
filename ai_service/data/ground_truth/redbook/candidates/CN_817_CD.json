@@ -1,0 +1,378 @@
+{
+  "sample_id": "CN_817_CD",
+  "source_file": "CN-817_CD.pdf",
+  "document_type": "CADASTRAL",
+  "prediction_source": "hybrid_api",
+  "engine": "hybrid",
+  "extracted_data": {
+    "thong_tin_gcn": {
+      "so_phat_hanh": "CU 499066",
+      "so_vao_so_cap": "CH-851004.00",
+      "ngay_ky_cap": "16/09/2020",
+      "co_quan_cap": "UỶ BAN NHÂN DÂN HUYỆN TIÊN YÊL"
+    },
+    "chu_so_huu": [
+      {
+        "ho_ten": "HOÀNG VĂN HIỀN (SINH NĂM",
+        "nam_sinh": 1988,
+        "cmnd_so": "022088006177",
+        "dia_chi_thuong_tru": "ông Hoàng Văn Hiền (Sinh năm: 1988); CCCD: 022088006177) cùng vợ là Nguyễn Thùy Linh (Sinh năm: 1994); CMND: 101204265, Tên Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_goc": "ông Hoàng Văn Hiền (Sinh năm: 1988); CCCD: 022088006177) cùng vợ là Nguyễn Thùy Linh (Sinh năm: 1994); CMND: 101204265, Tên Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_moi": "ông Hoàng Văn Hiền (Sinh năm: 1988); CCCD: 022088006177) cùng vợ là Nguyễn Thùy Linh (Sinh năm: 1994); CMND: 101204265, Tên Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_normalized": false
+      },
+      {
+        "ho_ten": "VŨ VĂN HOÀNG",
+        "nam_sinh": 1990,
+        "cmnd_so": "101087782",
+        "dia_chi_thuong_tru": "Thôn Đồng Châu, xã Tiên Lãng, huyện Tiên Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_goc": "Thôn Đồng Châu, xã Tiên Lãng, huyện Tiên Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_moi": "Thôn Đồng Châu, xã Tiên Lãng, huyện Tiên Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_normalized": false
+      },
+      {
+        "ho_ten": "CHÙA THỊ THU",
+        "nam_sinh": 1992,
+        "cmnd_so": "101087367",
+        "dia_chi_thuong_tru": "Thôn Đồng Châu, xã Tiên Láng, huyện Tiên Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_goc": "Thôn Đồng Châu, xã Tiên Láng, huyện Tiên Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_moi": "Thôn Đồng Châu, xã Tiên Láng, huyện Tiên Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_normalized": false
+      }
+    ],
+    "thua_dat": {
+      "thua_dat_so": "510",
+      "to_ban_do_so": null,
+      "dia_chi": "Đia chỉ thôn Đổng Châu, Tiên Lãng, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dien_tich_phap_ly": "400 m2",
+      "dien_tich_do_dac_moi": null,
+      "hinh_thuc_su_dung": "Riêng: 400 m2 Đất ở tại nông thôn; chung: Không",
+      "chi_tiet_su_dung": [
+        {
+          "muc_dich": "Đất ở tại nông thôn",
+          "dien_tich": "400 m2",
+          "thoi_han": "Lâu dài"
+        }
+      ],
+      "nguon_goc": "Nhà nước giao đất tiền sử dung đất Áhà",
+      "dia_chi_goc": "Đia chỉ thôn Đổng Châu, Tiên Lãng, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dia_chi_moi": "Đia chỉ thôn Đổng Châu, Tiên Lãng, huyện Tiên Yên, tỉnh Quảng Ninh"
+    },
+    "nha_o": {
+      "loai_nha": null,
+      "dia_chi": "Đia chỉ thôn Đổng Châu, Tiên Lãng, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dien_tich_xay_dung_cu": null,
+      "dien_tich_san_cu": null,
+      "dien_tich_xay_dung_moi": null,
+      "dien_tich_san_moi": null,
+      "cap_hang": null,
+      "hinh_thuc_so_huu": null,
+      "dia_chi_goc": "Đia chỉ thôn Đổng Châu, Tiên Lãng, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dia_chi_moi": "Đia chỉ thôn Đổng Châu, Tiên Lãng, huyện Tiên Yên, tỉnh Quảng Ninh"
+    },
+    "bang_toa_do_goc_ranh": {
+      "he_toa_do": "VN-2000",
+      "diem_chi_tiet": [
+        {
+          "diem": "1",
+          "x": "2357631.083",
+          "y": "465669.857",
+          "canh": "4.00",
+          "canh_source": "ocr"
+        },
+        {
+          "diem": "2",
+          "x": "2357627.246",
+          "y": "465672.048",
+          "canh": "9.00",
+          "canh_source": "ocr"
+        },
+        {
+          "diem": "3",
+          "x": "2357617.874",
+          "y": "465674.750",
+          "canh": "19.00",
+          "canh_source": "ocr"
+        },
+        {
+          "diem": "4",
+          "x": "2357598.993",
+          "y": "465662.300",
+          "canh": "12.00",
+          "canh_source": "ocr"
+        },
+        {
+          "diem": "5",
+          "x": "2357599.360",
+          "y": "465659.200",
+          "canh": "7.05",
+          "canh_source": "calculated"
+        },
+        {
+          "diem": "6",
+          "x": "2357606.400",
+          "y": "465659.500",
+          "canh": "7.67",
+          "canh_source": "calculated"
+        },
+        {
+          "diem": "7",
+          "x": "2357613.940",
+          "y": "465658.100",
+          "canh": "6.93",
+          "canh_source": "calculated"
+        },
+        {
+          "diem": "8",
+          "x": "2357620.850",
+          "y": "465657.600",
+          "canh": "13.61",
+          "canh_source": "calculated"
+        },
+        {
+          "diem": "9",
+          "x": "2357629.140",
+          "y": "465668.400",
+          "canh": "11.00",
+          "canh_source": "ocr"
+        }
+      ]
+    },
+    "lich_su_bien_dong": [
+      {
+        "ngay_ky": "14/01/2021",
+        "noi_dung": "Đã chuyển nhượng toàn bộ diện tích AOOm2 đất cho ông Lê Văn Bình, sinh năm 1973 CMND sô 100630227; cùng bà Nguyễn Thị năm 1975, CMND 100646248; thường trú: Đồng Châu, xã Tiên Lãng, huyện Tiên Yên tỉnh 2o09)12 m2 Theo mã biên nhận hồ số 2019900403020 Trung hành chính công nhâp gà) 30/12/2020. @WNgoc {hamk dung ẵ : Ván Sinh 2x & tâm Ylg"
+      },
+      {
+        "ngay_ky": "04/05/2021",
+        "noi_dung": ": uyến nhuọng quyền sử du ng một phân diện tích 120m2đấ ông Hoàng Vắn Hiên (Sinh nẳm: 1988); CCCD: 022088006177) cùng vợ là Nguyễn Thùy Linh (Sinh năm: 1994); CMND: 101204265 Thác Bưởi Tiên Lãng, huyện Tiên Yên. tỉnh Ouảng Ninh theo đông chuvên nhượn QSD đất 369 được UBND Tiên Lãng chứng thực ngày 23/11/2021. Tông diện tích Bình. Bắc , 7m đât ở --- GIẤY CHỨNG NHÂN"
+      },
+      {
+        "ngay_ky": "04/05/2021",
+        "noi_dung": ": uyến nhuọng quyền sử du ng một phân diện tích 120m2đấ ông Hoàng Vắn Hiên (Sinh nẳm: 1988); CCCD: 022088006177) cùng vợ là Nguyễn Thùy Linh (Sinh năm: 1994); CMND: 101204265 Thác Bưởi Tiên Lãng, huyện Tiên Yên. tỉnh Ouảng Ninh theo đông chuvên nhượn QSD đất 369 được UBND Tiên Lãng chứng thực ngày 23/11/2021. Tông diện tích Bình. Bắc , 7m đât ở Jqnyzn Jlbùmn SEk6i --- 2357631.083 m2 thay đổi sau cấp giấy chúng nhận Nôi dung thay đổi cơ sở pháp lý Xác nhân của cơ quan thâm auyên ~AM Đ6 14/1/2021: Đã chuyển nhượng toàn bộ diện tích AOOm2 đất cho ông Lê Văn Bình, sinh năm 1973 CMND sô 100630227; cùng bà Nguyễn Thị năm 1975, CMND 100646248; thường trú: Đồng Châu, xã Tiên Lãng, huyện Tiên Yên tỉnh 2o09)12 m2 Theo mã biên nhận hồ số 2019900403020 Trung tâm hành chính công nhâp gà) 30/12/2020. Ylg @WNgoc {hamk [RAW_SIGNATORY] Nội dung thay đổi cơ sở pháp Xác nhận của cơ quan thâm quyên"
+      },
+      {
+        "ngay_ky": "04/05/2021",
+        "noi_dung": ": Đã chuy 1g quyên dụng một diên tích là 91,3 m2 đấ ở cho ông Lê Văn Hán (Sinh năm: 1961; CMN 100317675) đia thôn Thủy Cơ. Tiên Lãng, huyện Tiên Yên, tỉnh vKJ PHÒn Quảng Ninh theo Hợp đông ' nhuợng quyển sử dung đất số 93 được UBND xã Tiên Lãng chứng thực (ouvekw ngàv 16/4/2021 Tổng diên tích sử dụng còn lại của ông Bình, Băc 308,7m đât ở okuon HHimn %hôi Jqnyzn Jlbùmn SEk6i --- Tiên Yên, ngày// 6 tháng năm 2020 TM. UỶ BAN NHÂN DÂN HUYỆN TIÊN YÊl PHÓ Phạm Văn Hoài [RAW_CODES] CU 499066 m2 dung thay đổi cơ sở pháp lý"
+      },
+      {
+        "ngay_ky": "09/12/2021",
+        "noi_dung": ": Đã chuyển nhượng quyền sử dụng một diên tích là 91,3đá ở cho ông Lê Văn Hán (Sinh năm: 1961; CMND số: 10031767) đia thôn Thủy Cơ. Tiên Lãng, huyện Tiên Yên, tỉnh vKJ PHÒn Quảng Ninh theo Hợp đông ' nhuợng quyển sử dụng đất số 93 được UBND xã Tiên Lãng chứng thực (ouvev ngàv 16/4/2021 Tổng diện tích sử dụng còn lại của ông Bình, Băc 308,7m đât ở okuon HHimn %hôi Xác nhận của cơ quan quyên thâm Jqnyzn Jlbùmn SEk6i Nội dung thay đổi cơ sở pháp Xác nhận của cơ quan thâm quyên diên tích là 91,3 m2 đấ ở cho ông Lê Văn Hán thôn Thủy Cơ. Tiên Lãng, huyện Tiên Yên, tỉnh vKJ PHÒn Quảng Ninh theo Hợp đông ' nhuợng quyển sử ngàv 16/4/2021 Tổng diên tích sử dụng còn lại của ông Ngày 09/12/2021: Đã chuyển nhượng quyền sử dụng một phần diện tích là 120m² đất ở cho ông Hoàng Văn Hiền (Sinh năm: 1988); CCCD: 022088006177) cùng vợ là Nguyễn Thùy Linh (Sinh năm: 1994); CMND: 101204265. Tên Yên, tỉnh Ouảng Ninh theo đông chuvens QSD đất số 369 được UBND Tiên Lãng chứng thực ngày 23/11/2021. Tổng diện tíc..."
+      },
+      {
+        "ngay_ky": "11/04/2025",
+        "noi_dung": "Thu hồi toàn bộ quyền sử dụng đất của Lý Thị Lan, CCCD: 022167003600. Mã hồ sơ 000419.1.K.001."
+      }
+    ],
+    "mortgage_status": "None"
+  },
+  "_meta": {
+    "status": "success",
+    "api_status": "success",
+    "vector_point_ids": [
+      "83d4062e-b365-4375-b2af-0d10e03da012"
+    ],
+    "processing_time": 158.96089,
+    "latency_breakdown_ms": {
+      "preprocessing": 8132.65,
+      "classification": 0.0,
+      "ocr_engine": 142848.26,
+      "refinement": 0.0,
+      "field_extraction": 5496.79,
+      "ai_fallback": 0.0,
+      "ocr_detail": {
+        "crops": [
+          {
+            "cluster_index": 0,
+            "section": "SECTION_IV",
+            "vlm_calls": 1,
+            "status": "refined",
+            "elapsed_ms": 29239.14
+          },
+          {
+            "cluster_index": 1,
+            "section": "SIGNATORY",
+            "vlm_calls": 1,
+            "status": "refined",
+            "elapsed_ms": 16357.2
+          },
+          {
+            "cluster_index": 2,
+            "section": "SECTION_I",
+            "vlm_calls": 1,
+            "status": "refined",
+            "elapsed_ms": 17625.04
+          },
+          {
+            "cluster_index": 3,
+            "section": "HEADER",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          },
+          {
+            "cluster_index": 4,
+            "section": "HEADER",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          },
+          {
+            "cluster_index": 5,
+            "section": "SECTION_I",
+            "vlm_calls": 1,
+            "status": "refined",
+            "elapsed_ms": 8016.77
+          },
+          {
+            "cluster_index": 6,
+            "section": "raw",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          },
+          {
+            "cluster_index": 7,
+            "section": "SECTION_II",
+            "vlm_calls": 2,
+            "status": "refined",
+            "elapsed_ms": 19797.02
+          },
+          {
+            "cluster_index": 8,
+            "section": "SIGNATORY",
+            "vlm_calls": 1,
+            "status": "refined",
+            "elapsed_ms": 5498.48
+          },
+          {
+            "cluster_index": 9,
+            "section": "Sovaoso",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          },
+          {
+            "cluster_index": 10,
+            "section": "raw",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          },
+          {
+            "cluster_index": 11,
+            "section": "raw",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          },
+          {
+            "cluster_index": 12,
+            "section": "COORD_TABLE",
+            "vlm_calls": 0,
+            "status": "easyocr_table",
+            "elapsed_ms": 5928.14
+          },
+          {
+            "cluster_index": 13,
+            "section": "SECTION_IV",
+            "vlm_calls": 1,
+            "status": "empty_vlm_output",
+            "elapsed_ms": 18608.16
+          }
+        ],
+        "vlm_calls": [
+          {
+            "phase": "crop_refine",
+            "cluster_index": 0,
+            "section": "SECTION_IV",
+            "crop_part": 0,
+            "max_num": 1,
+            "elapsed_ms": 29163.56,
+            "status": "ok"
+          },
+          {
+            "phase": "crop_refine",
+            "cluster_index": 1,
+            "section": "SIGNATORY",
+            "crop_part": 0,
+            "max_num": 3,
+            "elapsed_ms": 16299.08,
+            "status": "ok"
+          },
+          {
+            "phase": "crop_refine",
+            "cluster_index": 2,
+            "section": "SECTION_I",
+            "crop_part": 0,
+            "max_num": 3,
+            "elapsed_ms": 17597.61,
+            "status": "ok"
+          },
+          {
+            "phase": "crop_refine",
+            "cluster_index": 5,
+            "section": "SECTION_I",
+            "crop_part": 0,
+            "max_num": 3,
+            "elapsed_ms": 7967.42,
+            "status": "ok"
+          },
+          {
+            "phase": "crop_refine",
+            "cluster_index": 7,
+            "section": "SECTION_II",
+            "crop_part": 0,
+            "max_num": 3,
+            "elapsed_ms": 14150.63,
+            "status": "ok"
+          },
+          {
+            "phase": "crop_refine",
+            "cluster_index": 7,
+            "section": "SECTION_II",
+            "crop_part": 1,
+            "max_num": 3,
+            "elapsed_ms": 5558.26,
+            "status": "ok"
+          },
+          {
+            "phase": "crop_refine",
+            "cluster_index": 8,
+            "section": "SIGNATORY",
+            "crop_part": 0,
+            "max_num": 3,
+            "elapsed_ms": 5484.9,
+            "status": "ok"
+          },
+          {
+            "phase": "crop_refine",
+            "cluster_index": 13,
+            "section": "SECTION_IV",
+            "crop_part": 0,
+            "max_num": 1,
+            "elapsed_ms": 18554.77,
+            "status": "ok"
+          },
+          {
+            "phase": "json_pass",
+            "cluster_index": null,
+            "section": "FULL_IMAGE",
+            "crop_part": null,
+            "max_num": 4,
+            "elapsed_ms": 15172.94,
+            "status": "ok"
+          }
+        ],
+        "vlm_call_total": 129949.17,
+        "skipped_cadastral_sections": [
+          "HEADER",
+          "Sovaoso",
+          "raw"
+        ]
+      },
+      "total": 158960.89
+    },
+    "raw_response_file": "candidates_raw/CN_817_CD.raw.json"
+  }
+}

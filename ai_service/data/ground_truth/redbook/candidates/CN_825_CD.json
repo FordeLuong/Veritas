@@ -1,0 +1,280 @@
+{
+  "sample_id": "CN_825_CD",
+  "source_file": "CN-825_CD.pdf",
+  "document_type": "CADASTRAL",
+  "prediction_source": "hybrid_api",
+  "engine": "hybrid",
+  "extracted_data": {
+    "thong_tin_gcn": {
+      "so_phat_hanh": "BQ 576632",
+      "so_vao_so_cap": "CH 00731",
+      "ngay_ky_cap": "09/10/2013",
+      "co_quan_cap": "ỦY BAN NHÂN DÂN HUYỆN"
+    },
+    "chu_so_huu": [
+      {
+        "ho_ten": "LÊ THỊ SẮN",
+        "nam_sinh": 1930,
+        "cmnd_so": null,
+        "dia_chi_thuong_tru": "thường trú: Thôn Thác Buởi xã Tien Lãng huyện Tien Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_goc": "thường trú: Thôn Thác Buởi xã Tien Lãng huyện Tien Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_moi": "thường trú: Thôn Thác Buởi xã Tien Lãng huyện Tien Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_normalized": false
+      }
+    ],
+    "thua_dat": {
+      "thua_dat_so": "51",
+      "to_ban_do_so": "39",
+      "dia_chi": "diện tích",
+      "dien_tich_phap_ly": "1209,6 m2",
+      "dien_tich_do_dac_moi": null,
+      "hinh_thuc_su_dung": null,
+      "chi_tiet_su_dung": [
+        {
+          "muc_dich": "Ảnh chụp một phần văn bản tiếng Việt, có thể là tài liệu học tập hoặc bài kiểm tra. Nội dung chính của ảnh là mô tả về Thửa đất số 51 và tờ bản đồ số 39. Bên cạnh đó còn liệt kê các thông tin bổ sung như địa chỉ, diện tích, hình thức,,, nguồn gốc . Có 6 trường hợp cần lưu ý khi đọc các thông tin trong ảnh. Mỗi trường hợp được đánh dấu bằng một số thứ tự và mô tả chi tiết về nội dung của từng trường hợp đó",
+          "dien_tich": "1209,6 m2",
+          "thoi_han": "Ảnh chụp một phần văn bản tiếng Việt, có thể là tài liệu học tập hoặc bài kiểm tra. Nội dung chính của ảnh là mô tả về Thửa đất số 51 và tờ bản đồ số 39. Bên cạnh đó còn liệt kê các thông tin bổ sung như địa chỉ, diện tích, hình thức sử dụng, mục đích sử dụng, thời hạn sử dụng, nguồn gốc sử dụng. Có 6 trường hợp cần lưu ý khi đọc các thông tin trong ảnh. Mỗi trường hợp được đánh dấu bằng một số thứ tự và mô tả chi tiết về nội dung của từng trường hợp đó"
+        }
+      ],
+      "nguon_goc": "Có 6 trường hợp cần lưu ý khi đọc các thông tin trong ảnh. Mỗi trường hợp được đánh dấu bằng một số thứ tự và mô tả chi tiết về nội dung của từng trường hợp đó",
+      "dia_chi_goc": "diện tích",
+      "dia_chi_moi": "diện tích"
+    },
+    "nha_o": {
+      "loai_nha": null,
+      "dia_chi": "diện tích",
+      "dien_tich_xay_dung_cu": null,
+      "dien_tich_san_cu": null,
+      "dien_tich_xay_dung_moi": null,
+      "dien_tich_san_moi": null,
+      "cap_hang": null,
+      "hinh_thuc_so_huu": null,
+      "dia_chi_goc": "diện tích",
+      "dia_chi_moi": "diện tích"
+    },
+    "bang_toa_do_goc_ranh": {
+      "he_toa_do": null,
+      "diem_chi_tiet": [
+        {
+          "diem": null,
+          "x": null,
+          "y": null,
+          "canh": null
+        }
+      ]
+    },
+    "lich_su_bien_dong": [
+      {
+        "ngay_ky": "07/09/2022",
+        "noi_dung": "Thừa kế toàn bộ quyền sử dụng đất, CCCD: 100167745"
+      },
+      {
+        "ngay_ky": "01/05/2024",
+        "noi_dung": "Xóa nội dung thế chấp/ngăn chặn không hợp lệ liên quan đăng ký ngày 08/05/2023; mã OCR: 0862 11.000777.XC VP, ngày 01/05/2024."
+      }
+    ],
+    "mortgage_status": "Đã xóa nội dung thế chấp/ngăn chặn theo biến động ngày 01/05/2024"
+  },
+  "_meta": {
+    "status": "success",
+    "api_status": "success",
+    "vector_point_ids": [
+      "052f2e01-1061-4dac-a078-19884735e88b"
+    ],
+    "processing_time": 93.76658,
+    "latency_breakdown_ms": {
+      "preprocessing": 7783.12,
+      "classification": 0.0,
+      "ocr_engine": 84411.11,
+      "refinement": 0.0,
+      "field_extraction": 649.96,
+      "ai_fallback": 0.0,
+      "ocr_detail": {
+        "crops": [
+          {
+            "cluster_index": 0,
+            "section": "SIGNATORY",
+            "vlm_calls": 1,
+            "status": "refined",
+            "elapsed_ms": 9382.59
+          },
+          {
+            "cluster_index": 1,
+            "section": "SUPPLEMENT",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          },
+          {
+            "cluster_index": 2,
+            "section": "raw",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          },
+          {
+            "cluster_index": 3,
+            "section": "HEADER",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          },
+          {
+            "cluster_index": 4,
+            "section": "raw",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          },
+          {
+            "cluster_index": 5,
+            "section": "SECTION_I",
+            "vlm_calls": 1,
+            "status": "refined",
+            "elapsed_ms": 4325.38
+          },
+          {
+            "cluster_index": 6,
+            "section": "raw",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          },
+          {
+            "cluster_index": 7,
+            "section": "SECTION_II",
+            "vlm_calls": 2,
+            "status": "rejected:image_description_hallucination",
+            "elapsed_ms": 24610.66
+          },
+          {
+            "cluster_index": 8,
+            "section": "SIGNATORY",
+            "vlm_calls": 1,
+            "status": "refined",
+            "elapsed_ms": 4914.07
+          },
+          {
+            "cluster_index": 9,
+            "section": "raw",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          },
+          {
+            "cluster_index": 10,
+            "section": "SECTION_II",
+            "vlm_calls": 2,
+            "status": "rejected:MISSING: Mục đích sử dụng (mục đ)",
+            "elapsed_ms": 12186.14
+          },
+          {
+            "cluster_index": 11,
+            "section": "raw",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          },
+          {
+            "cluster_index": 12,
+            "section": "SIGNATORY",
+            "vlm_calls": 1,
+            "status": "refined",
+            "elapsed_ms": 3843.95
+          }
+        ],
+        "vlm_calls": [
+          {
+            "phase": "crop_refine",
+            "cluster_index": 0,
+            "section": "SIGNATORY",
+            "crop_part": 0,
+            "max_num": 3,
+            "elapsed_ms": 9311.13,
+            "status": "ok"
+          },
+          {
+            "phase": "crop_refine",
+            "cluster_index": 5,
+            "section": "SECTION_I",
+            "crop_part": 0,
+            "max_num": 3,
+            "elapsed_ms": 4280.23,
+            "status": "ok"
+          },
+          {
+            "phase": "crop_refine",
+            "cluster_index": 7,
+            "section": "SECTION_II",
+            "crop_part": 0,
+            "max_num": 3,
+            "elapsed_ms": 7869.46,
+            "status": "ok"
+          },
+          {
+            "phase": "crop_refine",
+            "cluster_index": 7,
+            "section": "SECTION_II",
+            "crop_part": 1,
+            "max_num": 3,
+            "elapsed_ms": 16678.53,
+            "status": "ok"
+          },
+          {
+            "phase": "crop_refine",
+            "cluster_index": 8,
+            "section": "SIGNATORY",
+            "crop_part": 0,
+            "max_num": 3,
+            "elapsed_ms": 4901.82,
+            "status": "ok"
+          },
+          {
+            "phase": "crop_refine",
+            "cluster_index": 10,
+            "section": "SECTION_II",
+            "crop_part": 0,
+            "max_num": 3,
+            "elapsed_ms": 2896.0,
+            "status": "ok"
+          },
+          {
+            "phase": "crop_refine",
+            "cluster_index": 10,
+            "section": "SECTION_II",
+            "crop_part": 1,
+            "max_num": 3,
+            "elapsed_ms": 9239.82,
+            "status": "ok"
+          },
+          {
+            "phase": "crop_refine",
+            "cluster_index": 12,
+            "section": "SIGNATORY",
+            "crop_part": 0,
+            "max_num": 3,
+            "elapsed_ms": 3821.01,
+            "status": "ok"
+          },
+          {
+            "phase": "json_pass",
+            "cluster_index": null,
+            "section": "FULL_IMAGE",
+            "crop_part": null,
+            "max_num": 4,
+            "elapsed_ms": 19049.08,
+            "status": "ok"
+          }
+        ],
+        "vlm_call_total": 78047.08,
+        "skipped_cadastral_sections": [
+          "HEADER",
+          "SUPPLEMENT",
+          "raw"
+        ]
+      },
+      "total": 93766.58
+    },
+    "raw_response_file": "candidates_raw/CN_825_CD.raw.json"
+  }
+}

@@ -1,0 +1,86 @@
+4.4.1. Đánh giá độ chính xác AI - Accuracy Metrics
+
+Các chỉ số đo lường và định nghĩa công thức
+
+Để đánh giá toàn diện chất lượng trích xuất dữ liệu từ Giấy chứng nhận quyền sử dụng đất, nghiên cứu sử dụng một nhóm chỉ số bổ sung cho nhau. Mỗi chỉ số phản ánh một khía cạnh khác nhau của chất lượng nhận dạng và bóc tách thông tin. Việc sử dụng đồng thời nhiều chỉ số là cần thiết vì không có một chỉ số đơn lẻ nào có thể phản ánh đầy đủ chất lượng của hệ thống trong bài toán trích xuất địa chính. Một kết quả OCR có thể đọc đúng phần lớn văn bản nhưng vẫn không đạt yêu cầu nghiệp vụ nếu bỏ sót số thửa, đọc sai diện tích hoặc nhầm tọa độ X/Y trong bảng tọa độ VN-2000.
+
+Trong phạm vi đánh giá, các chỉ số ở mức ký tự và từ như CAR, CER, WER được dùng để phản ánh chất lượng OCR thô. Các chỉ số ở mức trường dữ liệu như Field Accuracy và F1-score được dùng để đánh giá chất lượng trích xuất JSON có cấu trúc. Đây là nhóm chỉ số quan trọng hơn đối với bài toán địa chính, vì dữ liệu đầu ra của hệ thống không chỉ là văn bản đọc được mà còn là các trường thông tin phục vụ quản lý hồ sơ.
+
+Bảng 4.5. Định nghĩa và công thức các chỉ số đánh giá được sử dụng trong thực nghiệm
+
+| Chỉ số | Công thức | Ý nghĩa trong bài toán địa chính |
+|---|---|---|
+| CAR (Character Accuracy Rate) | CAR = 1 - CER = 1 - (S + D + I) / N | Tỷ lệ ký tự được nhận dạng đúng, đặc biệt quan trọng với các chuỗi số như số thửa, diện tích và tọa độ |
+| CER (Character Error Rate) | CER = (S + D + I) / N | Tỷ lệ lỗi ở mức ký tự, trong đó S là thay thế, D là xóa, I là chèn và N là tổng số ký tự ground truth |
+| WER (Word Error Rate) | WER = (S_w + D_w + I_w) / N_w | Tỷ lệ lỗi ở mức từ, phản ánh các lỗi tách từ, sai dấu hoặc sai cụm từ tiếng Việt |
+| Field Accuracy (FA) | FA = Số trường đúng hoàn toàn / Tổng số trường cần đánh giá | Chỉ số nghiêm ngặt nhất ở mức nghiệp vụ, một trường phải khớp hoàn toàn sau chuẩn hóa mới được tính là đúng |
+| F1-score theo trường | F1 = 2 x P x R / (P + R) | Chỉ số cân bằng giữa Precision và Recall khi đánh giá tập trường dữ liệu được trích xuất |
+
+Trong các chỉ số trên, Field Accuracy là chỉ số nghiêm ngặt nhất và cũng là chỉ số quan trọng nhất từ góc độ nghiệp vụ pháp lý. Một trường dữ liệu như so_cmnd_cccd chỉ được tính là đúng nếu toàn bộ dãy số được trích xuất chính xác. Nếu sai một chữ số, toàn bộ trường đó bị xem là sai vì không thể sử dụng trong hệ thống quản lý hồ sơ. Tương tự, trường diện tích hoặc tọa độ VN-2000 chỉ có giá trị khi dữ liệu số được nhận dạng đúng sau chuẩn hóa định dạng. Đây là điểm khác biệt quan trọng so với CER hoặc WER, vì các chỉ số này có thể cho phép một số sai sót nhỏ nhưng trong nghiệp vụ địa chính, một sai sót nhỏ ở trường trọng yếu vẫn có thể làm mất giá trị sử dụng của kết quả.
+
+Đối với Precision, Recall và F1-score, TP được hiểu là số trường trích xuất đúng, FP là số trường hệ thống trả ra nhưng sai hoặc không có trong ground truth, còn FN là số trường có trong ground truth nhưng hệ thống không trích xuất được. Precision cho biết mức độ chính xác của các trường mà hệ thống đã sinh ra. Recall cho biết khả năng tìm đủ các trường cần thiết. F1-score tổng hợp hai yếu tố này, do đó phù hợp để so sánh các engine hoặc các chế độ xử lý khác nhau.
+
+Thiết lập Ground Truth và phương pháp đánh giá
+
+Bộ ground truth của project hiện tại được lưu tại thư mục ai_service/data/ground_truth/redbook. Mỗi mẫu bao gồm tài liệu gốc và một file JSON chứa dữ liệu chuẩn dùng để đối chiếu với kết quả trích xuất của hệ thống. Các nhãn hiện đang ở trạng thái kiểm tra thủ công dạng draft, phù hợp cho đánh giá nội bộ, kiểm thử pipeline và phát hiện lỗi theo trường dữ liệu. Do quy mô bộ mẫu hiện tại còn hạn chế, các kết quả đánh giá trong giai đoạn này cần được hiểu là kết quả thực nghiệm nội bộ, chưa nên xem là kết luận đại diện cho toàn bộ kho hồ sơ địa chính thực tế.
+
+Trong một thiết lập thực nghiệm quy mô lớn, ground truth nên được xây dựng bằng cách nhập liệu thủ công bởi cán bộ có chuyên môn nghiệp vụ, sau đó đối chiếu chéo để loại bỏ lỗi nhập liệu. Chỉ những mẫu có kết quả nhập liệu nhất quán mới nên được đưa vào bộ ground truth cuối cùng. Cách làm này giúp ground truth phản ánh đúng nội dung pháp lý của tài liệu, thay vì phụ thuộc vào một cách diễn giải chủ quan của người gán nhãn.
+
+Khi mở rộng bộ dữ liệu, các mẫu cần được phân tầng để bảo đảm tính đại diện. Các nhóm nên bao gồm sổ phôi mới, sổ phôi cũ, sổ có trang biến động, sổ có nhiều chủ sở hữu, sổ của tổ chức và các mẫu có chất lượng scan thấp. Việc phân tầng này đặc biệt quan trọng vì độ khó OCR và trích xuất không đồng đều giữa các nhóm tài liệu. Ví dụ, sổ phôi mới thường có bố cục rõ hơn, trong khi sổ cũ hoặc sổ có dấu, chữ ký và trang biến động thường gây nhiều lỗi hơn cho hệ thống.
+
+Quy trình đánh giá được thực hiện theo các bước chính. Trước hết, hệ thống chạy pipeline OCR và trích xuất thông tin trên từng tài liệu mẫu. Sau đó, kết quả JSON đầu ra được chuẩn hóa, loại bỏ các trường runtime hoặc debug không liên quan đến nội dung nghiệp vụ. Tiếp theo, từng trường dữ liệu được đối chiếu với ground truth tương ứng. Cuối cùng, hệ thống tính toán Field Accuracy, Precision, Recall, F1-score, số trường đúng, số trường thiếu và số trường dư cho từng mẫu cũng như cho toàn bộ tập đánh giá.
+
+Với các trường văn bản như tên chủ sở hữu hoặc địa chỉ, quá trình chuẩn hóa tập trung vào khoảng trắng, chữ hoa/chữ thường và một số biến thể ký tự thông dụng. Với các trường số như diện tích hoặc tọa độ, hệ thống cần chuẩn hóa dấu phân cách thập phân, dấu phân cách hàng nghìn và đơn vị đo. Với các trường biến động, ngoài so khớp nội dung văn bản, có thể đánh giá thêm theo nhãn sự kiện nghiệp vụ như thế chấp, xóa thế chấp, chuyển nhượng, thừa kế, cấp đổi hoặc đính chính.
+
+Kết quả so sánh Fast Path và Deep Path (Hybrid)
+
+Thực nghiệm so sánh Fast Path và Deep Path nhằm kiểm chứng vai trò của kiến trúc Hybrid trong bài toán trích xuất địa chính. Fast Path được hiểu là luồng xử lý nhanh, chủ yếu dựa trên OCR truyền thống để nhận dạng văn bản và tạo các segment kèm bounding box. Trong project hiện tại, luồng OCR truyền thống này chủ yếu dựa trên EasyOCR, đồng thời hệ thống cũng có PaddleOCR như một engine bổ sung để thử nghiệm hoặc đối chiếu. Deep Path hay Hybrid Path kết hợp OCR với mô hình thị giác-ngôn ngữ Vintern VLM nhằm đọc lại, cải thiện hoặc tái phân tích các vùng khó.
+
+Về mặt kỳ vọng, Fast Path có ưu điểm về tốc độ và phù hợp với tài liệu có chất lượng scan tốt, bố cục rõ ràng. Tuy nhiên, Fast Path dễ gặp lỗi ở các trường cần hiểu ngữ cảnh hoặc có bố cục phức tạp, chẳng hạn bảng tọa độ VN-2000, phần biến động, chữ mờ, dấu đỏ, chữ ký hoặc các dòng bị dính do scan. Deep Path xử lý chậm hơn vì phải gọi thêm VLM, nhưng có khả năng cải thiện chất lượng trích xuất ở các vùng khó nhờ kết hợp thông tin thị giác, ngữ cảnh và kết quả OCR ban đầu.
+
+Bar chart dưới đây là dạng biểu diễn đề xuất khi đã có số liệu đo đầy đủ cho từng nhóm trường. Trong giai đoạn hiện tại, các cột phần trăm cần được điền bằng kết quả thực nghiệm thực tế từ bộ ground truth đã được kiểm tra.
+
+Bar Chart so sánh Fast Path vs Deep Path - Field Accuracy theo nhóm trường:
+
+  Field Accuracy (%)
+  100 ┤
+   95 ┤
+   90 ┤
+   85 ┤
+   80 ┤
+   75 ┤
+   70 ┤
+      └──────────────────────────────────────────────
+        Tên CSH  Ngày  CMND  Diện  Tọa độ  Biến động
+                 sinh        tích
+
+  ████ Fast Path (OCR only)    ████ Deep Path (Hybrid OCR + VLM)
+
+Bảng 4.6. Khung kết quả đánh giá chi tiết - Fast Path vs Deep Path (Hybrid)
+
+| Nhóm trường | FP FA (%) | HP FA (%) | FP CER (%) | HP CER (%) | Delta FA (%) | Nhận xét |
+|---|---:|---:|---:|---:|---:|---|
+| Tên chủ sở hữu | Cần đo | Cần đo | Cần đo | Cần đo | Cần đo | VLM có thể hỗ trợ sửa lỗi dấu thanh và tách dòng |
+| Ngày sinh / ngày cấp | Cần đo | Cần đo | Cần đo | Cần đo | Cần đo | VLM có thể hỗ trợ nhận diện ngữ cảnh ngày tháng |
+| Số CMND / CCCD | Cần đo | Cần đo | Cần đo | Cần đo | Cần đo | Chuỗi số cần đánh giá nghiêm ngặt, sai một chữ số là sai cả trường |
+| Diện tích (m2) | Cần đo | Cần đo | Cần đo | Cần đo | Cần đo | Cần chuẩn hóa định dạng số và đơn vị đo trước khi so sánh |
+| Tọa độ VN-2000 | Cần đo | Cần đo | Cần đo | Cần đo | Cần đo | Nhóm khó do nhiều số dài, dễ dính cột hoặc lẫn đường kẻ bảng |
+| Biến động (loại) | Cần đo | Cần đo | Cần đo | Cần đo | Cần đo | Cần tách sự kiện theo mốc ngày và phân loại nội dung nghiệp vụ |
+| Trung bình tổng | Cần đo | Cần đo | Cần đo | Cần đo | Cần đo | Tổng hợp sau khi có số liệu thực nghiệm đầy đủ |
+
+Bảng 4.6 cho phép đánh giá cụ thể mức cải thiện của Hybrid Path trên từng nhóm trường. Về mặt thiết kế, nhóm tọa độ VN-2000 được kỳ vọng là nơi Hybrid mang lại lợi ích lớn nhất, vì đây là nhóm dữ liệu vừa có nhiều chữ số dài, vừa phụ thuộc vào bố cục bảng. Trong project, module xử lý tọa độ có sử dụng chiến lược lọc và khôi phục token theo đặc trưng VN-2000, bao gồm cả hướng tiếp cận scavenger khi việc đọc theo dòng không đủ tin cậy. Đối với nhóm biến động, các mốc ngày tháng và cụm từ nghiệp vụ đóng vai trò như điểm neo để tách sự kiện, từ đó giúp hệ thống suy luận trạng thái như đang thế chấp, đã xóa thế chấp hoặc không có thông tin thế chấp.
+
+Bảng 4.7. Khung kết quả F1-score tổng hợp theo engine
+
+| Engine / Chế độ | Precision | Recall | F1-score | CER (%) | WER (%) | Xếp hạng |
+|---|---:|---:|---:|---:|---:|---:|
+| EasyOCR (Fast Path) | Cần đo | Cần đo | Cần đo | Cần đo | Cần đo | Cần đo |
+| PaddleOCR (Standalone) | Cần đo | Cần đo | Cần đo | Cần đo | Cần đo | Cần đo |
+| Vintern VLM | Cần đo | Cần đo | Cần đo | Cần đo | Cần đo | Cần đo |
+| Hybrid (EasyOCR + Vintern) | Cần đo | Cần đo | Cần đo | Cần đo | Cần đo | Cần đo |
+
+Bảng 4.7 được dùng để tổng hợp kết quả ở mức engine. Trong project hiện tại, Hybrid được hiểu là sự kết hợp giữa EasyOCR và Vintern VLM, trong đó OCR tạo văn bản và vùng tham chiếu ban đầu, còn VLM hỗ trợ xử lý các vùng khó hoặc trích xuất thông tin theo ngữ cảnh. PaddleOCR tồn tại như một engine bổ sung, có thể dùng để so sánh trong thực nghiệm, nhưng không phải là thành phần chính của luồng Hybrid hiện tại.
+
+Khi có số liệu đầy đủ, việc so sánh các engine cần được thực hiện trên cùng một bộ tài liệu, cùng một ground truth và cùng một quy trình chuẩn hóa. Nếu chỉ so sánh trên các tập mẫu khác nhau, kết quả F1-score hoặc Field Accuracy có thể bị sai lệch do khác biệt về độ khó của tài liệu. Ngoài ra, kết quả độ chính xác cần được đặt cạnh kết quả latency ở phần sau để đánh giá sự đánh đổi giữa chất lượng trích xuất và thời gian xử lý.
+
+Tóm lại, phần đánh giá độ chính xác AI cần tập trung vào chất lượng dữ liệu có cấu trúc sau trích xuất, không chỉ dừng ở việc OCR đọc được bao nhiêu ký tự. Field Accuracy và F1-score theo trường là hai chỉ số cốt lõi vì phản ánh trực tiếp khả năng sử dụng kết quả trong nghiệp vụ địa chính. Các chỉ số CER, WER và CAR có ý nghĩa bổ trợ để phân tích lỗi OCR thô, đặc biệt với các trường có nhiều chữ số như diện tích và tọa độ. Với bộ ground truth hiện tại, kết quả nên được trình bày như thực nghiệm nội bộ; khi mở rộng quy mô dữ liệu và hoàn thiện quy trình gán nhãn, các bảng kết quả có thể được điền bằng số liệu định lượng đầy đủ để chứng minh hiệu quả của kiến trúc Hybrid.

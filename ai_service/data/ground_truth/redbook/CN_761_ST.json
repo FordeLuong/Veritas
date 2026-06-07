@@ -1,0 +1,111 @@
+{
+  "sample_id": "CN_761_ST",
+  "source_file": "CN-761_ST.pdf",
+  "document_type": "CADASTRAL",
+  "label_status": "manual_checked_draft",
+  "label_source": "user_supplied_first_two_pages_text",
+  "quality_tags": [
+    "first_two_pages_only",
+    "cap_doi_gcn",
+    "inheritance_history"
+  ],
+  "ground_truth": {
+    "thong_tin_gcn": {
+      "so_phat_hanh": "DD 267006",
+      "so_vao_so_cap": "CH 00420",
+      "ngay_ky_cap": "06/12/2021",
+      "co_quan_cap": "ỦY BAN NHÂN DÂN HUYỆN TIÊN YÊN"
+    },
+    "chu_so_huu": [
+      {
+        "ho_ten": "LƯƠNG PHÚC VÂN",
+        "nam_sinh": "1942",
+        "cmnd_so": "100217309",
+        "dia_chi_thuong_tru": "Thôn Phương Đông, xã Đông Ngũ, huyện Tiên Yên, tỉnh Quảng Ninh"
+      },
+      {
+        "ho_ten": "NGUYỄN THỊ THỊ",
+        "nam_sinh": "1936",
+        "cmnd_so": "100217325",
+        "dia_chi_thuong_tru": "Thôn Phương Đông, xã Đông Ngũ, huyện Tiên Yên, tỉnh Quảng Ninh"
+      }
+    ],
+    "thua_dat": {
+      "thua_dat_so": "484",
+      "to_ban_do_so": "131",
+      "dia_chi": "Thôn Phương Đông, xã Đông Ngũ, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dien_tich_phap_ly": "535,5 m2",
+      "dien_tich_do_dac_moi": null,
+      "hinh_thuc_su_dung": "Sử dụng riêng",
+      "chi_tiet_su_dung": [
+        {
+          "muc_dich": "Đất ở tại nông thôn",
+          "dien_tich": "400,0 m2",
+          "thoi_han": "Lâu dài"
+        },
+        {
+          "muc_dich": "Đất trồng cây lâu năm",
+          "dien_tich": "135,5 m2",
+          "thoi_han": "Đến ngày 01/07/2064"
+        }
+      ],
+      "nguon_goc": "Công nhận QSDĐ như giao đất không thu tiền sử dụng đất diện tích 400,0 m2"
+    },
+    "nha_o": {
+      "loai_nha": "-/-",
+      "dia_chi": null,
+      "dien_tich_xay_dung_cu": null,
+      "dien_tich_san_cu": null,
+      "dien_tich_xay_dung_moi": null,
+      "dien_tich_san_moi": null,
+      "cap_hang": null,
+      "hinh_thuc_so_huu": null
+    },
+    "bang_toa_do_goc_ranh": {
+      "he_toa_do": null,
+      "diem_chi_tiet": [
+        {
+          "diem": null,
+          "x": null,
+          "y": null,
+          "canh": null
+        }
+      ]
+    },
+    "lich_su_bien_dong": [
+      {
+        "ngay_ky": "30/05/2025",
+        "noi_dung": "Thừa kế toàn bộ quyền sử dụng đất cho bà Nguyễn Thị Thị, CCCD: 022136000389. Mã hồ sơ: NVR.19.1003 TKc.001."
+      }
+    ],
+    "mortgage_status": null
+  },
+  "_review": {
+    "required": true,
+    "notes": "Mapped strictly from the user-supplied first-two-pages text only. No later-page/current-certificate fields were used.",
+    "fields": {
+      "replaced_certificate": {
+        "so_phat_hanh": "Đ 227547",
+        "ngay_cap": "28/04/2004"
+      },
+      "signer": {
+        "position": "PHÓ CHỦ TỊCH",
+        "name": null
+      },
+      "ghi_chu": [
+        "Cấp đổi giấy chứng nhận QSD đất này thay thế cho giấy chứng nhận QSD đất số Đ 227547 cấp ngày 28/04/2004.",
+        "Thửa đất được giới hạn bởi các điểm 1,2,...,9,1."
+      ],
+      "diagram_labels": [
+        "Trịnh Thành Công",
+        "Lương Văn Quyết",
+        "CLN",
+        "DT ONT (400.0)"
+      ],
+      "inheritance_receiver": {
+        "ho_ten": "NGUYỄN THỊ THU",
+        "cmnd_so": "022136000389"
+      }
+    }
+  }
+}

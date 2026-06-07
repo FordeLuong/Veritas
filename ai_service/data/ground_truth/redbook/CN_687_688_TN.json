@@ -1,0 +1,95 @@
+{
+  "sample_id": "CN_687_688_TN",
+  "source_file": "CN-687_688_TN.pdf",
+  "document_type": "CADASTRAL",
+  "label_status": "manual_checked_draft",
+  "label_source": "user_supplied_first_two_pages_text",
+  "quality_tags": [
+    "first_two_pages_only",
+    "revoked_or_recovered_mark",
+    "legacy_certificate_replacement_note",
+    "change_history"
+  ],
+  "ground_truth": {
+    "thong_tin_gcn": {
+      "so_phat_hanh": "DD 267723",
+      "so_vao_so_cap": "CH - 00814/3",
+      "ngay_ky_cap": "16/05/2024",
+      "co_quan_cap": "ỦY BAN NHÂN DÂN HUYỆN TIÊN YÊN"
+    },
+    "chu_so_huu": [
+      {
+        "ho_ten": "NGÔ THỊ NÀNG",
+        "nam_sinh": "1963",
+        "cmnd_so": "022163006809",
+        "dia_chi_thuong_tru": "Thôn Đông Dương, xã Đông Ngũ, huyện Tiên Yên, tỉnh Quảng Ninh"
+      }
+    ],
+    "thua_dat": {
+      "thua_dat_so": "09",
+      "to_ban_do_so": "148",
+      "dia_chi": "Thôn Đông Dương, xã Đông Ngũ, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dien_tich_phap_ly": "2046,9 m2",
+      "dien_tich_do_dac_moi": null,
+      "hinh_thuc_su_dung": "Riêng: 320 m2 đất ở tại nông thôn; 1726,9 m2 đất trồng cây hàng năm khác; chung: không có",
+      "chi_tiet_su_dung": [
+        {
+          "muc_dich": "Đất ở tại nông thôn",
+          "dien_tich": "320 m2",
+          "thoi_han": "Lâu dài"
+        },
+        {
+          "muc_dich": "Đất trồng cây hàng năm khác",
+          "dien_tich": "1726,9 m2",
+          "thoi_han": "Đến 01/07/2064"
+        }
+      ],
+      "nguon_goc": "Nhận thừa kế đất được Nhà nước CNQSDĐ như giao đất không thu tiền sử dụng đất"
+    },
+    "nha_o": {
+      "loai_nha": "-/-",
+      "dia_chi": null,
+      "dien_tich_xay_dung_cu": null,
+      "dien_tich_san_cu": null,
+      "dien_tich_xay_dung_moi": null,
+      "dien_tich_san_moi": null,
+      "cap_hang": null,
+      "hinh_thuc_so_huu": null
+    },
+    "bang_toa_do_goc_ranh": {
+      "he_toa_do": null,
+      "diem_chi_tiet": []
+    },
+    "lich_su_bien_dong": [
+      {
+        "ngay_ky": "18/04/2025",
+        "noi_dung": "Tặng cho 39,3 m2 đất trồng cây hàng năm cho Nhà nước để mở rộng đường dẫn sinh lâm lối đi chung thủy. Đơn tặng cho quyền sử dụng đất cho Nhà nước được UBND xã Đông Ngũ xác nhận ngày 03/04/2025. Mã hồ sơ: 002761.TA.001. Diện tích còn lại là: 320 m2 đất ở; 1687,6 m2 đất trồng cây hàng năm. Xác nhận: GIÁM ĐỐC Lương Ngọc Thành."
+      },
+      {
+        "ngay_ky": "23/06/2025",
+        "noi_dung": "Chuyển mục đích 479,6 m2 đất trồng cây hàng năm sang thành đất ở theo Quyết định số 1267/QĐ-UBND ngày 21/05/2025. Nguồn gốc thành Nhà nước giao đất có thu tiền sử dụng đất, thời hạn sử dụng đất lâu dài. Diện tích hiện tại là 795,6 m2 đất ở; 1208 m2 đất trồng cây hàng năm. Mã hồ sơ: 002762.CM.002. Xác nhận: GIÁM ĐỐC Lương Ngọc Thành."
+      }
+    ],
+    "mortgage_status": null
+  },
+  "_review": {
+    "required": true,
+    "notes": "Created from user-supplied OCR text. All content provided by the user in this message was mapped into the label where it fits the schema.",
+    "fields": {
+      "signer": {
+        "issue_signer": null,
+        "position": "PHÓ CHỦ TỊCH"
+      },
+      "cover_mark": "ĐÃ THU HỒI",
+      "ghi_chu": [
+        "Cấp đổi giấy chứng nhận QSDĐ: Giấy chứng nhận này thay thế cho giấy chứng nhận QSDĐ số X 623205, số vào sổ cấp GCN: 361 QSDĐ/.",
+        "Tổng diện tích là: 2046,9 m2 đất, giới hạn bởi các điểm 1,2,3...20,1."
+      ],
+      "ocr_uncertain_text": {
+        "so_vao_so_cap": "Không thấy số vào sổ cấp GCN hiện tại trong 2 trang đầu; chuỗi '361 QSDĐ/' là số vào sổ của giấy chứng nhận cũ được thay thế nên không map vào thong_tin_gcn.so_vao_so_cap.",
+        "nguon_goc": "OCR ghi 'CNQSĐĐ'; chuẩn hóa thành 'CNQSDĐ'.",
+        "coordinate_table": "User requested not to map coordinate data; coordinate fields are left null/empty."
+      }
+    }
+  }
+}

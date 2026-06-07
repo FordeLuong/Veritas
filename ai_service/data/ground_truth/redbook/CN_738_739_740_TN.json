@@ -1,0 +1,142 @@
+{
+  "sample_id": "CN_738_739_740_TN",
+  "source_file": "CN-738-739-740_TN.pdf",
+  "document_type": "CADASTRAL",
+  "label_status": "manual_checked_draft",
+  "label_source": "user_supplied_first_two_pages_text",
+  "quality_tags": [
+    "first_two_pages_only",
+    "cap_lai_gcn",
+    "has_coordinate_table",
+    "empty_change_table"
+  ],
+  "ground_truth": {
+    "thong_tin_gcn": {
+      "so_phat_hanh": "CH 372974",
+      "so_vao_so_cap": "CH-00096",
+      "ngay_ky_cap": "18/07/2019",
+      "co_quan_cap": "ỦY BAN NHÂN DÂN HUYỆN TIÊN YÊN"
+    },
+    "chu_so_huu": [
+      {
+        "ho_ten": "NGUYỄN XUÂN HỢP",
+        "nam_sinh": "1976",
+        "cmnd_so": "031076006600",
+        "dia_chi_thuong_tru": "Thôn Hà Đông Nam, xã Hải Lạng, huyện Tiên Yên, tỉnh Quảng Ninh"
+      },
+      {
+        "ho_ten": "LOAN THỊ LÝ",
+        "nam_sinh": "1981",
+        "cmnd_so": "100709904",
+        "dia_chi_thuong_tru": "Thôn Hà Đông Nam, xã Hải Lạng, huyện Tiên Yên, tỉnh Quảng Ninh"
+      }
+    ],
+    "thua_dat": {
+      "thua_dat_so": "108",
+      "to_ban_do_so": "53",
+      "dia_chi": "Thôn Hà Đông Nam, xã Hải Lạng, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dien_tich_phap_ly": "438,7 m2",
+      "dien_tich_do_dac_moi": null,
+      "hinh_thuc_su_dung": "Riêng: 438,7 m2; chung: Không",
+      "chi_tiet_su_dung": [
+        {
+          "muc_dich": "Đất ở",
+          "dien_tich": "270 m2",
+          "thoi_han": "Lâu dài"
+        },
+        {
+          "muc_dich": "Đất trồng cây lâu năm",
+          "dien_tich": "168,7 m2",
+          "thoi_han": "50 năm"
+        }
+      ],
+      "nguon_goc": "Công nhận QSDĐ như giao đất không thu tiền sử dụng đất"
+    },
+    "nha_o": {
+      "loai_nha": "-/-",
+      "dia_chi": null,
+      "dien_tich_xay_dung_cu": null,
+      "dien_tich_san_cu": null,
+      "dien_tich_xay_dung_moi": null,
+      "dien_tich_san_moi": null,
+      "cap_hang": null,
+      "hinh_thuc_so_huu": null
+    },
+    "bang_toa_do_goc_ranh": {
+      "he_toa_do": null,
+      "diem_chi_tiet": [
+        {
+          "diem": "1",
+          "x": "2359168.83",
+          "y": "459883.15",
+          "canh": "27.03"
+        },
+        {
+          "diem": "2",
+          "x": "2359191.09",
+          "y": "459688.48",
+          "canh": "12.64"
+        },
+        {
+          "diem": "3",
+          "x": "2359185.061",
+          "y": "459709.588",
+          "canh": "27.39"
+        },
+        {
+          "diem": "4",
+          "x": "2359159.197",
+          "y": "459700.384",
+          "canh": null
+        },
+        {
+          "diem": "1",
+          "x": "2359108.83",
+          "y": "459683.15",
+          "canh": "19.92"
+        }
+      ]
+    },
+    "lich_su_bien_dong": [
+      {
+        "ngay_ky": null,
+        "noi_dung": null
+      }
+    ],
+    "mortgage_status": null
+  },
+  "_review": {
+    "required": true,
+    "notes": "Remapped strictly from the user-supplied first-two-pages text only. No later-page/current-certificate data was used.",
+    "fields": {
+      "owner_alias": {
+        "NGUYỄN XUÂN HỢP": "NGUYỄN VĂN HỢP"
+      },
+      "replaced_certificate": {
+        "so_phat_hanh": "X697144",
+        "ngay_cap": "16/10/2003"
+      },
+      "signer": {
+        "position": "PHÓ CHỦ TỊCH",
+        "name": "Lương Ái Phát"
+      },
+      "ghi_chu": [
+        "Cấp lại giấy chứng nhận quyền sử dụng đất.",
+        "Giấy chứng nhận này thay thế cho giấy chứng nhận quyền sử dụng đất số X697144 cấp ngày 16/10/2003.",
+        "Tổng diện tích thửa đất: 438,7 m2; đất ở: 270 m2; đất trồng cây lâu năm: 168,7 m2.",
+        "Được giới hạn bởi các điểm: 1,2,...,4,1."
+      ],
+      "empty_change_table": true,
+      "area_text_conflict": {
+        "numeric": "438,7 m2",
+        "words": "Bốn trăm ba mươi tám mét vuông",
+        "used": "numeric"
+      },
+      "uncertain_fields": {
+        "so_phat_hanh": "Text supplied for this remap does not include certificate serial.",
+        "so_vao_so_cap": "Text supplied for this remap does not include số vào sổ cấp GCN.",
+        "coordinate_last_point": "Closing row point 1 has coordinates 2359108.83 / 459683.15 as supplied, which differs from first point; kept as-is from text."
+      }
+    }
+  }
+}

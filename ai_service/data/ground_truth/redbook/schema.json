@@ -1,0 +1,60 @@
+{
+  "thong_tin_gcn": {
+    "so_phat_hanh": null,
+    "so_vao_so_cap": null,
+    "ngay_ky_cap": null,
+    "co_quan_cap": null
+  },
+  "chu_so_huu": [
+    {
+      "ho_ten": null,
+      "nam_sinh": null,
+      "cmnd_so": null,
+      "dia_chi_thuong_tru": null
+    }
+  ],
+  "thua_dat": {
+    "thua_dat_so": null,
+    "to_ban_do_so": null,
+    "dia_chi": null,
+    "dien_tich_phap_ly": null,
+    "dien_tich_do_dac_moi": null,
+    "hinh_thuc_su_dung": null,
+    "chi_tiet_su_dung": [
+      {
+        "muc_dich": null,
+        "dien_tich": null,
+        "thoi_han": null
+      }
+    ],
+    "nguon_goc": null
+  },
+  "nha_o": {
+    "loai_nha": null,
+    "dia_chi": null,
+    "dien_tich_xay_dung_cu": null,
+    "dien_tich_san_cu": null,
+    "dien_tich_xay_dung_moi": null,
+    "dien_tich_san_moi": null,
+    "cap_hang": null,
+    "hinh_thuc_so_huu": null
+  },
+  "bang_toa_do_goc_ranh": {
+    "he_toa_do": "VN-2000",
+    "diem_chi_tiet": [
+      {
+        "diem": null,
+        "x": null,
+        "y": null,
+        "canh": null
+      }
+    ]
+  },
+  "lich_su_bien_dong": [
+    {
+      "ngay_ky": null,
+      "noi_dung": null
+    }
+  ],
+  "mortgage_status": null
+}

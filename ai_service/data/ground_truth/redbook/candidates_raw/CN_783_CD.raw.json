@@ -1,0 +1,600 @@
+{
+  "status": "success",
+  "document_type": "CADASTRAL",
+  "type_confidence": 1.0,
+  "extracted_data": {
+    "thong_tin_gcn": {
+      "so_phat_hanh": "BV 534820",
+      "so_vao_so_cap": "CH-02574",
+      "ngay_ky_cap": "13/03/2015",
+      "co_quan_cap": "UBND CỦA UBND XÃ TIÊN EĂNGG-CNOÀN 3@]3 ĐỘNG ĐỂ OMM QUAN"
+    },
+    "chu_so_huu": [
+      {
+        "ho_ten": "TRỊNH THÙY LINH",
+        "nam_sinh": 1988,
+        "cmnd_so": "101122204",
+        "dia_chi_thuong_tru": "thôn Hà Dong Băc, Hải ạng, huyện Tiên Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_goc": "thôn Hà Dong Băc, Hải ạng, huyện Tiên Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_moi": "thôn Hà Dong Băc, Hải ạng, huyện Tiên Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_normalized": false
+      }
+    ],
+    "thua_dat": {
+      "thua_dat_so": "366",
+      "to_ban_do_so": "57",
+      "dia_chi": "Thôn Hà Dong Bắc, xã Hải Lang, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dia_chi_goc": "Thôn Hà Dong Bắc, xã Hải Lang, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dia_chi_moi": "Thôn Hà Dong Bắc, xã Hải Lang, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dien_tich_phap_ly": "388,2 m2",
+      "dien_tich_do_dac_moi": null,
+      "hinh_thuc_su_dung": "Riêng: 278,7 m2 Đất không rõ; chung: Không",
+      "chi_tiet_su_dung": [
+        {
+          "muc_dich": "Đất không rõ mục đích",
+          "dien_tich": "278,7 m2",
+          "thoi_han": null
+        }
+      ],
+      "nguon_goc": "Được tặng cho đất được Nhà nước công nhận QSDĐ như giao đất không thu tiền sử dụng đất",
+      "wgs84_pos": {
+        "lat": 21.32314252,
+        "lng": 107.35241237,
+        "diem": "12",
+        "google_maps_url": "https://www.google.com/maps?q=21.32314252,107.35241237"
+      }
+    },
+    "debug_field_trace": {
+      "thua_dat.to_ban_do_so": {
+        "raw_ocr": {
+          "raw_section_ii_candidate": null
+        },
+        "section_ii_crop": {
+          "regex_candidate": "57"
+        },
+        "post_process": {
+          "final": "57"
+        },
+        "issue_phase": "ok"
+      },
+      "thua_dat.dia_chi": {
+        "raw_ocr": {
+          "raw_section_ii_regex": "Thôn Hà Dong Bắc Hải Lang, huyện Tiên Yên, tỉnh Quảng",
+          "raw_section_ii_text_preview": "[RAW_SECTION_II]\nThửa đất.   khác gắn   đất:\nThửa cất:\nThửa đất số   366 Tờ bản đổ\nĐia chỉ: Thôn Hà Dong Bắc Hải Lang, huyện Tiên Yên, tỉnh Quảng\nDiên tích   388 ,\n(Bằng chữ   trău tám mươi tám phẩy mét vuông)\nHình ứC sW dung riên 388.2   c..."
+        },
+        "section_ii_crop": {
+          "section_ii_crop_preview": "Thửa đất số 366 Tờ bản đồ số: 57\nĐịa chỉ: Thôn Hà Dong Bắc, xã Hải Lang, huyện Tiên Yên, tỉnh Quảng Ninh\nDiện tích: 388.2 m²\nHình thức sử dụng: riêng 388,2 m² chung : Không\nMục đích sử dung đất: Đất trồng cây hàng năm khác\nThời hạn sử dụng:...",
+          "rejected_section_ii_preview": "Bà Trịnh Thùy-Linh được phép chuyển mục đích 109.5 m2 đất nghiệp (trồng cây hàng năm khác) thành dất thửa đất số 366 tờ bản chính số 57 (hình thành thửa đất mới số 613 tờ bản chính số 57) theo Quyết định số 854/QĐ-UBND QUYẾN [Ù DỤNG] ĐỨC 20...",
+          "parcel_regex_candidate": "Thôn Hà Dong Bắc, xã Hải Lang, huyện Tiên Yên, tỉnh Quảng Ninh",
+          "merged_candidate": "Thôn Hà Dong Bắc, xã Hải Lang, huyện Tiên Yên, tỉnh Quảng Ninh"
+        },
+        "post_process": {
+          "dia_chi_goc": "Thôn Hà Dong Bắc, xã Hải Lang, huyện Tiên Yên, tỉnh Quảng Ninh",
+          "dia_chi_moi": "Thôn Hà Dong Bắc, xã Hải Lang, huyện Tiên Yên, tỉnh Quảng Ninh",
+          "final": "Thôn Hà Dong Bắc, xã Hải Lang, huyện Tiên Yên, tỉnh Quảng Ninh"
+        },
+        "issue_phase": "ok"
+      },
+      "thua_dat.dien_tich_phap_ly": {
+        "raw_ocr": {
+          "raw_section_ii_regex": "88 m2",
+          "raw_section_ii_text_preview": "[RAW_SECTION_II]\nThửa đất.   khác gắn   đất:\nThửa cất:\nThửa đất số   366 Tờ bản đổ\nĐia chỉ: Thôn Hà Dong Bắc Hải Lang, huyện Tiên Yên, tỉnh Quảng\nDiên tích   388 ,\n(Bằng chữ   trău tám mươi tám phẩy mét vuông)\nHình ứC sW dung riên 388.2   c..."
+        },
+        "section_ii_crop": {
+          "section_ii_crop_preview": "Thửa đất số 366 Tờ bản đồ số: 57\nĐịa chỉ: Thôn Hà Dong Bắc, xã Hải Lang, huyện Tiên Yên, tỉnh Quảng Ninh\nDiện tích: 388.2 m²\nHình thức sử dụng: riêng 388,2 m² chung : Không\nMục đích sử dung đất: Đất trồng cây hàng năm khác\nThời hạn sử dụng:...",
+          "regex_candidate": "388.2 m2",
+          "chi_tiet_area_candidates": [
+            "278,7 m2"
+          ]
+        },
+        "post_process": {
+          "sum_from_chi_tiet": "278,7 m2",
+          "final": "388,2 m2"
+        },
+        "issue_phase": "ok"
+      },
+      "thua_dat.hinh_thuc_su_dung": {
+        "raw_ocr": {
+          "raw_section_ii_regex": null,
+          "raw_section_ii_text_preview": "[RAW_SECTION_II]\nThửa đất.   khác gắn   đất:\nThửa cất:\nThửa đất số   366 Tờ bản đổ\nĐia chỉ: Thôn Hà Dong Bắc Hải Lang, huyện Tiên Yên, tỉnh Quảng\nDiên tích   388 ,\n(Bằng chữ   trău tám mươi tám phẩy mét vuông)\nHình ứC sW dung riên 388.2   c..."
+        },
+        "section_ii_crop": {
+          "section_ii_crop_preview": "Thửa đất số 366 Tờ bản đồ số: 57\nĐịa chỉ: Thôn Hà Dong Bắc, xã Hải Lang, huyện Tiên Yên, tỉnh Quảng Ninh\nDiện tích: 388.2 m²\nHình thức sử dụng: riêng 388,2 m² chung : Không\nMục đích sử dung đất: Đất trồng cây hàng năm khác\nThời hạn sử dụng:...",
+          "regex_candidate": "Riêng: 388,2 m² - Chung: Không"
+        },
+        "post_process": {
+          "normalized": "Riêng: 278,7 m2 Đất không rõ; chung: Không",
+          "final": "Riêng: 278,7 m2 Đất không rõ; chung: Không"
+        },
+        "issue_phase": "ok"
+      },
+      "thua_dat.chi_tiet_su_dung[0].muc_dich": {
+        "raw_ocr": {
+          "raw_section_ii_regex": "Đất không rõ mục đích",
+          "raw_section_ii_text_preview": "[RAW_SECTION_II]\nThửa đất.   khác gắn   đất:\nThửa cất:\nThửa đất số   366 Tờ bản đổ\nĐia chỉ: Thôn Hà Dong Bắc Hải Lang, huyện Tiên Yên, tỉnh Quảng\nDiên tích   388 ,\n(Bằng chữ   trău tám mươi tám phẩy mét vuông)\nHình ứC sW dung riên 388.2   c..."
+        },
+        "section_ii_crop": {
+          "section_ii_crop_preview": "Thửa đất số 366 Tờ bản đồ số: 57\nĐịa chỉ: Thôn Hà Dong Bắc, xã Hải Lang, huyện Tiên Yên, tỉnh Quảng Ninh\nDiện tích: 388.2 m²\nHình thức sử dụng: riêng 388,2 m² chung : Không\nMục đích sử dung đất: Đất trồng cây hàng năm khác\nThời hạn sử dụng:...",
+          "u_type_candidate": null,
+          "split_parser_details": [],
+          "first_detail_candidate": "Đất không rõ mục đích"
+        },
+        "post_process": {
+          "selection_reason": "legacy_parser",
+          "final_primary_purpose": "Đất không rõ mục đích",
+          "final_details": [
+            {
+              "muc_dich": "Đất không rõ mục đích",
+              "dien_tich": "278,7 m2",
+              "thoi_han": null
+            }
+          ]
+        },
+        "issue_phase": "ok"
+      },
+      "thua_dat.chi_tiet_su_dung[0].dien_tich": {
+        "raw_ocr": {
+          "raw_section_ii_legal_area": "88 m2",
+          "raw_section_ii_detail_areas": [
+            "278,7 m2"
+          ]
+        },
+        "section_ii_crop": {
+          "legal_area_candidate": "388,2 m2",
+          "first_detail_area_candidate": "278,7 m2"
+        },
+        "post_process": {
+          "single_purpose_area_inferred": false,
+          "final": "278,7 m2"
+        },
+        "issue_phase": "ok"
+      },
+      "thua_dat.nguon_goc": {
+        "raw_ocr": {
+          "raw_section_ii_candidate": null
+        },
+        "section_ii_crop": {
+          "vlm_label_raw": "Được tặng cho đất được Nhà nước công nhận QSDĐ như giao đất không thu tiền sử dụng đất",
+          "vlm_label_candidate": "Được tặng cho đất được Nhà nước công nhận QSDĐ như giao đất không thu tiền sử dụng đất",
+          "vlm_label_reject_reason": null,
+          "vlm_after_term_raw": null,
+          "vlm_after_term_candidate": null,
+          "vlm_after_term_reject_reason": "missing",
+          "regex_candidate": "Được tặng cho đất được Nhà nước công nhận QSDĐ như giao đất không thu tiền sử dụng đất"
+        },
+        "post_process": {
+          "selection_reason": "section_ii_vlm_labeled_origin",
+          "final": "Được tặng cho đất được Nhà nước công nhận QSDĐ như giao đất không thu tiền sử dụng đất"
+        },
+        "issue_phase": "ok"
+      },
+      "nha_o.cap_hang": {
+        "section_ii_crop": {
+          "house_empty_marker": true,
+          "grade_candidate": null
+        },
+        "post_process": {
+          "final": null
+        },
+        "issue_phase": "empty_house_section"
+      }
+    },
+    "nha_o": {
+      "loai_nha": "-/-",
+      "dia_chi": null,
+      "dia_chi_goc": null,
+      "dia_chi_moi": null,
+      "dien_tich_xay_dung_cu": null,
+      "dien_tich_san_cu": null,
+      "dien_tich_xay_dung_moi": null,
+      "dien_tich_san_moi": null,
+      "cap_hang": null,
+      "hinh_thuc_so_huu": null
+    },
+    "bang_toa_do_goc_ranh": {
+      "he_toa_do": "VN-2000",
+      "diem_chi_tiet": [
+        {
+          "diem": "1",
+          "x": "2358667.020",
+          "y": "458776.660",
+          "canh": "22.97",
+          "canh_source": "calculated",
+          "wgs84": {
+            "lat": 21.32310632,
+            "lng": 107.35261008
+          },
+          "google_maps_url": "https://www.google.com/maps?q=21.32310632,107.35261008"
+        },
+        {
+          "diem": "2",
+          "x": "2358654.030",
+          "y": "458757.720",
+          "canh": "23.31",
+          "canh_source": "calculated",
+          "wgs84": {
+            "lat": 21.32298855,
+            "lng": 107.35242782
+          },
+          "google_maps_url": "https://www.google.com/maps?q=21.32298855,107.35242782"
+        },
+        {
+          "diem": "3",
+          "x": "2358670.790",
+          "y": "458773.920",
+          "canh": "10.19",
+          "canh_source": "calculated",
+          "wgs84": {
+            "lat": 21.32314031,
+            "lng": 107.35258358
+          },
+          "google_maps_url": "https://www.google.com/maps?q=21.32314031,107.35258358"
+        },
+        {
+          "diem": "5",
+          "x": "2358661.430",
+          "y": "458777.940",
+          "canh": "18.28",
+          "canh_source": "calculated",
+          "wgs84": {
+            "lat": 21.32305586,
+            "lng": 107.35262256
+          },
+          "google_maps_url": "https://www.google.com/maps?q=21.32305586,107.35262256"
+        },
+        {
+          "diem": "6",
+          "x": "2358649.900",
+          "y": "458763.750",
+          "canh": "1.95",
+          "canh_source": "calculated",
+          "wgs84": {
+            "lat": 21.32295139,
+            "lng": 107.35248605
+          },
+          "google_maps_url": "https://www.google.com/maps?q=21.32295139,107.35248605"
+        },
+        {
+          "diem": "7",
+          "x": "2358649.540",
+          "y": "458761.830",
+          "canh": "1.47",
+          "canh_source": "calculated",
+          "wgs84": {
+            "lat": 21.32294809,
+            "lng": 107.35246755
+          },
+          "google_maps_url": "https://www.google.com/maps?q=21.32294809,107.35246755"
+        },
+        {
+          "diem": "8",
+          "x": "2358649.940",
+          "y": "458760.420",
+          "canh": "4.79",
+          "canh_source": "calculated",
+          "wgs84": {
+            "lat": 21.32295167,
+            "lng": 107.35245395
+          },
+          "google_maps_url": "https://www.google.com/maps?q=21.32295167,107.35245395"
+        },
+        {
+          "diem": "9",
+          "x": "2358654.490",
+          "y": "458758.920",
+          "canh": "2.96",
+          "canh_source": "calculated",
+          "wgs84": {
+            "lat": 21.32299274,
+            "lng": 107.35243938
+          },
+          "google_maps_url": "https://www.google.com/maps?q=21.32299274,107.35243938"
+        },
+        {
+          "diem": "10",
+          "x": "2358656.880",
+          "y": "458757.180",
+          "canh": "13.56",
+          "canh_source": "calculated",
+          "wgs84": {
+            "lat": 21.32301428,
+            "lng": 107.35242255
+          },
+          "google_maps_url": "https://www.google.com/maps?q=21.32301428,107.35242255"
+        },
+        {
+          "diem": "11",
+          "x": "2358670.270",
+          "y": "458755.050",
+          "canh": "1.37",
+          "canh_source": "calculated",
+          "wgs84": {
+            "lat": 21.32313518,
+            "lng": 107.35240169
+          },
+          "google_maps_url": "https://www.google.com/maps?q=21.32313518,107.35240169"
+        },
+        {
+          "diem": "12",
+          "x": "2358671.080",
+          "y": "458756.160",
+          "canh": "20.90",
+          "canh_source": "calculated",
+          "wgs84": {
+            "lat": 21.32314252,
+            "lng": 107.35241237
+          },
+          "google_maps_url": "https://www.google.com/maps?q=21.32314252,107.35241237"
+        }
+      ],
+      "wgs84_center": {
+        "lat": 21.32310632,
+        "lng": 107.35261008,
+        "diem": "1",
+        "google_maps_url": "https://www.google.com/maps?q=21.32310632,107.35261008"
+      },
+      "google_maps_url": "https://www.google.com/maps?q=21.32310632,107.35261008",
+      "he_toa_do_wgs84": "WGS84",
+      "diem_chi_tiet_wgs84": [
+        {
+          "diem": "1",
+          "lat": "21.32310632",
+          "lng": "107.35261008",
+          "google_maps_url": "https://www.google.com/maps?q=21.32310632,107.35261008"
+        },
+        {
+          "diem": "2",
+          "lat": "21.32298855",
+          "lng": "107.35242782",
+          "google_maps_url": "https://www.google.com/maps?q=21.32298855,107.35242782"
+        },
+        {
+          "diem": "3",
+          "lat": "21.32314031",
+          "lng": "107.35258358",
+          "google_maps_url": "https://www.google.com/maps?q=21.32314031,107.35258358"
+        },
+        {
+          "diem": "5",
+          "lat": "21.32305586",
+          "lng": "107.35262256",
+          "google_maps_url": "https://www.google.com/maps?q=21.32305586,107.35262256"
+        },
+        {
+          "diem": "6",
+          "lat": "21.32295139",
+          "lng": "107.35248605",
+          "google_maps_url": "https://www.google.com/maps?q=21.32295139,107.35248605"
+        },
+        {
+          "diem": "7",
+          "lat": "21.32294809",
+          "lng": "107.35246755",
+          "google_maps_url": "https://www.google.com/maps?q=21.32294809,107.35246755"
+        },
+        {
+          "diem": "8",
+          "lat": "21.32295167",
+          "lng": "107.35245395",
+          "google_maps_url": "https://www.google.com/maps?q=21.32295167,107.35245395"
+        },
+        {
+          "diem": "9",
+          "lat": "21.32299274",
+          "lng": "107.35243938",
+          "google_maps_url": "https://www.google.com/maps?q=21.32299274,107.35243938"
+        },
+        {
+          "diem": "10",
+          "lat": "21.32301428",
+          "lng": "107.35242255",
+          "google_maps_url": "https://www.google.com/maps?q=21.32301428,107.35242255"
+        },
+        {
+          "diem": "11",
+          "lat": "21.32313518",
+          "lng": "107.35240169",
+          "google_maps_url": "https://www.google.com/maps?q=21.32313518,107.35240169"
+        },
+        {
+          "diem": "12",
+          "lat": "21.32314252",
+          "lng": "107.35241237",
+          "google_maps_url": "https://www.google.com/maps?q=21.32314252,107.35241237"
+        }
+      ]
+    },
+    "lich_su_bien_dong": [
+      {
+        "ngay_ky": "19/01/2024",
+        "noi_dung": "Tiếp tục sử dụng đất đến 12/2065 theo quy định tại Khoản Điều 126 Luật đất đai &wỵĐỐc 2013. Theo mã biên nhận 000.00.33.H49-240104-0006. NGUYÊM ĐỨC: Chuyển những cho ba trinh Thị Mười CCCO số 0348300524, tui tại Phố Đông Tiến 1, thị Tôn Yến, tỉnh Quảng Ninh thì sơ cấp số 000.00.33.H49-240104-0006. Tươi Yên, tỉnh Cao Lãnh thì sơ cấp số 000.00.33.H49-240104-0006. NGÀY 06/5/2025: Tặng cho 43,3 m2 'mở rộng đường giao thông The Quy hoach; xét hồ sơ về việc tặng cho nhà nước sô 74/TTr-UBND của UBND xã Tiên Eăngg-cnoàn 3@]3 Động để omm quan Kết quả (Fixed Text): Nội dung thay đổi 'à cơ sở pháp lý Xác nhâr quan thâm quyê theo quy định tại Khoản Điều 126 Luật đất đai 44 vAn PHÒ} &wỵĐỐc 39 613/d0+5 chwjảẳ nhuim cho ba Ininh Jhỉ Mưci CCCo Sv' 034483005242 GÁM ĐỐc {uui tcu Phê dcng #hì ban Dýn %en am @un úinh Ciuang Winh Mhev h' 60 s0 C03942 thông the Quy hoach; xét hồ sơ về việc tặng cho nhà tích còn lại là: 235,4 m2 Quong Jopo Shamh 45YAa05; Chwp muc zéa 235,Amvdad Zong %9 {esmnăi GIÁM ĐỐr Aa..."
+      },
+      {
+        "ngay_ky": "19/01/2024",
+        "noi_dung": "[RAW_SIGNATORY] Nội dung thay đổi 'à cơ sở pháp lý Xác nhâr quan thâm quyê"
+      }
+    ],
+    "consultation_summary": "Sổ đỏ số BV 534820. Chủ sở hữu: TRỊNH THÙY LINH. Thửa 366, diện tích 388,2 m2. Tình trạng: Cleared. Biến động gần nhất: [RAW_SIGNATORY] Nội dung thay đổi 'à cơ sở pháp lý Xác nhâr ...",
+    "mortgage_status": "None"
+  },
+  "vector_point_ids": [
+    "127e6e2c-fa81-4559-a943-f2964d05c059"
+  ],
+  "processing_time": 262.67935,
+  "latency_breakdown_ms": {
+    "preprocessing": 8490.48,
+    "classification": 0.0,
+    "ocr_engine": 245280.78,
+    "refinement": 0.0,
+    "field_extraction": 7907.18,
+    "ai_fallback": 0.0,
+    "ocr_detail": {
+      "crops": [
+        {
+          "cluster_index": 0,
+          "section": "SIGNATORY",
+          "vlm_calls": 1,
+          "status": "refined",
+          "elapsed_ms": 25879.45
+        },
+        {
+          "cluster_index": 1,
+          "section": "raw",
+          "vlm_calls": 0,
+          "status": "skipped_not_required",
+          "elapsed_ms": 0.0
+        },
+        {
+          "cluster_index": 2,
+          "section": "HEADER",
+          "vlm_calls": 0,
+          "status": "skipped_not_required",
+          "elapsed_ms": 0.0
+        },
+        {
+          "cluster_index": 3,
+          "section": "HEADER",
+          "vlm_calls": 0,
+          "status": "skipped_not_required",
+          "elapsed_ms": 0.0
+        },
+        {
+          "cluster_index": 4,
+          "section": "raw",
+          "vlm_calls": 0,
+          "status": "skipped_not_required",
+          "elapsed_ms": 0.0
+        },
+        {
+          "cluster_index": 5,
+          "section": "SECTION_I",
+          "vlm_calls": 1,
+          "status": "refined",
+          "elapsed_ms": 5130.35
+        },
+        {
+          "cluster_index": 6,
+          "section": "raw",
+          "vlm_calls": 0,
+          "status": "skipped_not_required",
+          "elapsed_ms": 0.0
+        },
+        {
+          "cluster_index": 7,
+          "section": "SECTION_II",
+          "vlm_calls": 2,
+          "status": "refined",
+          "elapsed_ms": 31136.94
+        },
+        {
+          "cluster_index": 8,
+          "section": "SIGNATORY",
+          "vlm_calls": 1,
+          "status": "refined",
+          "elapsed_ms": 5467.93
+        },
+        {
+          "cluster_index": 9,
+          "section": "COORD_TABLE",
+          "vlm_calls": 0,
+          "status": "easyocr_table",
+          "elapsed_ms": 8540.88
+        },
+        {
+          "cluster_index": 10,
+          "section": "SECTION_IV",
+          "vlm_calls": 1,
+          "status": "empty_vlm_output",
+          "elapsed_ms": 23583.83
+        },
+        {
+          "cluster_index": 11,
+          "section": "SECTION_II",
+          "vlm_calls": 1,
+          "status": "rejected:placeholder_detected_in_section_ii",
+          "elapsed_ms": 13337.62
+        }
+      ],
+      "vlm_calls": [
+        {
+          "phase": "crop_refine",
+          "cluster_index": 0,
+          "section": "SIGNATORY",
+          "crop_part": 0,
+          "max_num": 3,
+          "elapsed_ms": 25807.52,
+          "status": "ok"
+        },
+        {
+          "phase": "crop_refine",
+          "cluster_index": 5,
+          "section": "SECTION_I",
+          "crop_part": 0,
+          "max_num": 3,
+          "elapsed_ms": 5089.23,
+          "status": "ok"
+        },
+        {
+          "phase": "crop_refine",
+          "cluster_index": 7,
+          "section": "SECTION_II",
+          "crop_part": 0,
+          "max_num": 3,
+          "elapsed_ms": 15410.02,
+          "status": "ok"
+        },
+        {
+          "phase": "crop_refine",
+          "cluster_index": 7,
+          "section": "SECTION_II",
+          "crop_part": 1,
+          "max_num": 3,
+          "elapsed_ms": 15659.15,
+          "status": "ok"
+        },
+        {
+          "phase": "crop_refine",
+          "cluster_index": 8,
+          "section": "SIGNATORY",
+          "crop_part": 0,
+          "max_num": 3,
+          "elapsed_ms": 5447.94,
+          "status": "ok"
+        },
+        {
+          "phase": "crop_refine",
+          "cluster_index": 10,
+          "section": "SECTION_IV",
+          "crop_part": 0,
+          "max_num": 1,
+          "elapsed_ms": 23531.29,
+          "status": "ok"
+        },
+        {
+          "phase": "crop_refine",
+          "cluster_index": 11,
+          "section": "SECTION_II",
+          "crop_part": 0,
+          "max_num": 3,
+          "elapsed_ms": 13301.53,
+          "status": "ok"
+        },
+        {
+          "phase": "json_pass",
+          "cluster_index": null,
+          "section": "FULL_IMAGE",
+          "crop_part": null,
+          "max_num": 4,
+          "elapsed_ms": 125455.57,
+          "status": "ok"
+        }
+      ],
+      "vlm_call_total": 229702.25,
+      "skipped_cadastral_sections": [
+        "HEADER",
+        "raw"
+      ]
+    },
+    "total": 262679.35
+  }
+}

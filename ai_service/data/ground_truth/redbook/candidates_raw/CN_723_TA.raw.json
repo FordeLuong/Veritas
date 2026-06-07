@@ -1,0 +1,413 @@
+{
+  "status": "success",
+  "document_type": "CADASTRAL",
+  "type_confidence": 1.0,
+  "extracted_data": {
+    "thong_tin_gcn": {
+      "so_phat_hanh": "BQ 604964",
+      "so_vao_so_cap": null,
+      "ngay_ky_cap": "06/12/2013",
+      "co_quan_cap": "ỦY BAN NHÂN DÂN HUYÊN"
+    },
+    "chu_so_huu": [
+      {
+        "ho_ten": "PHẠM GIA TƯỜNG",
+        "nam_sinh": 1955,
+        "cmnd_so": "100567731",
+        "dia_chi_thuong_tru": "Hông Thach phường Cẩm Thạch, thành phố Cẩm Phả tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_goc": "Hông Thach phường Cẩm Thạch, thành phố Cẩm Phả tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_moi": "Hông Thach phường Cẩm Thạch, thành phố Cẩm Phả tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_normalized": false
+      },
+      {
+        "ho_ten": "VŨ THỊ HẰNG",
+        "nam_sinh": 1960,
+        "cmnd_so": "100475425",
+        "dia_chi_thuong_tru": "Hông Thạch phường Cẩm Thành phố, Cẩm Phả tinh Quảng Số CMND: 100567731, cấp ngày 02/11/2006, tại Công an Quảng Ninh",
+        "dia_chi_thuong_tru_goc": "Hông Thạch phường Cẩm Thành phố, Cẩm Phả tinh Quảng Số CMND: 100567731, cấp ngày 02/11/2006, tại Công an Quảng Ninh",
+        "dia_chi_thuong_tru_moi": "Hông Thạch phường Cẩm Thành phố, Cẩm Phả tinh Quảng Số CMND: 100567731, cấp ngày 02/11/2006, tại Công an Quảng Ninh",
+        "dia_chi_thuong_tru_normalized": false
+      }
+    ],
+    "thua_dat": {
+      "thua_dat_so": "7",
+      "to_ban_do_so": "48",
+      "dia_chi": "thửa đất",
+      "dia_chi_goc": "thửa đất",
+      "dia_chi_moi": "thửa đất",
+      "dien_tich_phap_ly": "2168,0 m2",
+      "dien_tich_do_dac_moi": null,
+      "hinh_thuc_su_dung": "Riêng: 2168,0 m2; chung: Không",
+      "chi_tiet_su_dung": [
+        {
+          "muc_dich": "Bản đồ số, địa chỉ thửa đất, diện tích, ngày tháng",
+          "dien_tich": ", m2",
+          "thoi_han": null
+        }
+      ],
+      "nguon_goc": "Iiêng Thôn 297.6 LUC 10/2016 CN-KTT Thôn Bốn 891.3 LUC 10/2016 CN-KIT Thôn Bốn 25",
+      "wgs84_pos": null
+    },
+    "debug_field_trace": {
+      "thua_dat.to_ban_do_so": {
+        "raw_ocr": {
+          "raw_section_ii_candidate": "48"
+        },
+        "section_ii_crop": {
+          "regex_candidate": "48"
+        },
+        "post_process": {
+          "final": "48"
+        },
+        "issue_phase": "ok"
+      },
+      "thua_dat.dia_chi": {
+        "raw_ocr": {
+          "raw_section_ii_regex": "thửa đất, diện tích, ngày tháng, m2 viết thành m2, nếu ảnh không in diện tích theo từng mục đích, dấu chấm phẩy (;) khi ảnh có nhiều loại đất, không gộp nội dung dòng e), null, tóm tắt văn xuôi",
+          "raw_section_ii_text_preview": "[RAW_SECTION_II]\nI Thửa đất, nhà ở và"
+        },
+        "section_ii_crop": {
+          "section_ii_crop_preview": null,
+          "rejected_section_ii_preview": "Tổng số",
+          "parcel_regex_candidate": "thửa đất",
+          "merged_candidate": "thửa đất"
+        },
+        "post_process": {
+          "dia_chi_goc": "thửa đất",
+          "dia_chi_moi": "thửa đất",
+          "final": "thửa đất"
+        },
+        "issue_phase": "ok"
+      },
+      "thua_dat.dien_tich_phap_ly": {
+        "raw_ocr": {
+          "raw_section_ii_regex": "2168,0 m2",
+          "raw_section_ii_text_preview": "[RAW_SECTION_II]\nI Thửa đất, nhà ở và"
+        },
+        "section_ii_crop": {
+          "section_ii_crop_preview": null,
+          "regex_candidate": "2168,0 m2",
+          "chi_tiet_area_candidates": [
+            ", m2"
+          ]
+        },
+        "post_process": {
+          "sum_from_chi_tiet": null,
+          "final": "2168,0 m2"
+        },
+        "issue_phase": "ok"
+      },
+      "thua_dat.hinh_thuc_su_dung": {
+        "raw_ocr": {
+          "raw_section_ii_regex": null,
+          "raw_section_ii_text_preview": "[RAW_SECTION_II]\nI Thửa đất, nhà ở và"
+        },
+        "section_ii_crop": {
+          "section_ii_crop_preview": null,
+          "regex_candidate": "Sử dụng riêng"
+        },
+        "post_process": {
+          "normalized": "Riêng: 2168,0 m2; chung: Không",
+          "final": "Riêng: 2168,0 m2; chung: Không"
+        },
+        "issue_phase": "ok"
+      },
+      "thua_dat.chi_tiet_su_dung[0].muc_dich": {
+        "raw_ocr": {
+          "raw_section_ii_regex": "Bản đồ số, địa chỉ thửa đất, diện tích, ngày tháng",
+          "raw_section_ii_text_preview": "[RAW_SECTION_II]\nI Thửa đất, nhà ở và"
+        },
+        "section_ii_crop": {
+          "section_ii_crop_preview": null,
+          "u_type_candidate": null,
+          "split_parser_details": [],
+          "first_detail_candidate": "Bản đồ số, địa chỉ thửa đất, diện tích, ngày tháng"
+        },
+        "post_process": {
+          "selection_reason": "legacy_parser",
+          "final_primary_purpose": "Bản đồ số, địa chỉ thửa đất, diện tích, ngày tháng",
+          "final_details": [
+            {
+              "muc_dich": "Bản đồ số, địa chỉ thửa đất, diện tích, ngày tháng",
+              "dien_tich": ", m2",
+              "thoi_han": null
+            }
+          ]
+        },
+        "issue_phase": "section_ii_crop"
+      },
+      "thua_dat.chi_tiet_su_dung[0].dien_tich": {
+        "raw_ocr": {
+          "raw_section_ii_legal_area": "2168,0 m2",
+          "raw_section_ii_detail_areas": [
+            ", m2"
+          ]
+        },
+        "section_ii_crop": {
+          "legal_area_candidate": "2168,0 m2",
+          "first_detail_area_candidate": ", m2"
+        },
+        "post_process": {
+          "single_purpose_area_inferred": false,
+          "final": ", m2"
+        },
+        "issue_phase": "ok"
+      },
+      "thua_dat.nguon_goc": {
+        "raw_ocr": {
+          "raw_section_ii_candidate": "thửa b)tờ bản số: 48 c) Diện tích: 2168,0 m2 (Bằng chữ: Hai nghìn trăm sáu mươi tám Đhẩv t vuông). Thửa L tích(m2) Muc Ihòi hạn Đia thửa đích Nguôn gốc sử dụng Iiêng Thôn 297.6 LUC 10/2016 CN-KTT Thôn Bốn 891.3 LUC 10/2016 CN-KIT Thôn Bốn 2..."
+        },
+        "section_ii_crop": {
+          "vlm_label_raw": "Iiêng Thôn 297.6 LUC 10/2016 CN-KTT Thôn Bốn 891.3 LUC 10/2016 CN-KIT Thôn Bốn 25",
+          "vlm_label_candidate": "Iiêng Thôn 297.6 LUC 10/2016 CN-KTT Thôn Bốn 891.3 LUC 10/2016 CN-KIT Thôn Bốn 25",
+          "vlm_label_reject_reason": null,
+          "vlm_after_term_raw": null,
+          "vlm_after_term_candidate": null,
+          "vlm_after_term_reject_reason": "missing",
+          "regex_candidate": "Iiêng Thôn 297.6 LUC 10/2016 CN-KTT Thôn Bốn 891.3 LUC 10/2016 CN-KIT Thôn Bốn 25"
+        },
+        "post_process": {
+          "selection_reason": "section_ii_vlm_labeled_origin",
+          "final": "Iiêng Thôn 297.6 LUC 10/2016 CN-KTT Thôn Bốn 891.3 LUC 10/2016 CN-KIT Thôn Bốn 25"
+        },
+        "issue_phase": "ok"
+      },
+      "nha_o.cap_hang": {
+        "section_ii_crop": {
+          "house_empty_marker": false,
+          "grade_candidate": null
+        },
+        "post_process": {
+          "final": null
+        },
+        "issue_phase": "raw_ocr"
+      }
+    },
+    "nha_o": {
+      "loai_nha": null,
+      "dia_chi": "thửa đất",
+      "dia_chi_goc": "thửa đất",
+      "dia_chi_moi": "thửa đất",
+      "dien_tich_xay_dung_cu": null,
+      "dien_tich_san_cu": null,
+      "dien_tich_xay_dung_moi": null,
+      "dien_tich_san_moi": null,
+      "cap_hang": null,
+      "hinh_thuc_so_huu": null
+    },
+    "bang_toa_do_goc_ranh": {
+      "he_toa_do": "VN-2000",
+      "diem_chi_tiet": []
+    },
+    "lich_su_bien_dong": [
+      {
+        "ngay_ky": null,
+        "noi_dung": "= Đăng ký biến động theo mã biên nhận hồ sơ: 2219900401725 GKMĐ Gia han thời gian sử dụng đất đếr 10/2066 theo khoản Điều 126, Luật Đất đai 45/2013/QH13 . Ông: Phạm Gia Trường CCCD mới: 022055001569 Bà: Vũ Thị Hằng CCCD mới: 033 6000445 m2 m2 Hbim %k6i |"
+      },
+      {
+        "ngay_ky": "30/05/2022",
+        "noi_dung": "= Đăng ký biến động theo biên nhận hồ sơ: 221990401725. Giahan thời gian sử dụng đất đếr 10/2066 theo khoản Điều 126, Luật Đất đai 45/2013/QH13. Ông Phạm Gia Trường CCCD mới: 022055001569. Bà Vũ Thị Hằng CCCD mới: 033 6000445. Nội dung thay đổi cơ sở pháp lý có thẩm quyề Ngườiđược câp Giây chứng nhận đươc sửa chữa tâv xóa hoặc sung bât kỳ dung ' trong Giây chúng nhận; khi bị mât hoặc hư hỏng Giây chứng nhận phải khai báo ngay cơ quan câp Giây"
+      },
+      {
+        "ngay_ky": "30/05/2022",
+        "noi_dung": "= Đăng ký biến động theo biên nhận hồ sơ: 221990401725. Giahan thời gian sử dụng đất đếr 10/2066 theo khoản Điều 126, Luật Đất đai 45/2013/QH13. Ông Phạm Gia Trường CCCD mới: 022055001569. Bà Vũ Thị Hằng CCCD mới: 033 6000445. phúc không sử dụng chung không không ,khác: thửa Tổng số"
+      },
+      {
+        "ngay_ky": "30/05/2022",
+        "noi_dung": "= Đăng ký biến động theo mã biên nhận hồ sơ: 2219900401725 GKMĐ Gia han thời gian sử dụng đất đếr 10/2066 theo khoản Điều 126, Luật Đất đai 45/2013/QH13 . Ông: Phạm Gia Trường CCCD mới: 022055001569 Bà: Vũ Thị Hằng CCCD mới: 033 6000445 [RAW_SECTION_II] I Thửa đất, nhà ở và tài sản khác gắn liên vÓi đất Thửa a) Tông số thửa đất : thửa b)tờ bản số: 48 c) Diện tích: 2168,0 m (Bằng chữ: Hai nghìn trăm sáu mươi tám Đhẩv không t vuông) |Thửa L tích(m2) Muc Ihòi hạn Đia thửa đích sử dụng Nguôn gốc sử dụng Iiêng chung Thôn 297.6 không LUC 10/2016 CN-KTT Thôn 256.5 không LUC 10/2016 CN-KIT Thôn Bốn 891.3 không LUC 10/2016 CN-KTT Bôn 256.7 LUC 10/2016 CN-KIT Thôn 149 8 không LUC [0/2016 CN-KTT Bốn 179.1 không 10/2016 CN-KTT Thôn Bốn 137 không LUC 10/2016 CN-KTT 2. Nhà Công trình xây dựng ,khác: Rừng xuất rừng trông: Câv lâu năm: Ghi chú: [RAW_COORD_TABLE] (Bằng chữ: Hai nghìn trăm sáu mươi tám Đhẩv không t vuông) |Thửa L tích(m2) Muc Ihòi hạn Đia thửa đích sử dụng Nguôn gốc sử dụng Iiêng chung ..."
+      },
+      {
+        "ngay_ky": "01/05/2024",
+        "noi_dung": "Xóa nội dung thế chấp/ngăn chặn không hợp lệ liên quan đăng ký ngày 08/05/2023; mã OCR: 0862 11.000777.XC VP, ngày 01/05/2024."
+      }
+    ],
+    "consultation_summary": "Sổ đỏ số BQ 604964. Chủ sở hữu: PHẠM GIA TƯỜNG & VŨ THỊ HẰNG. Thửa 7, diện tích 2168,0 m2. Tình trạng: Cleared. Biến động gần nhất: Xóa nội dung thế chấp/ngăn chặn không hợp lệ liên quan đăng ...",
+    "mortgage_status": "Đã xóa nội dung thế chấp/ngăn chặn theo biến động ngày 30/05/2022"
+  },
+  "vector_point_ids": [
+    "cfdf6cf7-f381-4149-8c5e-2bab45482c82"
+  ],
+  "processing_time": 153.89809,
+  "latency_breakdown_ms": {
+    "preprocessing": 9715.15,
+    "classification": 0.0,
+    "ocr_engine": 125575.76,
+    "refinement": 0.0,
+    "field_extraction": 14491.56,
+    "ai_fallback": 0.0,
+    "ocr_detail": {
+      "crops": [
+        {
+          "cluster_index": 0,
+          "section": "raw",
+          "vlm_calls": 0,
+          "status": "skipped_not_required",
+          "elapsed_ms": 0.0
+        },
+        {
+          "cluster_index": 1,
+          "section": "SUPPLEMENT",
+          "vlm_calls": 0,
+          "status": "skipped_not_required",
+          "elapsed_ms": 0.0
+        },
+        {
+          "cluster_index": 2,
+          "section": "SUPPLEMENT",
+          "vlm_calls": 0,
+          "status": "skipped_not_required",
+          "elapsed_ms": 0.0
+        },
+        {
+          "cluster_index": 3,
+          "section": "raw",
+          "vlm_calls": 0,
+          "status": "skipped_not_required",
+          "elapsed_ms": 0.0
+        },
+        {
+          "cluster_index": 4,
+          "section": "HEADER",
+          "vlm_calls": 0,
+          "status": "skipped_not_required",
+          "elapsed_ms": 0.0
+        },
+        {
+          "cluster_index": 5,
+          "section": "SECTION_I",
+          "vlm_calls": 1,
+          "status": "refined",
+          "elapsed_ms": 24358.0
+        },
+        {
+          "cluster_index": 6,
+          "section": "raw",
+          "vlm_calls": 0,
+          "status": "skipped_not_required",
+          "elapsed_ms": 0.0
+        },
+        {
+          "cluster_index": 7,
+          "section": "SECTION_II",
+          "vlm_calls": 2,
+          "status": "rejected:WARNING: Mục đích sử dụng (mục đ) thiếu số diện tích m²",
+          "elapsed_ms": 31493.0
+        },
+        {
+          "cluster_index": 8,
+          "section": "COORD_TABLE",
+          "vlm_calls": 0,
+          "status": "coord_table_empty",
+          "elapsed_ms": 12595.3
+        },
+        {
+          "cluster_index": 9,
+          "section": "SIGNATORY",
+          "vlm_calls": 1,
+          "status": "refined",
+          "elapsed_ms": 5442.01
+        },
+        {
+          "cluster_index": 10,
+          "section": "raw",
+          "vlm_calls": 0,
+          "status": "skipped_not_required",
+          "elapsed_ms": 0.0
+        },
+        {
+          "cluster_index": 11,
+          "section": "SECTION_I",
+          "vlm_calls": 1,
+          "status": "refined",
+          "elapsed_ms": 15483.16
+        },
+        {
+          "cluster_index": 12,
+          "section": "SECTION_IV",
+          "vlm_calls": 1,
+          "status": "refined",
+          "elapsed_ms": 12382.49
+        },
+        {
+          "cluster_index": 13,
+          "section": "raw",
+          "vlm_calls": 0,
+          "status": "skipped_not_required",
+          "elapsed_ms": 0.0
+        }
+      ],
+      "vlm_calls": [
+        {
+          "phase": "crop_refine",
+          "cluster_index": 5,
+          "section": "SECTION_I",
+          "crop_part": 0,
+          "max_num": 3,
+          "elapsed_ms": 24323.51,
+          "status": "ok"
+        },
+        {
+          "phase": "crop_refine",
+          "cluster_index": 7,
+          "section": "SECTION_II",
+          "crop_part": 0,
+          "max_num": 3,
+          "elapsed_ms": 6380.9,
+          "status": "ok"
+        },
+        {
+          "phase": "crop_refine",
+          "cluster_index": 7,
+          "section": "SECTION_II",
+          "crop_part": 1,
+          "max_num": 3,
+          "elapsed_ms": 25016.18,
+          "status": "ok"
+        },
+        {
+          "phase": "crop_refine",
+          "cluster_index": 9,
+          "section": "SIGNATORY",
+          "crop_part": 0,
+          "max_num": 3,
+          "elapsed_ms": 5419.67,
+          "status": "ok"
+        },
+        {
+          "phase": "crop_refine",
+          "cluster_index": 11,
+          "section": "SECTION_I",
+          "crop_part": 0,
+          "max_num": 3,
+          "elapsed_ms": 15452.66,
+          "status": "ok"
+        },
+        {
+          "phase": "crop_refine",
+          "cluster_index": 12,
+          "section": "SECTION_IV",
+          "crop_part": 0,
+          "max_num": 1,
+          "elapsed_ms": 12339.29,
+          "status": "ok"
+        },
+        {
+          "phase": "json_pass",
+          "cluster_index": null,
+          "section": "FULL_IMAGE",
+          "crop_part": null,
+          "max_num": 4,
+          "elapsed_ms": 18144.29,
+          "status": "ok"
+        }
+      ],
+      "vlm_call_total": 107076.5,
+      "skipped_cadastral_sections": [
+        "HEADER",
+        "SUPPLEMENT",
+        "raw"
+      ]
+    },
+    "total": 153898.09
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "sample_id": "CN_829_830_TN",
+  "source_file": "CN-829-830_TN.pdf",
+  "document_type": "CADASTRAL",
+  "label_status": "manual_checked_draft",
+  "label_source": "user_supplied_ocr_text",
+  "quality_tags": [
+    "revoked_or_recovered_mark",
+    "legacy_certificate_replacement_note",
+    "has_coordinate_table",
+    "no_change_history"
+  ],
+  "ground_truth": {
+    "thong_tin_gcn": {
+      "so_phat_hanh": "CX 447125",
+      "so_vao_so_cap": "CH00128",
+      "ngay_ky_cap": "31/12/2019",
+      "co_quan_cap": "ỦY BAN NHÂN DÂN HUYỆN TIÊN YÊN"
+    },
+    "chu_so_huu": [
+      {
+        "ho_ten": "ĐOÀN QUANG TUẤN",
+        "nam_sinh": "1968",
+        "cmnd_so": "101002264",
+        "dia_chi_thuong_tru": "Thôn Thường, xã Đồng Rui, huyện Tiên Yên, tỉnh Quảng Ninh"
+      },
+      {
+        "ho_ten": "BÙI THỊ HÒA",
+        "nam_sinh": "1974",
+        "cmnd_so": "100630050",
+        "dia_chi_thuong_tru": "Thôn Thường, xã Đồng Rui, huyện Tiên Yên, tỉnh Quảng Ninh"
+      }
+    ],
+    "thua_dat": {
+      "thua_dat_so": "89",
+      "to_ban_do_so": "69",
+      "dia_chi": "Thôn Thượng, xã Đồng Rui, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dien_tich_phap_ly": "713,9 m2",
+      "dien_tich_do_dac_moi": null,
+      "hinh_thuc_su_dung": "Riêng: 713,9 m2; chung: không m2",
+      "chi_tiet_su_dung": [
+        {
+          "muc_dich": "Đất ở tại nông thôn",
+          "dien_tich": "400,0 m2",
+          "thoi_han": "Lâu dài"
+        },
+        {
+          "muc_dich": "Đất trồng cây lâu năm",
+          "dien_tich": "313,9 m2",
+          "thoi_han": "Đến 31/12/2069"
+        }
+      ],
+      "nguon_goc": "Công nhận QSDĐ như giao đất không thu tiền sử dụng đất"
+    },
+    "nha_o": {
+      "loai_nha": "-/-",
+      "dia_chi": null,
+      "dien_tich_xay_dung_cu": null,
+      "dien_tich_san_cu": null,
+      "dien_tich_xay_dung_moi": null,
+      "dien_tich_san_moi": null,
+      "cap_hang": null,
+      "hinh_thuc_so_huu": null
+    },
+    "bang_toa_do_goc_ranh": {
+      "he_toa_do": "VN-2000",
+      "diem_chi_tiet": [
+        {
+          "diem": "1",
+          "x": "2345946,61",
+          "y": "461287,44",
+          "canh": null
+        },
+        {
+          "diem": "2",
+          "x": "2345951,94",
+          "y": "461219,91",
+          "canh": null
+        },
+        {
+          "diem": "3",
+          "x": "2345964,17",
+          "y": "461258,01",
+          "canh": null
+        },
+        {
+          "diem": "4",
+          "x": "2345977,96",
+          "y": "461269,03",
+          "canh": null
+        },
+        {
+          "diem": "5",
+          "x": "2345957,65",
+          "y": "461292,87",
+          "canh": null
+        },
+        {
+          "diem": "6",
+          "x": "2345947,03",
+          "y": "461291,52",
+          "canh": null
+        },
+        {
+          "diem": "7",
+          "x": "2345947,16",
+          "y": "461287,54",
+          "canh": null
+        },
+        {
+          "diem": "1",
+          "x": "2345946,61",
+          "y": "461287,44",
+          "canh": null
+        }
+      ]
+    },
+    "lich_su_bien_dong": [],
+    "mortgage_status": null
+  },
+  "_review": {
+    "required": true,
+    "notes": "Created from user-supplied OCR text. Change-history section has only headers/no entries in the provided OCR.",
+    "fields": {
+      "signer": {
+        "issue_signer": "Lương Ái Phật",
+        "position": null
+      },
+      "cover_mark": "ĐÃ THU HỒI",
+      "ghi_chu": [
+        "Cấp đổi từ GCNQSD đất số X 492043, cấp ngày 17/07/2003; số vào sổ: 341 QSDĐ/07B."
+      ],
+      "ocr_uncertain_text": {
+        "so_phat_hanh": "Không thấy số phát hành trong OCR text người dùng gửi.",
+        "coordinate_table": "Bảng OCR có tiêu đề 'Chiều dài (m)' nhưng các dòng chỉ có số hiệu và hai trị tọa độ; mapped vào x/y, để canh null.",
+        "coordinate_duplicate": "Bảng có hai dòng điểm '1': dòng đầu và dòng khép thửa cuối, giữ nguyên theo OCR.",
+        "dia_chi": "OCR có 'Thường/Đồng Rui' ở địa chỉ chủ sử dụng và 'Thượng/Đồng Rui' ở địa chỉ thửa đất; giữ theo từng đoạn OCR.",
+        "signer": "OCR ghi 'Lương Ái Phật'; các mẫu khác thường là 'Lương Ái Phát', nhưng giữ đúng OCR."
+      }
+    }
+  }
+}

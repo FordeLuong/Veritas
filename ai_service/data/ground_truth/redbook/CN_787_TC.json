@@ -1,0 +1,95 @@
+{
+  "sample_id": "CN_787_TC",
+  "source_file": "CN-787_TC.pdf",
+  "document_type": "CADASTRAL",
+  "label_status": "manual_checked_draft",
+  "label_source": "user_supplied_ocr_text",
+  "quality_tags": [
+    "legacy_certificate_replacement_note",
+    "change_history",
+    "inheritance_history",
+    "noisy_ocr_history"
+  ],
+  "ground_truth": {
+    "thong_tin_gcn": {
+      "so_phat_hanh": "CH 372793",
+      "so_vao_so_cap": "CH-02330",
+      "ngay_ky_cap": "14/07/2019",
+      "co_quan_cap": "ỦY BAN NHÂN DÂN HUYỆN TIÊN YÊN"
+    },
+    "chu_so_huu": [
+      {
+        "ho_ten": "PHẠM THỊ BÉ",
+        "nam_sinh": "1965",
+        "cmnd_so": "100415577",
+        "dia_chi_thuong_tru": "Thôn Đông Mạ, xã Tiên Lãng, huyện Tiên Yên, tỉnh Quảng Ninh"
+      }
+    ],
+    "thua_dat": {
+      "thua_dat_so": "238",
+      "to_ban_do_so": "60",
+      "dia_chi": "Thôn Đông Mạ, xã Tiên Lãng, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dien_tich_phap_ly": "374,2 m2",
+      "dien_tich_do_dac_moi": null,
+      "hinh_thuc_su_dung": "Riêng: 374,2 m2; chung: Không",
+      "chi_tiet_su_dung": [
+        {
+          "muc_dich": "Đất ở nông thôn",
+          "dien_tich": "374,2 m2",
+          "thoi_han": "Lâu dài"
+        }
+      ],
+      "nguon_goc": "Công nhận QSD đất như Nhà nước giao đất có thu tiền với diện tích 10,7 m2 đất ở và không thu tiền với diện tích 363,5 m2 đất ở"
+    },
+    "nha_o": {
+      "loai_nha": "-/-",
+      "dia_chi": null,
+      "dien_tich_xay_dung_cu": null,
+      "dien_tich_san_cu": null,
+      "dien_tich_xay_dung_moi": null,
+      "dien_tich_san_moi": null,
+      "cap_hang": null,
+      "hinh_thuc_so_huu": null
+    },
+    "bang_toa_do_goc_ranh": {
+      "he_toa_do": null,
+      "diem_chi_tiet": []
+    },
+    "lich_su_bien_dong": [
+      {
+        "ngay_ky": "15/07/2025",
+        "noi_dung": "Thừa kế toàn bộ theo OCR: '05000 chia ba' cho bà Phạm Thị Bé, sinh năm 1965, CCCD số 03445000769, trú tại thôn Hồng Châu, xã Tiên Yên, tỉnh Quảng Ninh. Theo hồ sơ ĐĐ: 003096.TK.001. Xác nhận: GIÁM ĐỐC Lương Ngọc Khoanh."
+      }
+    ],
+    "mortgage_status": null
+  },
+  "_review": {
+    "required": true,
+    "notes": "Created from user-supplied OCR text. OCR page order appears mixed; content was mapped by section labels.",
+    "fields": {
+      "signer": {
+        "issue_signer": "Lương Ái Phát",
+        "position": "PHÓ CHỦ TỊCH"
+      },
+      "ghi_chu": [
+        "Cấp đổi lại giấy chứng nhận quyền sử dụng đất.",
+        "Giấy chứng nhận này thay thế cho giấy chứng nhận quyền sử dụng đất ở số X 335470 do UBND huyện cấp ngày 24/06/2003; số vào sổ cấp giấy: 391."
+      ],
+      "post_transfer_parties": {
+        "inheritance_2025": {
+          "ho_ten": "PHẠM THỊ BÉ",
+          "nam_sinh": "1965",
+          "cmnd_so": "03445000769",
+          "dia_chi_thuong_tru": "Thôn Hồng Châu, xã Tiên Yên, tỉnh Quảng Ninh",
+          "ho_so": "003096.TK.001"
+        }
+      },
+      "ocr_uncertain_text": {
+        "so_vao_so_cap": "OCR ghi 'CH.-D2330'; giữ nguyên vì ký tự phân cách không rõ.",
+        "co_quan_cap": "OCR ghi 'HUYỆN TIÊN YẾN'; chuẩn hóa theo ngữ cảnh bộ mẫu thành 'HUYỆN TIÊN YÊN'.",
+        "inheritance_2025": "Dòng 'Thừa kế toàn bộ 05000 chia ba' rất nhiễu; giữ nguyên đoạn nhiễu trong lịch sử biến động.",
+        "owner_id_after_inheritance": "Chủ sử dụng ban đầu có CMND 100415577, biến động 2025 ghi CCCD 03445000769; lưu CCCD mới trong post_transfer_parties."
+      }
+    }
+  }
+}

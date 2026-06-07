@@ -1,0 +1,114 @@
+{
+  "sample_id": "CN_803_CD",
+  "source_file": "CN-803_CD.pdf",
+  "document_type": "CADASTRAL",
+  "label_status": "manual_checked_draft",
+  "label_source": "user_supplied_ocr_text",
+  "quality_tags": [
+    "has_diagram_edges",
+    "gift_origin_note",
+    "no_change_history",
+    "area_conflict_in_ocr"
+  ],
+  "ground_truth": {
+    "thong_tin_gcn": {
+      "so_phat_hanh": "BV 534629",
+      "so_vao_so_cap": "CH-00239",
+      "ngay_ky_cap": "24/09/2015",
+      "co_quan_cap": "ỦY BAN NHÂN DÂN HUYỆN TIÊN YÊN"
+    },
+    "chu_so_huu": [
+      {
+        "ho_ten": "HOÀNG THANH XUÂN",
+        "nam_sinh": "1988",
+        "cmnd_so": "100972635",
+        "dia_chi_thuong_tru": "Thôn Đông Mạ, xã Tiên Lãng, huyện Tiên Yên, tỉnh Quảng Ninh"
+      },
+      {
+        "ho_ten": "ĐỖ THỊ XIÊM",
+        "nam_sinh": "1989",
+        "cmnd_so": "100972609",
+        "dia_chi_thuong_tru": "Thôn Đông Mạ, xã Tiên Lãng, huyện Tiên Yên, tỉnh Quảng Ninh"
+      }
+    ],
+    "thua_dat": {
+      "thua_dat_so": null,
+      "to_ban_do_so": null,
+      "dia_chi": "Thôn Đông Mạ, xã Tiên Lãng, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dien_tich_phap_ly": "68,7 m2",
+      "dien_tich_do_dac_moi": null,
+      "hinh_thuc_su_dung": "Riêng: 68,7 m2; chung: không",
+      "chi_tiet_su_dung": [
+        {
+          "muc_dich": "Đất ở tại nông thôn",
+          "dien_tich": "68,7 m2",
+          "thoi_han": "Lâu dài"
+        }
+      ],
+      "nguon_goc": "Được tặng cho đất được Nhà nước công nhận QSDĐ như giao đất có thu tiền sử dụng đất"
+    },
+    "nha_o": {
+      "loai_nha": "-/-",
+      "dia_chi": null,
+      "dien_tich_xay_dung_cu": null,
+      "dien_tich_san_cu": null,
+      "dien_tich_xay_dung_moi": null,
+      "dien_tich_san_moi": null,
+      "cap_hang": null,
+      "hinh_thuc_so_huu": null
+    },
+    "bang_toa_do_goc_ranh": {
+      "he_toa_do": null,
+      "diem_chi_tiet": [
+        {
+          "diem": "1-2",
+          "x": null,
+          "y": null,
+          "canh": "5,6"
+        },
+        {
+          "diem": "2-3",
+          "x": null,
+          "y": null,
+          "canh": "13,6"
+        },
+        {
+          "diem": "3-4",
+          "x": null,
+          "y": null,
+          "canh": "4,5"
+        },
+        {
+          "diem": "4-1",
+          "x": null,
+          "y": null,
+          "canh": "17,0"
+        }
+      ]
+    },
+    "lich_su_bien_dong": [],
+    "mortgage_status": null
+  },
+  "_review": {
+    "required": true,
+    "notes": "Created from user-supplied OCR text. Change-history table is present but has no entries in the provided OCR.",
+    "fields": {
+      "signer": {
+        "issue_signer": "Lương Ái Phát",
+        "position": "PHÓ CHỦ TỊCH"
+      },
+      "ghi_chu": [
+        "Nhận tặng cho một phần quyền sử dụng diện tích đất của bà Đỗ Thị Chiến, STT vào sổ cấp GCN của bà Chiến: 158 QSDĐ/09.",
+        "Ghi chú sơ đồ OCR: Tổng diện tích là 309,3 m2 đất ở, giới hạn bởi các điểm 1,2,3,4,1."
+      ],
+      "ocr_uncertain_text": {
+        "so_phat_hanh": "Không thấy số phát hành trong OCR text người dùng gửi.",
+        "so_vao_so_cap": "OCR ghi 'Số vàng cấp GCN: CII-002.351.'; hiểu là số vào sổ cấp GCN nhưng giữ nguyên chuỗi OCR.",
+        "thua_dat_so": "OCR dòng 'Thửa đất số' bị trống, không có số thửa.",
+        "to_ban_do_so": "OCR dòng 'Tờ bản đồ số' bị trống, không có tờ bản đồ.",
+        "area_conflict": "Mục II ghi diện tích 68,7 m2, nhưng ghi chú sơ đồ ghi tổng diện tích 309,3 m2 đất ở; map dien_tich_phap_ly theo mục II và lưu xung đột này để review.",
+        "nguon_goc": "OCR ghi 'QSĐĐ'; chuẩn hóa thành 'QSDĐ'."
+      }
+    }
+  }
+}

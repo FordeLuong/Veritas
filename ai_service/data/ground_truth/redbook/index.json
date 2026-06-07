@@ -1,0 +1,230 @@
+{
+  "dataset": "redbook",
+  "source_dir": "ai_service/data/chuan",
+  "schema_file": "schema.json",
+  "sample_count": 37,
+  "samples": [
+    {
+      "sample_id": "CN_687_688_TN",
+      "source_file": "CN-687_688_TN.pdf",
+      "ground_truth_file": "CN_687_688_TN.json",
+      "label_status": "manual_checked_draft"
+    },
+    {
+      "sample_id": "CN_689_690_TN",
+      "source_file": "CN-689-690_TN.pdf",
+      "ground_truth_file": "CN_689_690_TN.json",
+      "label_status": "manual_checked_draft"
+    },
+    {
+      "sample_id": "CN_697_CD",
+      "source_file": "CN-697_CD.pdf",
+      "ground_truth_file": "CN_697_CD.json",
+      "label_status": "manual_checked_draft"
+    },
+    {
+      "sample_id": "CN_699_700_TN",
+      "source_file": "CN-699-700_TN.pdf",
+      "ground_truth_file": "CN_699_700_TN.json",
+      "label_status": "manual_checked_draft"
+    },
+    {
+      "sample_id": "CN_710_CD",
+      "source_file": "CN-710_CD.pdf",
+      "ground_truth_file": "CN_710_CD.json",
+      "label_status": "manual_checked_draft"
+    },
+    {
+      "sample_id": "CN_714_CD",
+      "source_file": "CN-714_CD.pdf",
+      "ground_truth_file": "CN_714_CD.json",
+      "label_status": "manual_checked_draft"
+    },
+    {
+      "sample_id": "CN_715_CD",
+      "source_file": "CN-715_CD.pdf",
+      "ground_truth_file": "CN_715_CD.json",
+      "label_status": "manual_checked_draft"
+    },
+    {
+      "sample_id": "CN_717_TN",
+      "source_file": "CN-717_TN.pdf",
+      "ground_truth_file": "CN_717_TN.json",
+      "label_status": "manual_checked_draft"
+    },
+    {
+      "sample_id": "CN_723_TA",
+      "source_file": "CN-723_TA.pdf",
+      "ground_truth_file": "CN_723_TA.json",
+      "label_status": "manual_checked_draft"
+    },
+    {
+      "sample_id": "CN_724_TA",
+      "source_file": "CN-724_TA.pdf",
+      "ground_truth_file": "CN_724_TA.json",
+      "label_status": "manual_checked_draft"
+    },
+    {
+      "sample_id": "CN_736_CD",
+      "source_file": "CN-736_CD.pdf",
+      "ground_truth_file": "CN_736_CD.json",
+      "label_status": "manual_checked_draft"
+    },
+    {
+      "sample_id": "CN_737_CD",
+      "source_file": "CN-737_CD.pdf",
+      "ground_truth_file": "CN_737_CD.json",
+      "label_status": "manual_checked_draft"
+    },
+    {
+      "sample_id": "CN_738_739_740_TN",
+      "source_file": "CN-738-739-740_TN.pdf",
+      "ground_truth_file": "CN_738_739_740_TN.json",
+      "label_status": "manual_checked_draft"
+    },
+    {
+      "sample_id": "CN_741_742_TN",
+      "source_file": "CN-741-742_TN.pdf",
+      "ground_truth_file": "CN_741_742_TN.json",
+      "label_status": "manual_checked_draft"
+    },
+    {
+      "sample_id": "CN_743_CD",
+      "source_file": "CN-743_CD.pdf",
+      "ground_truth_file": "CN_743_CD.json",
+      "label_status": "manual_checked_draft"
+    },
+    {
+      "sample_id": "CN_745_746_TN",
+      "source_file": "CN-745_746_TN.pdf",
+      "ground_truth_file": "CN_745_746_TN.json",
+      "label_status": "manual_checked_draft"
+    },
+    {
+      "sample_id": "CN_749_750_TN",
+      "source_file": "CN-749-750_TN.pdf",
+      "ground_truth_file": "CN_749_750_TN.json",
+      "label_status": "manual_checked_draft"
+    },
+    {
+      "sample_id": "CN_761_ST",
+      "source_file": "CN-761_ST.pdf",
+      "ground_truth_file": "CN_761_ST.json",
+      "label_status": "manual_checked_draft"
+    },
+    {
+      "sample_id": "CN_768_769_TN",
+      "source_file": "CN-768-769_TN..pdf",
+      "ground_truth_file": "CN_768_769_TN.json",
+      "label_status": "manual_checked_draft"
+    },
+    {
+      "sample_id": "CN_771_CD",
+      "source_file": "CN-771_CD.pdf",
+      "ground_truth_file": "CN_771_CD.json",
+      "label_status": "manual_checked_draft"
+    },
+    {
+      "sample_id": "CN_779_CD",
+      "source_file": "CN-779_CD.pdf",
+      "ground_truth_file": "CN_779_CD.json",
+      "label_status": "manual_checked_draft"
+    },
+    {
+      "sample_id": "CN_780_781_TN_CN",
+      "source_file": "CN-780-781_TN_CN.pdf",
+      "ground_truth_file": "CN_780_781_TN_CN.json",
+      "label_status": "manual_checked_draft"
+    },
+    {
+      "sample_id": "CN_783_CD",
+      "source_file": "CN-783_CD.pdf",
+      "ground_truth_file": "CN_783_CD.json",
+      "label_status": "manual_checked_draft"
+    },
+    {
+      "sample_id": "CN_784_TA",
+      "source_file": "CN-784_TA.pdf",
+      "ground_truth_file": "CN_784_TA.json",
+      "label_status": "manual_checked_draft"
+    },
+    {
+      "sample_id": "CN_785_TA",
+      "source_file": "CN-785_TA.pdf",
+      "ground_truth_file": "CN_785_TA.json",
+      "label_status": "manual_checked_draft"
+    },
+    {
+      "sample_id": "CN_786_TA",
+      "source_file": "CN-786_TA.pdf",
+      "ground_truth_file": "CN_786_TA.json",
+      "label_status": "manual_checked_draft"
+    },
+    {
+      "sample_id": "CN_787_TC",
+      "source_file": "CN-787_TC.pdf",
+      "ground_truth_file": "CN_787_TC.json",
+      "label_status": "manual_checked_draft"
+    },
+    {
+      "sample_id": "CN_788_789_790_TN",
+      "source_file": "CN-788-789-790_TN.pdf",
+      "ground_truth_file": "CN_788_789_790_TN.json",
+      "label_status": "manual_checked_draft"
+    },
+    {
+      "sample_id": "CN_799_CD",
+      "source_file": "CN-799_CD.pdf",
+      "ground_truth_file": "CN_799_CD.json",
+      "label_status": "manual_checked_draft"
+    },
+    {
+      "sample_id": "CN_803_CD",
+      "source_file": "CN-803_CD.pdf",
+      "ground_truth_file": "CN_803_CD.json",
+      "label_status": "manual_checked_draft"
+    },
+    {
+      "sample_id": "CN_817_CD",
+      "source_file": "CN-817_CD.pdf",
+      "ground_truth_file": "CN_817_CD.json",
+      "label_status": "manual_checked_draft"
+    },
+    {
+      "sample_id": "CN_825_CD",
+      "source_file": "CN-825_CD.pdf",
+      "ground_truth_file": "CN_825_CD.json",
+      "label_status": "manual_checked_draft"
+    },
+    {
+      "sample_id": "CN_829_830_TN",
+      "source_file": "CN-829-830_TN.pdf",
+      "ground_truth_file": "CN_829_830_TN.json",
+      "label_status": "manual_checked_draft"
+    },
+    {
+      "sample_id": "CN_840_CD",
+      "source_file": "CN-840_CD.pdf",
+      "ground_truth_file": "CN_840_CD.json",
+      "label_status": "manual_checked_draft"
+    },
+    {
+      "sample_id": "CN_846_CD",
+      "source_file": "CN-846_CD.pdf",
+      "ground_truth_file": "CN_846_CD.json",
+      "label_status": "manual_checked_draft"
+    },
+    {
+      "sample_id": "CN_849_CD",
+      "source_file": "CN-849_CD.pdf",
+      "ground_truth_file": "CN_849_CD.json",
+      "label_status": "manual_checked_draft"
+    },
+    {
+      "sample_id": "CN_850_TN_TA",
+      "source_file": "CN-850_TN_TA.pdf",
+      "ground_truth_file": "CN_850_TN_TA.json",
+      "label_status": "manual_checked_draft"
+    }
+  ]
+}

@@ -1,0 +1,251 @@
+{
+  "sample_id": "CN_803_CD",
+  "source_file": "CN-803_CD.pdf",
+  "document_type": "CADASTRAL",
+  "prediction_source": "hybrid_api",
+  "engine": "hybrid",
+  "extracted_data": {
+    "thong_tin_gcn": {
+      "so_phat_hanh": "BV 534629",
+      "so_vao_so_cap": null,
+      "ngay_ky_cap": null,
+      "co_quan_cap": "ỦY BAN NHÂN DÂN HUYỆN TIÊU K. CHÚ TỊCH"
+    },
+    "chu_so_huu": [
+      {
+        "ho_ten": "HOÀNG THANH XUÂN",
+        "nam_sinh": 1988,
+        "cmnd_so": "100972635",
+        "dia_chi_thuong_tru": "thôn Đông Mạ, xã Tiên Lãng, huyện Tiên Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_goc": "thôn Đông Mạ, xã Tiên Lãng, huyện Tiên Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_moi": "thôn Đông Mạ, xã Tiên Lãng, huyện Tiên Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_normalized": false
+      },
+      {
+        "ho_ten": "ĐỖ THỊ XIÊM",
+        "nam_sinh": 1989,
+        "cmnd_so": "100972609",
+        "dia_chi_thuong_tru": "thôn Đông Mạ, xã Tỉên, huyện Tiên Yên; tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_goc": "thôn Đông Mạ, xã Tỉên, huyện Tiên Yên; tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_moi": "thôn Đông Mạ, xã Tỉên, huyện Tiên Yên; tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_normalized": false
+      }
+    ],
+    "thua_dat": {
+      "thua_dat_so": null,
+      "to_ban_do_so": null,
+      "dia_chi": "Thôn Đồng Ma, xã Tiên ~ãng, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dien_tich_phap_ly": "75 m2",
+      "dien_tich_do_dac_moi": null,
+      "hinh_thuc_su_dung": "Riêng: 75 m2; chung: Không",
+      "chi_tiet_su_dung": [
+        {
+          "muc_dich": null,
+          "dien_tich": null,
+          "thoi_han": null
+        }
+      ],
+      "nguon_goc": "Được tặng cho đất được Nhà nước Công nhận QSDĐ như giao đất tiền sử dụng đất",
+      "dia_chi_goc": "Thôn Đồng Ma, xã Tiên ~ãng, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dia_chi_moi": "Thôn Đồng Ma, xã Tiên ~ãng, huyện Tiên Yên, tỉnh Quảng Ninh"
+    },
+    "nha_o": {
+      "loai_nha": "-/-",
+      "dia_chi": null,
+      "dien_tich_xay_dung_cu": null,
+      "dien_tich_san_cu": null,
+      "dien_tich_xay_dung_moi": null,
+      "dien_tich_san_moi": null,
+      "cap_hang": null,
+      "hinh_thuc_so_huu": null,
+      "dia_chi_goc": null,
+      "dia_chi_moi": null
+    },
+    "bang_toa_do_goc_ranh": {
+      "he_toa_do": null,
+      "diem_chi_tiet": [
+        {
+          "diem": null,
+          "x": null,
+          "y": null,
+          "canh": null
+        }
+      ]
+    },
+    "lich_su_bien_dong": [
+      {
+        "ngay_ky": null,
+        "noi_dung": null
+      }
+    ],
+    "mortgage_status": "None"
+  },
+  "_meta": {
+    "status": "success",
+    "api_status": "success",
+    "vector_point_ids": [
+      "ccf5ccf3-cf7a-42d5-93eb-fca221324683"
+    ],
+    "processing_time": 102.06808,
+    "latency_breakdown_ms": {
+      "preprocessing": 7512.64,
+      "classification": 0.0,
+      "ocr_engine": 91761.91,
+      "refinement": 0.0,
+      "field_extraction": 849.6,
+      "ai_fallback": 0.0,
+      "ocr_detail": {
+        "crops": [
+          {
+            "cluster_index": 0,
+            "section": "SECTION_IV",
+            "vlm_calls": 1,
+            "status": "refined",
+            "elapsed_ms": 2181.58
+          },
+          {
+            "cluster_index": 1,
+            "section": "SUPPLEMENT",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          },
+          {
+            "cluster_index": 2,
+            "section": "SUPPLEMENT",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          },
+          {
+            "cluster_index": 3,
+            "section": "raw",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          },
+          {
+            "cluster_index": 4,
+            "section": "HEADER",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          },
+          {
+            "cluster_index": 5,
+            "section": "raw",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          },
+          {
+            "cluster_index": 6,
+            "section": "SECTION_I",
+            "vlm_calls": 1,
+            "status": "refined",
+            "elapsed_ms": 9328.76
+          },
+          {
+            "cluster_index": 7,
+            "section": "raw",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          },
+          {
+            "cluster_index": 8,
+            "section": "SECTION_II",
+            "vlm_calls": 2,
+            "status": "refined",
+            "elapsed_ms": 24875.59
+          },
+          {
+            "cluster_index": 9,
+            "section": "SIGNATORY",
+            "vlm_calls": 1,
+            "status": "refined",
+            "elapsed_ms": 7532.81
+          },
+          {
+            "cluster_index": 10,
+            "section": "raw",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          },
+          {
+            "cluster_index": 11,
+            "section": "raw",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          }
+        ],
+        "vlm_calls": [
+          {
+            "phase": "crop_refine",
+            "cluster_index": 0,
+            "section": "SECTION_IV",
+            "crop_part": 0,
+            "max_num": 1,
+            "elapsed_ms": 2169.09,
+            "status": "ok"
+          },
+          {
+            "phase": "crop_refine",
+            "cluster_index": 6,
+            "section": "SECTION_I",
+            "crop_part": 0,
+            "max_num": 3,
+            "elapsed_ms": 9280.78,
+            "status": "ok"
+          },
+          {
+            "phase": "crop_refine",
+            "cluster_index": 8,
+            "section": "SECTION_II",
+            "crop_part": 0,
+            "max_num": 3,
+            "elapsed_ms": 14504.95,
+            "status": "ok"
+          },
+          {
+            "phase": "crop_refine",
+            "cluster_index": 8,
+            "section": "SECTION_II",
+            "crop_part": 1,
+            "max_num": 3,
+            "elapsed_ms": 10296.35,
+            "status": "ok"
+          },
+          {
+            "phase": "crop_refine",
+            "cluster_index": 9,
+            "section": "SIGNATORY",
+            "crop_part": 0,
+            "max_num": 3,
+            "elapsed_ms": 7515.06,
+            "status": "ok"
+          },
+          {
+            "phase": "json_pass",
+            "cluster_index": null,
+            "section": "FULL_IMAGE",
+            "crop_part": null,
+            "max_num": 4,
+            "elapsed_ms": 43425.09,
+            "status": "ok"
+          }
+        ],
+        "vlm_call_total": 87191.32,
+        "skipped_cadastral_sections": [
+          "HEADER",
+          "SUPPLEMENT",
+          "raw"
+        ]
+      },
+      "total": 102068.08
+    },
+    "raw_response_file": "candidates_raw/CN_803_CD.raw.json"
+  }
+}

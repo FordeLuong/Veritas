@@ -1,0 +1,280 @@
+ 
+ 
+TRƯỜNG ĐẠI HỌC CÔNG THƯƠNG TP.HCM 
+KHOA CÔNG NGHỆ THÔNG TIN 
+ 
+Trang 1/ 5 
+ 
+ĐỀ CƯƠNG CHI TIẾT 
+KHÓA LUẬN CỬ NHÂN NGÀNH KHDL NĂM HỌC 2025 – 2026 
+ 
+1. Mã đề tài: KLCN_TH030 
+2. Tên đề tài: Tìm hiểu thuật toán Object Dection và xây dựng ứng dụng xác định 
+giống chó nuôi 
+3. Định hướng đề tài:  
+☑ Định hướng ứng dụng tích hợp  Định hướng nghiên cứu  Định hướng MMT 
+4. Thông tin GVHD 
+− Họ tên giảng viên: Trần Đình Toàn 
+− Điện thoại: 0913681818 
+− Email: toantd@huit.edu.vn  
+5. Nhóm sinh viên thực hiện đề tài 
+1)  Lương Liêm Phong  ................. MSSV: 2001223664 ........ Lớp: 13DTTH01 
+2)  Văn Trọng Dương ................... MSSV: 2001220817 ........ Lớp: 13DTTH01 
+3)  Trần Khánh Vũ ........................ MSSV: 2001225914 ........ Lớp: 13DTTH01 
+6. Mục tiêu: (Ghi rõ mục tiêu, nhiệm vụ nghiên cứu của đề tài cần đạt được) 
+(1) Tìm hiểu về mạng CNN; 
+(2) Tìm hiểu thuật toán Faster RCNN và YOLO;  
+(3) Tìm hiểu và thu thập dữ liệu phù hợp cho bài toán;  
+(4) Xây dựng thực nghiệm và đánh giá kết quả đạt được; 
+(5) Xây dựng ứng dụng chọn trên ít nhất 01 nền tảng: web, winform, mobile. 
+7. Yêu cầu 
+− Các nội dung cụ thể cần thực hiện: 
++ Lý do chọn đề tài; tình hình nghiên cứu đề tài; giải pháp đề xuất đối với đề tài 
+nghiên cứu; nhiệm vụ nghiên cứu; phạm vi và đối tượng nghiên cứu; cấu trúc của khóa 
+luận. 
++ Xác định yêu cầu của ứng dụng: Mô tả đầy đủ và chính xác yêu cầu đầu vào, 
+đầu ra, phạm vi ứng dụng và các ràng buộc. Liệt kê yêu cầu chức năng (phân tích, trực 
+quan hóa, báo cáo…) và phi chức năng (hiệu suất, bảo mật, khả năng mở rộng-nếu có). 
++ Phân tích và thiết kế ứng dụng: Mô tả quy trình pipeline dữ liệu (thu thập – tiền 
+xử lý – phân tích – mô hình hóa – trực quan hóa), kèm sơ đồ pipeline hoặc kiến trúc hệ 
+thống. Thiết kế hệ thống theo quy trình phát triển phần mềm (use case, sơ đồ lớp, mô 
+
+ 
+ 
+TRƯỜNG ĐẠI HỌC CÔNG THƯƠNG TP.HCM 
+KHOA CÔNG NGHỆ THÔNG TIN 
+ 
+Trang 2/ 5 
+ 
+hình dữ liệu). Lựa chọn kỹ thuật khoa học dữ liệu phù hợp (hồi quy, phân cụm, trực 
+quan hóa…) và giải thích lý do lựa chọn. 
++ Cài đặt và triển khai ứng dụng: Mô tả cấu hình, kiến trúc triển khai, lựa chọn 
+ngôn ngữ và công cụ lập trình. Cài đặt các chức năng của hệ thống: giao diện người 
+dùng, nhập/xử lý dữ liệu, báo cáo trực quan. Tích hợp kết quả phân tích/mô hình vào hệ 
+thống, đảm bảo hiển thị trực tiếp trên ứng dụng hoặc dashboard (ứng dụng được xây 
+dựng ít nhất trên một nền tảng: di dộng, web, desktop application đồng bộ nhau). 
++ Đánh giá và tối ưu hóa: Kiểm thử chức năng và tính ổn định của hệ thống. Đánh 
+giá mô hình bằng các chỉ số phù hợp (Accuracy, MSE, F1-score…). Phân tích kết quả 
+thực nghiệm, đề xuất cải tiến mô hình hoặc tối ưu hóa hiệu năng hệ thống. 
+8. Môi trường thực hiện 
+− Mô tả môi trường thực hiện: nền tảng tùy chọn sao cho phù hợp. 
+− Ngôn ngữ: Xây dụng mô hình bằng ngôn ngữ python, pytorch,… 
+− Các yêu cầu khác: tùy ý sao cho phù hợp.  
+9. Thời gian thực hiện: 12 tuần (từ ngày 08/9/2025 tới ngày 30/11/2025) 
+10. Thang điểm 
+STT 
+Nội dung 
+CLO 
+Điểm 
+1 
+Tổng quan về đề tài 
+− Trình bày lý do chọn đề tài; nhiệm vụ nghiên cứu, phạm 
+vi và đối tượng nghiên cứu; cấu trúc của khóa luận 
+− Phân tích và đánh giá hiện trạng: cơ cấu tổ chức, quy trình 
+xử lý dữ liệu, nguồn dữ liệu (cấu trúc, phi cấu trúc), các 
+báo cáo/liên quan, dữ liệu thiếu, chưa trực quan ….  
+CLO1.1 
+ 
+ 
+0.25 
+ 
+ 
+0.5 
+2 
+Lập kế hoạch và phân công thực hiện công việc 
+CLO6 
+0.25 
+3 
+Phân tích hệ thống 
+− Mô tả yêu cầu chức năng, lập sơ đồ Use-Case nghiệp vụ, 
+Use-Case hệ thống và đặc tả 
+− Sơ đồ lớp phân tích 
+− Mô tả quy trình pipeline : Thu thập → Tiền xử lý → 
+Phân tích → Mô hình hóa → Trực quan hóa 
+CLO1.2 
+ 
+0.25 
+0.25 
+ 
+0.25 
+4 
+Thiết kế hệ thống 
+− Sơ đồ lớp thiết kế 
+− Mô hình dữ liệu 
+CLO2.1 
+ 
+ 
+0.25 
+0.25 
+
+ 
+ 
+TRƯỜNG ĐẠI HỌC CÔNG THƯƠNG TP.HCM 
+KHOA CÔNG NGHỆ THÔNG TIN 
+ 
+Trang 3/ 5 
+ 
+STT 
+Nội dung 
+CLO 
+Điểm 
+ 
+Thiết kế giao diện 
+CLO 2.2 
+0.5 
+5 
+− Xây dựng API hệ thống 
+− Lựa chọn kỹ thuật khoa học dữ liệu (ví dụ: hồi quy, phân 
+cụm, trực quan hóa…) để giải quyết bài toán, kèm giải 
+thích lý do 
+CLO1.1 
+0.25 
+0.25 
+5 
+Cài đặt và triển khai ứng dụng: 
+− Cài đặt pipeline dữ liệu 
+− Cài đặt đầy đủ các chức năng theo yêu cầu bài toán: 
++ Chức năng 01:  
+. Cho người dùng chụp ảnh 1 hoặc nhiều con chó 
+. Xác định được giống cho 
+. Cho lưu ảnh chó đã xác định được giống 
++ Chức năng 02: 
+. Cho người dùng mở camera thu nhận ảnh chó (real time) 
+. Xác định được giống chó 
++ Chức năng 03: 
+. Kết hợp API cho 1 số thông tin về giống chó như nguồn 
+gốc, phân bố, thói quen, thức ăn ưa thích,… 
+. Thể hiện 1 số khuyến nghị cho người nuôi. 
+CLO3 
+ 
+4.0 
+0.5 
+3.5 
+  
+Kiểm thử và triển khai hệ thống: 
+− Kiểm thử chức năng, tính ổn định, khả năng đồng bộ trên 
+các nền tảng. 
+− Đánh giá hiệu quả mô hình bằng các chỉ số phù hợp 
+(Accuracy, RMSE, F1-score…).  
+CLO4 
+ 
+0.25 
+ 
+0.5 
+6 
+Nội dung kiến thức trình bày trong quyển báo cáo 
+CLO5.1 
+0.5 
+7 
+Hình thức, định dạng quyển báo cáo 
+CLO5.1 
+0.5 
+8 
+Thái độ, tác phong làm việc  
+CLO6 
+0.5 
+9 
+Phong cách báo cáo, Slide. 
+CLO5.2 
+0.5 
+10 
+Cộng điểm khuyến khích cho nhóm sinh viên tham gia thực 
+hiện NCKH liên quan nội dung đề tài (tổng điểm chung 
+không vượt quá 10 điểm) 
+− Thi SV NCKH đạt giải cấp khoa 
+− Thi SV NCKH đạt giải cấp trường 
+− Có bài báo đăng hội thảo cấp khoa 
+ 
+ 
+ 
+0.5 
+1.0 
+0.5 
+
+ 
+ 
+TRƯỜNG ĐẠI HỌC CÔNG THƯƠNG TP.HCM 
+KHOA CÔNG NGHỆ THÔNG TIN 
+ 
+Trang 4/ 5 
+ 
+STT 
+Nội dung 
+CLO 
+Điểm 
+− Có bài báo đăng tạp chí khoa học cấp trường trở lên 
+1.0 
+Tổng cộng 
+ 
+10.0 
+11. Thời gian và các công việc trong tuần: 
+Tuần 
+Nội dung công việc 
+1  
+− Đọc tài liệu chuyên ngành liên quan nội dung đề tài 
+− Tìm kiếm thu thập dữ liệu liên quan đề tài 
+2  
+− Tìm kiếm thu thập dữ liệu liên quan đề tài 
+− Phân tích bộ dữ liệu đã thu thập 
+3  
+− Tiền xử lý dữ liệu 
+4  
+− Tìm hiểu kiến trúc mạng CNN 
+− Tìm hiểu kiến trúc mạng Faster RCNN 
+5  
+− Tìm hiểu kiến trúc mạng Faster RCNN 
+− Tìm hiểu một số kiến trúc mạng YOLO 
+6  
+− Xây dựng thực nghiệm với kiến trúc mạng Faster RCNN 
+− Tinh chỉnh và đánh giá 
+7  
+− Xây dựng thực nghiệm với kiến trúc mạng YOLO 
+− Tinh chỉnh và đánh giá 
+8  
+− So sánh kết quả thực nghiệm từ 2 kiến trúc Faster RCNN và YOLO 
+9  
+− Xây dựng ứng dụng trên nền tảng 1 (tự chọn) với mô hình tốt nhất 
+− Kiểm thử ứng dụng 
+10  
+− Xây dựng ứng dụng trên nền tảng 2 (tự chọn) với mô hình tốt nhất 
+− Kiểm thử ứng dụng 
+11  
+− Viết và chỉnh sửa Báo cáo 
+12  
+− Hoàn chỉnh báo cáo. 
+− Thiết kế bài báo cáo trên PowerPoint. 
+− Nộp báo cáo. 
+12. Tài liệu tham khảo 
+ [1]. Aurélien Géron, Hands-On Machine Learning with ScikitLearn, Keras, and  
+Tensorflow: Concepts, Tools, and Techniques to Build Intelligent Systems, O’Reilly  
+Media, 2019.  
+[2]. Vũ Hữu Tiệp, Machine Learning cơ bản, Ebook, 2020. 
+[3]. Nguyễn Thanh Tuấn, Deep Learning Cơ Bản, Ebook, 2020. 
+
+ 
+ 
+TRƯỜNG ĐẠI HỌC CÔNG THƯƠNG TP.HCM 
+KHOA CÔNG NGHỆ THÔNG TIN 
+ 
+Trang 5/ 5 
+ 
+13. Một số yêu cầu khác 
+− Số lượng SV tối đa thực hiện đề tài: 3 sinh viên. 
+− Có khả năng và tư duy lập trình, đọc hiểu tiếng Anh,… 
+− Gặp giảng viên hướng dẫn ít nhất 1 lần/tuần, thực hiện đề tài theo sự phân công của 
+giảng viên hướng dẫn. Trước mỗi buổi báo cáo, sinh viên phải tích hợp những nội 
+dung được phân công vào chung trong một tài liệu/ phần mềm. 
+ 
+Tp.HCM, ngày 15 tháng 09 năm 2025 
+ 
+Trưởng bộ môn 
+Giảng viên hướng dẫn 
+ 
+(ký và ghi rõ họ tên) 
+(ký và ghi rõ họ tên) 
+ 
+ 
+ 
+ 
+ 
+Trần Đình Toàn 

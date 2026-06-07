@@ -1,0 +1,153 @@
+{
+  "sample_id": "CN_849_CD",
+  "source_file": "CN-849_CD.pdf",
+  "document_type": "CADASTRAL",
+  "label_status": "manual_checked_draft",
+  "label_source": "user_supplied_ocr_text",
+  "quality_tags": [
+    "legacy_certificate_replacement_note",
+    "has_coordinate_table",
+    "no_change_history",
+    "area_conflict_in_ocr"
+  ],
+  "ground_truth": {
+    "thong_tin_gcn": {
+      "so_phat_hanh": "DD 267968",
+      "so_vao_so_cap": "CH-00396/3",
+      "ngay_ky_cap": "04/06/2024",
+      "co_quan_cap": "ỦY BAN NHÂN DÂN HUYỆN TIÊN YÊN"
+    },
+    "chu_so_huu": [
+      {
+        "ho_ten": "LÝ NGỌC LIÊN",
+        "nam_sinh": "1973",
+        "cmnd_so": "022073002653",
+        "dia_chi_thuong_tru": "Thôn Thông Nhất, xã Hải Lạng, huyện Tiên Yên, tỉnh Quảng Ninh"
+      },
+      {
+        "ho_ten": "TÔ THỊ DIÊNG",
+        "nam_sinh": "1974",
+        "cmnd_so": "022174002582",
+        "dia_chi_thuong_tru": "Thôn Thông Nhất, xã Hải Lạng, huyện Tiên Yên, tỉnh Quảng Ninh"
+      }
+    ],
+    "thua_dat": {
+      "thua_dat_so": "378",
+      "to_ban_do_so": "66",
+      "dia_chi": "Thôn Thông Nhất, xã Hải Lạng, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dien_tich_phap_ly": "589,3 m2",
+      "dien_tich_do_dac_moi": null,
+      "hinh_thuc_su_dung": "Riêng: 589,3 m2; chung: không m2",
+      "chi_tiet_su_dung": [
+        {
+          "muc_dich": "Đất ở nông thôn",
+          "dien_tich": "257 m2",
+          "thoi_han": "Lâu dài"
+        },
+        {
+          "muc_dich": "Đất trồng cây lâu năm",
+          "dien_tich": "332,3 m2",
+          "thoi_han": "Sử dụng đến ngày 01/07/2064"
+        }
+      ],
+      "nguon_goc": "Nhà nước công nhận quyền sử dụng đất"
+    },
+    "nha_o": {
+      "loai_nha": "-/-",
+      "dia_chi": null,
+      "dien_tich_xay_dung_cu": null,
+      "dien_tich_san_cu": null,
+      "dien_tich_xay_dung_moi": null,
+      "dien_tich_san_moi": null,
+      "cap_hang": null,
+      "hinh_thuc_so_huu": null
+    },
+    "bang_toa_do_goc_ranh": {
+      "he_toa_do": "VN-2000",
+      "diem_chi_tiet": [
+        {
+          "diem": "1",
+          "x": "2358188,547",
+          "y": "459497,873",
+          "canh": "1.04"
+        },
+        {
+          "diem": "2",
+          "x": "2358188,230",
+          "y": "459498,660",
+          "canh": "13.57"
+        },
+        {
+          "diem": "3",
+          "x": "2358197,400",
+          "y": "459509,470",
+          "canh": "13.55"
+        },
+        {
+          "diem": "4",
+          "x": "2358206,270",
+          "y": "459528,200",
+          "canh": "7.76"
+        },
+        {
+          "diem": "5",
+          "x": "2358190,440",
+          "y": "459534,070",
+          "canh": "16.88"
+        },
+        {
+          "diem": "6",
+          "x": "2358186,100",
+          "y": "459527,600",
+          "canh": "8.79"
+        },
+        {
+          "diem": "7",
+          "x": "2358182,336",
+          "y": "459519,641",
+          "canh": "8.80"
+        },
+        {
+          "diem": "8",
+          "x": "2358177,904",
+          "y": "459514,801",
+          "canh": "6.53"
+        },
+        {
+          "diem": "9",
+          "x": "2358172,240",
+          "y": "459513,813",
+          "canh": "4.03"
+        },
+        {
+          "diem": "10",
+          "x": "2358168,347",
+          "y": "459497,873",
+          "canh": "19.27"
+        }
+      ]
+    },
+    "lich_su_bien_dong": [],
+    "mortgage_status": null
+  },
+  "_review": {
+    "required": true,
+    "notes": "Created from user-supplied OCR text. Change-history table is blank in the provided OCR.",
+    "fields": {
+      "signer": {
+        "issue_signer": "Vi Quốc Phương",
+        "position": "PHÓ CHỦ TỊCH"
+      },
+      "ghi_chu": [
+        "-/-",
+        "Cập nhật từ GCN số T982526, số vào sổ: 842 QSDĐ/05, ngày cấp: 09/02/2004."
+      ],
+      "ocr_uncertain_text": {
+        "so_phat_hanh": "Không thấy số phát hành trong OCR text người dùng gửi.",
+        "area_in_words": "OCR bằng chữ ghi 'năm trăm năm mươi chín phẩy ba mét vuông', lệch với diện tích số 589,3 m2.",
+        "coordinate_table": "OCR ghi 'BẢNG KÊ TÔA ĐỒ GỌC CẠNH'; mapped as bảng kê tọa độ góc cạnh. Tọa độ trong một ô được tách thành x/y.",
+        "signer": "OCR ghi 'Vi Quốc Phương'; các mẫu khác thường là 'Vì Quốc Phương', nhưng giữ đúng OCR."
+      }
+    }
+  }
+}

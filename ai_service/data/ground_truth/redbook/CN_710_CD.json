@@ -1,0 +1,165 @@
+{
+  "sample_id": "CN_710_CD",
+  "source_file": "CN-710_CD.pdf",
+  "document_type": "CADASTRAL",
+  "label_status": "manual_checked_draft",
+  "label_source": "user_supplied_ocr_text",
+  "quality_tags": [
+    "legacy_certificate_replacement_note",
+    "has_diagram_edges",
+    "change_history",
+    "noisy_ocr_history"
+  ],
+  "ground_truth": {
+    "thong_tin_gcn": {
+      "so_phat_hanh": "BQ 609107",
+      "so_vao_so_cap": "CH-144",
+      "ngay_ky_cap": "30/05/2016",
+      "co_quan_cap": "ỦY BAN NHÂN DÂN HUYỆN TIÊN YÊN"
+    },
+    "chu_so_huu": [
+      {
+        "ho_ten": "LƯƠNG VĂN LẠP",
+        "nam_sinh": "1950",
+        "cmnd_so": "100630016",
+        "dia_chi_thuong_tru": "Thôn Hạ, xã Đồng Rui, huyện Tiên Yên, tỉnh Quảng Ninh"
+      },
+      {
+        "ho_ten": "NGUYỄN THỊ TOAN",
+        "nam_sinh": "1952",
+        "cmnd_so": "100194488",
+        "dia_chi_thuong_tru": "Thôn Hạ, xã Đồng Rui, huyện Tiên Yên, tỉnh Quảng Ninh"
+      }
+    ],
+    "thua_dat": {
+      "thua_dat_so": "61",
+      "to_ban_do_so": "55",
+      "dia_chi": "Thôn Hạ, xã Đồng Rui, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dien_tich_phap_ly": "1614,9 m2",
+      "dien_tich_do_dac_moi": null,
+      "hinh_thuc_su_dung": "Riêng: 1614,9 m2; chung: Không",
+      "chi_tiet_su_dung": [
+        {
+          "muc_dich": "Đất ở",
+          "dien_tich": "400 m2",
+          "thoi_han": "Lâu dài"
+        },
+        {
+          "muc_dich": "Đất trồng cây lâu năm",
+          "dien_tich": "1214,9 m2",
+          "thoi_han": "Đến hết ngày 17/03/2003"
+        }
+      ],
+      "nguon_goc": "Công nhận quyền sử dụng đất như giao đất không thu tiền sử dụng đất"
+    },
+    "nha_o": {
+      "loai_nha": "-/-",
+      "dia_chi": null,
+      "dien_tich_xay_dung_cu": null,
+      "dien_tich_san_cu": null,
+      "dien_tich_xay_dung_moi": null,
+      "dien_tich_san_moi": null,
+      "cap_hang": null,
+      "hinh_thuc_so_huu": null
+    },
+    "bang_toa_do_goc_ranh": {
+      "he_toa_do": null,
+      "diem_chi_tiet": [
+        {
+          "diem": "1-2",
+          "x": null,
+          "y": null,
+          "canh": "27.2"
+        },
+        {
+          "diem": "2-3",
+          "x": null,
+          "y": null,
+          "canh": "3.9"
+        },
+        {
+          "diem": "3-4",
+          "x": null,
+          "y": null,
+          "canh": "1.7"
+        },
+        {
+          "diem": "4-5",
+          "x": null,
+          "y": null,
+          "canh": "17.9"
+        },
+        {
+          "diem": "5-6",
+          "x": null,
+          "y": null,
+          "canh": "19.9"
+        },
+        {
+          "diem": "6-7",
+          "x": null,
+          "y": null,
+          "canh": "2.5"
+        },
+        {
+          "diem": "7-8",
+          "x": null,
+          "y": null,
+          "canh": "16.7"
+        },
+        {
+          "diem": "8-9",
+          "x": null,
+          "y": null,
+          "canh": "13.5"
+        },
+        {
+          "diem": "9-10",
+          "x": null,
+          "y": null,
+          "canh": "6.7"
+        },
+        {
+          "diem": "10-1",
+          "x": null,
+          "y": null,
+          "canh": "50.1"
+        }
+      ]
+    },
+    "lich_su_bien_dong": [
+      {
+        "ngay_ky": "04/03/2015",
+        "noi_dung": "OCR nhiễu: 'Thíu bê cho do Nguyễn Thị Toàn, CCCD số: 03H52044226 trú tại thôn Hạ, xã Đồng Rui, huyện Tiên Yên, tỉnh Quảng Ninh, theo hồ sơ số: 000314.PK.CD.' Xác nhận: GIÁM ĐỐC."
+      }
+    ],
+    "mortgage_status": null
+  },
+  "_review": {
+    "required": true,
+    "notes": "Created from user-supplied OCR text. Diagram table only contains edge lengths, so x/y are null and edge labels are stored in diem.",
+    "fields": {
+      "signer": {
+        "issue_signer": "Lương Ái Phát",
+        "position": "PHÓ CHỦ TỊCH"
+      },
+      "ghi_chu": [
+        "Cấp đổi lại giấy chứng nhận quyền sử dụng đất; giấy chứng nhận này thay thế cho giấy chứng nhận quyền sử dụng đất ở số T 968019 do UBND huyện cấp ngày 17/03/2003; số vào sổ cấp giấy: 113 QSD Đ/07B.",
+        "Thửa đất số 61 diện tích 1614,9 m2, tờ bản đồ địa chính số 55 - Thôn Hạ; trong đó đất ở 400,0 m2, đất LNK 1214,9 m2."
+      ],
+      "adjacent_or_diagram_labels": [
+        "Nguyễn Thị Rinh",
+        "Vũ Thị Nguyệt (Quyet)",
+        "ONT - 61",
+        "Trần Quang Tùng",
+        "Nguyễn Thị Ninh"
+      ],
+      "ocr_uncertain_text": {
+        "so_vao_so_cap": "OCR ghi 'CH...444...'; giữ nguyên vì phần giữa/cuối không rõ.",
+        "area_in_words": "OCR dòng bằng chữ ghi 'Một nghìn sáu trăm mười bốn mét vuông', thiếu phần phẩy chín so với diện tích số 1.614,9 m2.",
+        "thoi_han": "OCR gộp 'Lâu dài đến hết ngày 17/3/2003'; tách theo mục đích đất ở lâu dài và đất trồng cây lâu năm đến 17/03/2003 theo nghĩa gần nhất, cần review.",
+        "history_04_03_2015": "Dòng biến động rất nhiễu; giữ nguyên nội dung OCR trong lich_su_bien_dong."
+      }
+    }
+  }
+}

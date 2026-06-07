@@ -1,0 +1,7 @@
+## Thiết lập Ground Truth và Phương pháp Đánh giá
+
+Bộ ground truth trong phạm vi thực nghiệm hiện tại được xây dựng từ các mẫu Giấy chứng nhận quyền sử dụng đất lưu tại thư mục `ai_service/data/ground_truth/redbook`. Mỗi mẫu bao gồm tài liệu gốc và file JSON chứa các trường dữ liệu chuẩn dùng để đối chiếu với kết quả trích xuất của hệ thống. Các nhãn dữ liệu được kiểm tra thủ công ở mức draft, tập trung vào các trường nghiệp vụ quan trọng như thông tin chủ sở hữu, thông tin thửa đất, diện tích, tọa độ và lịch sử biến động nếu có.
+
+Do giới hạn về thời gian và nguồn dữ liệu, bộ ground truth hiện tại chưa được mở rộng tới quy mô lớn và chưa áp dụng quy trình nhập liệu độc lập bởi nhiều cán bộ nghiệp vụ. Vì vậy, kết quả đánh giá trong nghiên cứu được xem là thực nghiệm nội bộ nhằm kiểm chứng tính đúng đắn của pipeline, phát hiện lỗi trích xuất theo trường và so sánh tương đối giữa các chế độ xử lý.
+
+Trong một thiết lập đánh giá đầy đủ hơn, bộ ground truth cần được mở rộng và phân tầng theo các nhóm tài liệu khác nhau, bao gồm sổ phôi mới, sổ phôi cũ, sổ có trang biến động, sổ có nhiều chủ sở hữu, hồ sơ tổ chức và các mẫu có chất lượng scan thấp. Quy trình gán nhãn nên được thực hiện bởi ít nhất hai người kiểm tra độc lập, sau đó đối chiếu chéo để loại bỏ sai lệch nhập liệu. Cách làm này giúp ground truth phản ánh chính xác hơn nội dung pháp lý của tài liệu và tăng độ tin cậy cho các chỉ số đánh giá.

@@ -1,0 +1,119 @@
+{
+  "sample_id": "CN_717_TN",
+  "source_file": "CN-717_TN.pdf",
+  "document_type": "CADASTRAL",
+  "label_status": "manual_checked_draft",
+  "label_source": "user_supplied_ocr_text",
+  "quality_tags": [
+    "multi_parcel_summary",
+    "parcel_table",
+    "change_history",
+    "land_use_conversion_history"
+  ],
+  "ground_truth": {
+    "thong_tin_gcn": {
+      "so_phat_hanh": "CH 486367",
+      "so_vao_so_cap": "CH-01950",
+      "ngay_ky_cap": "07/12/2017",
+      "co_quan_cap": "ỦY BAN NHÂN DÂN HUYỆN TIÊN YÊN"
+    },
+    "chu_so_huu": [
+      {
+        "ho_ten": "PHẠM VĂN TRƯỜNG",
+        "nam_sinh": "1990",
+        "cmnd_so": "101087684",
+        "dia_chi_thuong_tru": "Thôn Đồng Mạ, xã Tiên Lãng, huyện Tiên Yên, tỉnh Quảng Ninh"
+      }
+    ],
+    "thua_dat": {
+      "thua_dat_so": "02 thửa",
+      "to_ban_do_so": "60",
+      "dia_chi": "Thôn Đông Ma, xã Tiên Lãng, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dien_tich_phap_ly": "383,3 m2",
+      "dien_tich_do_dac_moi": null,
+      "hinh_thuc_su_dung": "Riêng: 383,3 m2; chung: Không",
+      "chi_tiet_su_dung": [
+        {
+          "muc_dich": "Đất nông nghiệp",
+          "dien_tich": "383,3 m2",
+          "thoi_han": "17/08/2065"
+        }
+      ],
+      "nguon_goc": "Nhận chuyển nhượng đất được công nhận QSD đất như giao đất không thu tiền"
+    },
+    "nha_o": {
+      "loai_nha": "-/-",
+      "dia_chi": null,
+      "dien_tich_xay_dung_cu": null,
+      "dien_tich_san_cu": null,
+      "dien_tich_xay_dung_moi": null,
+      "dien_tich_san_moi": null,
+      "cap_hang": null,
+      "hinh_thuc_so_huu": null
+    },
+    "bang_toa_do_goc_ranh": {
+      "he_toa_do": null,
+      "diem_chi_tiet": []
+    },
+    "lich_su_bien_dong": [
+      {
+        "ngay_ky": "27/02/2018",
+        "noi_dung": "Được phép chuyển mục đích 383,3 m2 đất trồng cây hàng năm khác tại thửa đất số 693, hợp từ thửa đất số 234, 235, tờ bản đồ địa chính số 60 có địa chỉ tại thôn Đông Ma, xã Tiên Lãng thành đất ở theo Quyết định số 151/QĐ-UBND ngày 11/01/2018. Diện tích sử dụng là 383,3 m2 đất ở. Xác nhận: GIÁM ĐỐC MAI QUANG VINH."
+      }
+    ],
+    "mortgage_status": null
+  },
+  "_review": {
+    "required": true,
+    "notes": "Created from user-supplied OCR text. The document summarizes two parcels and provides a parcel table instead of coordinate rows.",
+    "fields": {
+      "signer": {
+        "issue_signer": "Lương Ái Phát",
+        "position": "PHÓ CHỦ TỊCH"
+      },
+      "ghi_chu": [
+        "Nhận chuyển quyền sử dụng của ông Phạm Ngọc Bình, bà Nguyễn Thị Mỹ; số thứ tự: CH-00011."
+      ],
+      "bang_ke_thua_dat": [
+        {
+          "stt": "1",
+          "thua_dat_so": "234",
+          "to_ban_do": "60",
+          "dia_chi": "Thôn Đông Ma",
+          "dien_tich": "187,5 m2",
+          "muc_dich": "HNK",
+          "thoi_han": "17/08/2065",
+          "ghi_chu": null
+        },
+        {
+          "stt": "2",
+          "thua_dat_so": "235",
+          "to_ban_do": "60",
+          "dia_chi": "Thôn Đông Ma",
+          "dien_tich": "195,8 m2",
+          "muc_dich": "HNK",
+          "thoi_han": "17/08/2065",
+          "ghi_chu": null
+        }
+      ],
+      "post_conversion_parcel": {
+        "ngay_ky": "27/02/2018",
+        "thua_dat_so": "693",
+        "hop_tu_thua": [
+          "234",
+          "235"
+        ],
+        "to_ban_do": "60",
+        "dien_tich": "383,3 m2",
+        "muc_dich_sau_chuyen": "Đất ở"
+      },
+      "ocr_uncertain_text": {
+        "so_phat_hanh": "Không thấy số phát hành trong OCR text người dùng gửi.",
+        "so_vao_so_cap": "Không thấy số vào sổ cấp GCN trong OCR text người dùng gửi.",
+        "dia_chi": "OCR có 'Đồng Mạ' ở địa chỉ chủ sử dụng và 'Đông Ma' ở địa chỉ thửa/bảng kê; giữ theo từng đoạn OCR.",
+        "area_in_words": "OCR bằng chữ ghi 'Ba trăm tám mươi ba mét vuông', thiếu phần phẩy ba so với diện tích số 383,3 m2.",
+        "nguon_goc": "OCR ghi 'Nhân chuyển nhượng'; chuẩn hóa thành 'Nhận chuyển nhượng'."
+      }
+    }
+  }
+}

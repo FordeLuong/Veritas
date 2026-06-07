@@ -1,0 +1,77 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+.env
+.env.local
+.env.*
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+
+# Odoo-specific
+*.log
+*.pid
+filestore/
+sessions/
+
+# Machine Learning models (Large files)
+ai_service/models/
+
+# IDEs
+.vscode/
+.idea/
+
+# OS misc
+.DS_Store
+Thumbs.db
+
+#local tesing files
+**local**
+AGENT.md
+CLAUDE.md
+.agent-mem/
+.agent/
+.agents/
+.cursor/
+.cursorrules
+.clinerules
+.windsurfrules
+.brainsync
+
+# Auto-generated agent rules (personalized per developer)
+.brainsync/agent-rules.md
+
+**test**
+**debug**
+# Auto-generated AI agent exclusions
+.clineRules
+.gemini/
+.cline/
+
+backend/src/public
+frontend/public
+
+test_Qdrant.py
+test_VLLM.py
+
+ai_service/scratch
+ai_service/data/image_cache

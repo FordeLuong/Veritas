@@ -1,0 +1,383 @@
+{
+  "status": "success",
+  "document_type": "CADASTRAL",
+  "type_confidence": 1.0,
+  "extracted_data": {
+    "thong_tin_gcn": {
+      "so_phat_hanh": "CH 486126",
+      "so_vao_so_cap": null,
+      "ngay_ky_cap": "23/04/2018",
+      "co_quan_cap": "UỶ BAN NHÂN DÂN HUYỆN TIÊN *"
+    },
+    "chu_so_huu": [
+      {
+        "ho_ten": "HOÀNG THỊ PHÙNG",
+        "nam_sinh": null,
+        "cmnd_so": "101047862",
+        "dia_chi_thuong_tru": "thuờng trú: Thớn Hà Dong Nam, Hải Lang, huyện Tiẻn Yên, Quang Ninh",
+        "dia_chi_thuong_tru_goc": "thuờng trú: Thớn Hà Dong Nam, Hải Lang, huyện Tiẻn Yên, Quang Ninh",
+        "dia_chi_thuong_tru_moi": "thuờng trú: Thớn Hà Dong Nam, Hải Lang, huyện Tiẻn Yên, Quang Ninh",
+        "dia_chi_thuong_tru_normalized": false
+      },
+      {
+        "ho_ten": "TANG VĂR HOÈNG",
+        "nam_sinh": 1977,
+        "cmnd_so": null,
+        "dia_chi_thuong_tru": "thuờnìg Lrú: Thôn Hà Dong Nam, Hải Lang huyện Tiên Yên, t Quảng Ninh",
+        "dia_chi_thuong_tru_goc": "thuờnìg Lrú: Thôn Hà Dong Nam, Hải Lang huyện Tiên Yên, t Quảng Ninh",
+        "dia_chi_thuong_tru_moi": "thuờnìg Lrú: Thôn Hà Dong Nam, Hải Lang huyện Tiên Yên, t Quảng Ninh",
+        "dia_chi_thuong_tru_normalized": false
+      }
+    ],
+    "thua_dat": {
+      "thua_dat_so": "43",
+      "to_ban_do_so": "59",
+      "dia_chi": "Đia chỉ thôn Hà Dong Nam, xã Hải Lạng, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dia_chi_goc": "Đia chỉ thôn Hà Dong Nam, xã Hải Lạng, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dia_chi_moi": "Đia chỉ thôn Hà Dong Nam, xã Hải Lạng, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dien_tich_phap_ly": "964,63 m2",
+      "dien_tich_do_dac_moi": null,
+      "hinh_thuc_su_dung": "Riêng: 1600 m2 Đất ở tại nông thôn; chung: Không",
+      "chi_tiet_su_dung": [
+        {
+          "muc_dich": "Đất ở tại nông thôn",
+          "dien_tich": "1600 m2",
+          "thoi_han": "Lâu dài"
+        }
+      ],
+      "nguon_goc": "Công nhân quvền sử dung đất như giao đất có thu tiền sử dụng đất; Nhà Cầu trình xây dựng khác",
+      "wgs84_pos": null
+    },
+    "debug_field_trace": {
+      "thua_dat.to_ban_do_so": {
+        "raw_ocr": {
+          "raw_section_ii_candidate": null
+        },
+        "section_ii_crop": {
+          "regex_candidate": "59"
+        },
+        "post_process": {
+          "final": "59"
+        },
+        "issue_phase": "ok"
+      },
+      "thua_dat.dia_chi": {
+        "raw_ocr": {
+          "raw_section_ii_regex": "Đia chỉ thôn Hà Dong Nam; xã Hải Lạng, huyện Tiên Yên, tỉnh Quảng Ninh",
+          "raw_section_ii_text_preview": "[RAW_SECTION_II]\nThửa đất.nhà"
+        },
+        "section_ii_crop": {
+          "section_ii_crop_preview": "Thửa đất số: 43\nTờ bản đồ số: 59\nĐịa chỉ: thôn Hà Dong Nam, xã Hải Lạng, huyện Tiên Yên, tỉnh Quảng Ninh.\nDiện tích: 964,63 m (Bằng chữ: Chín trăm sáu mươi tư phẩy sáu mươi mét vuông).\nHình thức sử dụng: riêng: Đất 400 m ; Đất trổng cây hàn...",
+          "rejected_section_ii_preview": null,
+          "parcel_regex_candidate": "thôn Hà Dong Nam, xã Hải Lạng, huyện Tiên Yên, tỉnh Quảng Ninh",
+          "merged_candidate": "Đia chỉ thôn Hà Dong Nam, xã Hải Lạng, huyện Tiên Yên, tỉnh Quảng Ninh"
+        },
+        "post_process": {
+          "dia_chi_goc": "Đia chỉ thôn Hà Dong Nam, xã Hải Lạng, huyện Tiên Yên, tỉnh Quảng Ninh",
+          "dia_chi_moi": "Đia chỉ thôn Hà Dong Nam, xã Hải Lạng, huyện Tiên Yên, tỉnh Quảng Ninh",
+          "final": "Đia chỉ thôn Hà Dong Nam, xã Hải Lạng, huyện Tiên Yên, tỉnh Quảng Ninh"
+        },
+        "issue_phase": "ok"
+      },
+      "thua_dat.dien_tich_phap_ly": {
+        "raw_ocr": {
+          "raw_section_ii_regex": "1600 m2",
+          "raw_section_ii_text_preview": "[RAW_SECTION_II]\nThửa đất.nhà"
+        },
+        "section_ii_crop": {
+          "section_ii_crop_preview": "Thửa đất số: 43\nTờ bản đồ số: 59\nĐịa chỉ: thôn Hà Dong Nam, xã Hải Lạng, huyện Tiên Yên, tỉnh Quảng Ninh.\nDiện tích: 964,63 m (Bằng chữ: Chín trăm sáu mươi tư phẩy sáu mươi mét vuông).\nHình thức sử dụng: riêng: Đất 400 m ; Đất trổng cây hàn...",
+          "regex_candidate": "964,63 m2",
+          "chi_tiet_area_candidates": [
+            "1600 m2"
+          ]
+        },
+        "post_process": {
+          "sum_from_chi_tiet": "1600 m2",
+          "final": "964,63 m2"
+        },
+        "issue_phase": "ok"
+      },
+      "thua_dat.hinh_thuc_su_dung": {
+        "raw_ocr": {
+          "raw_section_ii_regex": null,
+          "raw_section_ii_text_preview": "[RAW_SECTION_II]\nThửa đất.nhà"
+        },
+        "section_ii_crop": {
+          "section_ii_crop_preview": "Thửa đất số: 43\nTờ bản đồ số: 59\nĐịa chỉ: thôn Hà Dong Nam, xã Hải Lạng, huyện Tiên Yên, tỉnh Quảng Ninh.\nDiện tích: 964,63 m (Bằng chữ: Chín trăm sáu mươi tư phẩy sáu mươi mét vuông).\nHình thức sử dụng: riêng: Đất 400 m ; Đất trổng cây hàn...",
+          "regex_candidate": "Riêng: Đất 400 m ; Đất trổng cây hàng năm khác 564,63 - Chung"
+        },
+        "post_process": {
+          "normalized": "Riêng: 1600 m2 Đất ở tại nông thôn; chung: Không",
+          "final": "Riêng: 1600 m2 Đất ở tại nông thôn; chung: Không"
+        },
+        "issue_phase": "ok"
+      },
+      "thua_dat.chi_tiet_su_dung[0].muc_dich": {
+        "raw_ocr": {
+          "raw_section_ii_regex": "Đất ở tại nông thôn",
+          "raw_section_ii_text_preview": "[RAW_SECTION_II]\nThửa đất.nhà"
+        },
+        "section_ii_crop": {
+          "section_ii_crop_preview": "Thửa đất số: 43\nTờ bản đồ số: 59\nĐịa chỉ: thôn Hà Dong Nam, xã Hải Lạng, huyện Tiên Yên, tỉnh Quảng Ninh.\nDiện tích: 964,63 m (Bằng chữ: Chín trăm sáu mươi tư phẩy sáu mươi mét vuông).\nHình thức sử dụng: riêng: Đất 400 m ; Đất trổng cây hàn...",
+          "u_type_candidate": "đất: Đất ở tại nông thôn, Đất trồng cây hàng năm khác",
+          "split_parser_details": [
+            {
+              "muc_dich": "Đất trồng cây hàng năm",
+              "dien_tich": ", m2",
+              "thoi_han": "Đến tháng 6/2062"
+            }
+          ],
+          "first_detail_candidate": "Đất ở tại nông thôn"
+        },
+        "post_process": {
+          "selection_reason": "legacy_parser",
+          "final_primary_purpose": "Đất ở tại nông thôn",
+          "final_details": [
+            {
+              "muc_dich": "Đất ở tại nông thôn",
+              "dien_tich": "1600 m2",
+              "thoi_han": "Lâu dài"
+            }
+          ]
+        },
+        "issue_phase": "ok"
+      },
+      "thua_dat.chi_tiet_su_dung[0].dien_tich": {
+        "raw_ocr": {
+          "raw_section_ii_legal_area": "1600 m2",
+          "raw_section_ii_detail_areas": [
+            "1600 m2"
+          ]
+        },
+        "section_ii_crop": {
+          "legal_area_candidate": "964,63 m2",
+          "first_detail_area_candidate": "1600 m2"
+        },
+        "post_process": {
+          "single_purpose_area_inferred": false,
+          "final": "1600 m2"
+        },
+        "issue_phase": "ok"
+      },
+      "thua_dat.nguon_goc": {
+        "raw_ocr": {
+          "raw_section_ii_candidate": "Công nhân quvền sử dung đất như giao đất có thu tiền sử dụng đất"
+        },
+        "section_ii_crop": {
+          "vlm_label_raw": "sử dung: Công nhân quvền sử dung đất như giao đất có thu tiền dung đất; Nhà Cầu trình xây dựng khác",
+          "vlm_label_candidate": "sử dung: Công nhân quvền sử dung đất như giao đất có thu tiền dung đất; Nhà Cầu trình xây dựng khác",
+          "vlm_label_reject_reason": null,
+          "vlm_after_term_raw": null,
+          "vlm_after_term_candidate": null,
+          "vlm_after_term_reject_reason": "missing",
+          "regex_candidate": "sử dung: Công nhân quvền sử dung đất như giao đất có thu tiền dung đất; Nhà Cầu trình xây dựng khác"
+        },
+        "post_process": {
+          "selection_reason": "section_ii_vlm_labeled_origin",
+          "final": "Công nhân quvền sử dung đất như giao đất có thu tiền sử dụng đất; Nhà Cầu trình xây dựng khác"
+        },
+        "issue_phase": "ok"
+      },
+      "nha_o.cap_hang": {
+        "section_ii_crop": {
+          "house_empty_marker": true,
+          "grade_candidate": null
+        },
+        "post_process": {
+          "final": null
+        },
+        "issue_phase": "empty_house_section"
+      }
+    },
+    "nha_o": {
+      "loai_nha": "-/-",
+      "dia_chi": null,
+      "dia_chi_goc": null,
+      "dia_chi_moi": null,
+      "dien_tich_xay_dung_cu": null,
+      "dien_tich_san_cu": null,
+      "dien_tich_xay_dung_moi": null,
+      "dien_tich_san_moi": null,
+      "cap_hang": null,
+      "hinh_thuc_so_huu": null
+    },
+    "bang_toa_do_goc_ranh": {
+      "he_toa_do": null,
+      "diem_chi_tiet": []
+    },
+    "lich_su_bien_dong": [
+      {
+        "ngay_ky": "25/10/2019",
+        "noi_dung": "Đã tác' thửa để chuyển nhuợng mộl nhất diẹn tích 623,7m2 (gôm: 400m2 đât ở ủât trông câv hàng năm) theo HĐCN sh 1124 c-ờC UND Hâi Lang chứng tnực ngày i0/23 !$ onìg Lộc Văn Sinh. sinh năn 1972 CVND 100675200 cùng vơ 'Th; Tâm , sinh 197 CMNI 1503} Th\"ờng ihộn Thống Nhất ; . Fiê: Yn tỉnh Quảng Ninh. Diệnf9itong còn Hoang bà Phùwg 3G6 m2 oHNgpc Bhamk --- Ghi chú Tổng ' diện tích xin cấp đổi theo hiện trang sử dụng đất: 964.63 m2 đất: Diện tích thửa giới hạn điểm- 12 3.4 5.61 (Thửa bản bản chính) IV. Những thay đổi sau khi cấp giấv chứng nhân Nội dung thay đổi pháp Xác nhân của cơ quan có thẩm quyên ^'9 #<o/S The' c8? (co 48c fa' @@ Vc? GIAM Đỗc [flaj 'Bfe ~ Pin % {6 { tff 4g VXn PHỎN Jeso d&l S8 / 2I8 / #fDf€ Yy 19 H2 'QUYENS IG K cymm 29/8 /aolg: Xra Ha- _ cbsé (Jfs^ Haj cNgpc Qhaa]k 2864p Pm 76 &5 mm) Yng S @goc Shamk"
+      }
+    ],
+    "consultation_summary": "Sổ đỏ số CH 486126. Chủ sở hữu: HOÀNG THỊ PHÙNG & TANG VĂR HOÈNG. Thửa 43, diện tích 964,63 m2. Tình trạng: Cleared. Biến động gần nhất: Đã tác' thửa để chuyển nhuợng mộl nhất diẹn tích 623,7m2 (gô...",
+    "mortgage_status": "None"
+  },
+  "vector_point_ids": [
+    "22c3acd2-ce23-41eb-ae88-8c3915760b7c"
+  ],
+  "processing_time": 401.32438,
+  "latency_breakdown_ms": {
+    "preprocessing": 14500.56,
+    "classification": 0.0,
+    "ocr_engine": 377806.6,
+    "refinement": 0.0,
+    "field_extraction": 3203.65,
+    "ai_fallback": 0.0,
+    "ocr_detail": {
+      "crops": [
+        {
+          "cluster_index": 0,
+          "section": "SECTION_IV",
+          "vlm_calls": 1,
+          "status": "refined",
+          "elapsed_ms": 136474.32
+        },
+        {
+          "cluster_index": 1,
+          "section": "SIGNATORY",
+          "vlm_calls": 1,
+          "status": "refined",
+          "elapsed_ms": 38535.19
+        },
+        {
+          "cluster_index": 2,
+          "section": "HEADER",
+          "vlm_calls": 0,
+          "status": "skipped_not_required",
+          "elapsed_ms": 0.0
+        },
+        {
+          "cluster_index": 3,
+          "section": "HEADER",
+          "vlm_calls": 0,
+          "status": "skipped_not_required",
+          "elapsed_ms": 0.0
+        },
+        {
+          "cluster_index": 4,
+          "section": "SECTION_I",
+          "vlm_calls": 1,
+          "status": "rejected:MISSING_ID_IN_VLM: VLM missed critical CCCD/CMND numbers from OCR: {'00636217', '101047862'}",
+          "elapsed_ms": 8629.79
+        },
+        {
+          "cluster_index": 5,
+          "section": "raw",
+          "vlm_calls": 0,
+          "status": "skipped_not_required",
+          "elapsed_ms": 0.0
+        },
+        {
+          "cluster_index": 6,
+          "section": "SECTION_II",
+          "vlm_calls": 2,
+          "status": "refined",
+          "elapsed_ms": 28702.02
+        },
+        {
+          "cluster_index": 7,
+          "section": "SIGNATORY",
+          "vlm_calls": 1,
+          "status": "refined",
+          "elapsed_ms": 7813.91
+        },
+        {
+          "cluster_index": 8,
+          "section": "raw",
+          "vlm_calls": 0,
+          "status": "skipped_not_required",
+          "elapsed_ms": 0.0
+        },
+        {
+          "cluster_index": 9,
+          "section": "SECTION_IV",
+          "vlm_calls": 1,
+          "status": "empty_vlm_output",
+          "elapsed_ms": 21793.38
+        }
+      ],
+      "vlm_calls": [
+        {
+          "phase": "crop_refine",
+          "cluster_index": 0,
+          "section": "SECTION_IV",
+          "crop_part": 0,
+          "max_num": 1,
+          "elapsed_ms": 136364.7,
+          "status": "ok"
+        },
+        {
+          "phase": "crop_refine",
+          "cluster_index": 1,
+          "section": "SIGNATORY",
+          "crop_part": 0,
+          "max_num": 3,
+          "elapsed_ms": 38428.47,
+          "status": "ok"
+        },
+        {
+          "phase": "crop_refine",
+          "cluster_index": 4,
+          "section": "SECTION_I",
+          "crop_part": 0,
+          "max_num": 3,
+          "elapsed_ms": 8580.1,
+          "status": "ok"
+        },
+        {
+          "phase": "crop_refine",
+          "cluster_index": 6,
+          "section": "SECTION_II",
+          "crop_part": 0,
+          "max_num": 3,
+          "elapsed_ms": 21312.11,
+          "status": "ok"
+        },
+        {
+          "phase": "crop_refine",
+          "cluster_index": 6,
+          "section": "SECTION_II",
+          "crop_part": 1,
+          "max_num": 3,
+          "elapsed_ms": 7314.61,
+          "status": "ok"
+        },
+        {
+          "phase": "crop_refine",
+          "cluster_index": 7,
+          "section": "SIGNATORY",
+          "crop_part": 0,
+          "max_num": 3,
+          "elapsed_ms": 7794.47,
+          "status": "ok"
+        },
+        {
+          "phase": "crop_refine",
+          "cluster_index": 9,
+          "section": "SECTION_IV",
+          "crop_part": 0,
+          "max_num": 1,
+          "elapsed_ms": 21753.04,
+          "status": "ok"
+        },
+        {
+          "phase": "json_pass",
+          "cluster_index": null,
+          "section": "FULL_IMAGE",
+          "crop_part": null,
+          "max_num": 4,
+          "elapsed_ms": 123497.3,
+          "status": "ok"
+        }
+      ],
+      "vlm_call_total": 365044.8,
+      "skipped_cadastral_sections": [
+        "HEADER",
+        "raw"
+      ]
+    },
+    "total": 401324.38
+  }
+}

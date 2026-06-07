@@ -1,0 +1,336 @@
+{
+  "sample_id": "CN_784_TA",
+  "source_file": "CN-784_TA.pdf",
+  "document_type": "CADASTRAL",
+  "prediction_source": "hybrid_api",
+  "engine": "hybrid",
+  "extracted_data": {
+    "thong_tin_gcn": {
+      "so_phat_hanh": "CH 372793",
+      "so_vao_so_cap": null,
+      "ngay_ky_cap": "14/07/2019",
+      "co_quan_cap": "ỦY BAN NHÂN DÂN HUYỆN TIÊN YÊN"
+    },
+    "chu_so_huu": [
+      {
+        "ho_ten": "PHẠM THỊ BÉ",
+        "nam_sinh": 1965,
+        "cmnd_so": "100415577",
+        "dia_chi_thuong_tru": "thôn Đổng Àạ, xã Tiên Lăng, huyện Tiên Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_goc": "thôn Đổng Àạ, xã Tiên Lăng, huyện Tiên Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_moi": "thôn Đổng Àạ, xã Tiên Lăng, huyện Tiên Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_normalized": false
+      }
+    ],
+    "thua_dat": {
+      "thua_dat_so": "238",
+      "to_ban_do_so": "60",
+      "dia_chi": "thôn Đồng Ma, xã Tiền Lãng, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dien_tich_phap_ly": "374,2 m2",
+      "dien_tich_do_dac_moi": null,
+      "hinh_thuc_su_dung": "Riêng: 372 m2 Đất ở nông thôn; chung: Không",
+      "chi_tiet_su_dung": [
+        {
+          "muc_dich": "Đất ở nông thôn",
+          "dien_tich": "372 m2",
+          "thoi_han": "dung: Công nhân QSD ư nhà nước giao thu tiên với diên tích 10.7 mđất không tiên với diên tích là 363.5 m2 ở"
+        }
+      ],
+      "nguon_goc": "Công nhận QSD đất như nhà nước giao đất có thu tiền với diện tích là 10,7 mđất không thu tiền với diện tích là 363,5 mđất ở",
+      "dia_chi_goc": "thôn Đồng Ma, xã Tiền Lãng, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dia_chi_moi": "thôn Đồng Ma, xã Tiền Lãng, huyện Tiên Yên, tỉnh Quảng Ninh"
+    },
+    "nha_o": {
+      "loai_nha": null,
+      "dia_chi": "thôn Đồng Ma, xã Tiền Lãng, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dien_tich_xay_dung_cu": null,
+      "dien_tich_san_cu": null,
+      "dien_tich_xay_dung_moi": null,
+      "dien_tich_san_moi": null,
+      "cap_hang": null,
+      "hinh_thuc_so_huu": null,
+      "dia_chi_goc": "thôn Đồng Ma, xã Tiền Lãng, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dia_chi_moi": "thôn Đồng Ma, xã Tiền Lãng, huyện Tiên Yên, tỉnh Quảng Ninh"
+    },
+    "bang_toa_do_goc_ranh": {
+      "he_toa_do": "VN-2000",
+      "diem_chi_tiet": [
+        {
+          "diem": "1",
+          "x": "2358337.400",
+          "y": "465214.970",
+          "canh": "3.70",
+          "canh_source": "calculated"
+        },
+        {
+          "diem": "2",
+          "x": "2358340.750",
+          "y": "465216.540",
+          "canh": "8.42",
+          "canh_source": "calculated"
+        },
+        {
+          "diem": "3",
+          "x": "2358347.720",
+          "y": "465211.820",
+          "canh": "5.98",
+          "canh_source": "calculated"
+        },
+        {
+          "diem": "4",
+          "x": "2358352.000",
+          "y": "465215.990",
+          "canh": "4.36",
+          "canh_source": "calculated"
+        },
+        {
+          "diem": "5",
+          "x": "2358349.750",
+          "y": "465219.720",
+          "canh": "14.91",
+          "canh_source": "calculated"
+        },
+        {
+          "diem": "6",
+          "x": "2358340.000",
+          "y": "465231.000",
+          "canh": "8.28",
+          "canh_source": "calculated"
+        },
+        {
+          "diem": "7",
+          "x": "2358332.520",
+          "y": "465234.540",
+          "canh": "5.77",
+          "canh_source": "calculated"
+        },
+        {
+          "diem": "8",
+          "x": "2358328.000",
+          "y": "465230.950",
+          "canh": "6.61",
+          "canh_source": "calculated"
+        },
+        {
+          "diem": "9",
+          "x": "2358323.025",
+          "y": "465226.598",
+          "canh": "12.29",
+          "canh_source": "calculated"
+        },
+        {
+          "diem": "10",
+          "x": "2358332.520",
+          "y": "465234.400",
+          "canh": "5.78",
+          "canh_source": "calculated"
+        },
+        {
+          "diem": "11",
+          "x": "2358328.260",
+          "y": "465230.500",
+          "canh": "18.95",
+          "canh_source": "calculated"
+        },
+        {
+          "diem": "12",
+          "x": "2358335.046",
+          "y": "465212.811",
+          "canh": "3.19",
+          "canh_source": "calculated"
+        }
+      ]
+    },
+    "lich_su_bien_dong": [
+      {
+        "ngay_ky": null,
+        "noi_dung": null
+      }
+    ],
+    "mortgage_status": "None"
+  },
+  "_meta": {
+    "status": "success",
+    "api_status": "success",
+    "vector_point_ids": [
+      "3ae8c7b1-1de2-4564-b82b-7bc6f398595b"
+    ],
+    "processing_time": 103.62975999999999,
+    "latency_breakdown_ms": {
+      "preprocessing": 9645.0,
+      "classification": 0.0,
+      "ocr_engine": 85753.01,
+      "refinement": 0.0,
+      "field_extraction": 7325.09,
+      "ai_fallback": 0.0,
+      "ocr_detail": {
+        "crops": [
+          {
+            "cluster_index": 0,
+            "section": "SECTION_IV",
+            "vlm_calls": 1,
+            "status": "refined",
+            "elapsed_ms": 2302.34
+          },
+          {
+            "cluster_index": 1,
+            "section": "SUPPLEMENT",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          },
+          {
+            "cluster_index": 2,
+            "section": "raw",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          },
+          {
+            "cluster_index": 3,
+            "section": "raw",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          },
+          {
+            "cluster_index": 4,
+            "section": "HEADER",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          },
+          {
+            "cluster_index": 5,
+            "section": "raw",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          },
+          {
+            "cluster_index": 6,
+            "section": "SECTION_I",
+            "vlm_calls": 1,
+            "status": "refined",
+            "elapsed_ms": 5850.31
+          },
+          {
+            "cluster_index": 7,
+            "section": "raw",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          },
+          {
+            "cluster_index": 8,
+            "section": "SECTION_II",
+            "vlm_calls": 2,
+            "status": "refined",
+            "elapsed_ms": 26623.45
+          },
+          {
+            "cluster_index": 9,
+            "section": "SIGNATORY",
+            "vlm_calls": 1,
+            "status": "refined",
+            "elapsed_ms": 6435.63
+          },
+          {
+            "cluster_index": 10,
+            "section": "raw",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          },
+          {
+            "cluster_index": 11,
+            "section": "SIGNATORY",
+            "vlm_calls": 1,
+            "status": "refined",
+            "elapsed_ms": 2519.46
+          },
+          {
+            "cluster_index": 12,
+            "section": "COORD_TABLE",
+            "vlm_calls": 0,
+            "status": "easyocr_table",
+            "elapsed_ms": 19628.5
+          }
+        ],
+        "vlm_calls": [
+          {
+            "phase": "crop_refine",
+            "cluster_index": 0,
+            "section": "SECTION_IV",
+            "crop_part": 0,
+            "max_num": 1,
+            "elapsed_ms": 2286.62,
+            "status": "ok"
+          },
+          {
+            "phase": "crop_refine",
+            "cluster_index": 6,
+            "section": "SECTION_I",
+            "crop_part": 0,
+            "max_num": 3,
+            "elapsed_ms": 5831.06,
+            "status": "ok"
+          },
+          {
+            "phase": "crop_refine",
+            "cluster_index": 8,
+            "section": "SECTION_II",
+            "crop_part": 0,
+            "max_num": 3,
+            "elapsed_ms": 18657.22,
+            "status": "ok"
+          },
+          {
+            "phase": "crop_refine",
+            "cluster_index": 8,
+            "section": "SECTION_II",
+            "crop_part": 1,
+            "max_num": 3,
+            "elapsed_ms": 7869.39,
+            "status": "ok"
+          },
+          {
+            "phase": "crop_refine",
+            "cluster_index": 9,
+            "section": "SIGNATORY",
+            "crop_part": 0,
+            "max_num": 3,
+            "elapsed_ms": 6417.33,
+            "status": "ok"
+          },
+          {
+            "phase": "crop_refine",
+            "cluster_index": 11,
+            "section": "SIGNATORY",
+            "crop_part": 0,
+            "max_num": 3,
+            "elapsed_ms": 2515.46,
+            "status": "ok"
+          },
+          {
+            "phase": "json_pass",
+            "cluster_index": null,
+            "section": "FULL_IMAGE",
+            "crop_part": null,
+            "max_num": 4,
+            "elapsed_ms": 15625.79,
+            "status": "ok"
+          }
+        ],
+        "vlm_call_total": 59202.87,
+        "skipped_cadastral_sections": [
+          "HEADER",
+          "SUPPLEMENT",
+          "raw"
+        ]
+      },
+      "total": 103629.76
+    },
+    "raw_response_file": "candidates_raw/CN_784_TA.raw.json"
+  }
+}

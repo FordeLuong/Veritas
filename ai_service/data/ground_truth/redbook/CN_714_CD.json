@@ -1,0 +1,175 @@
+{
+  "sample_id": "CN_714_CD",
+  "source_file": "CN-714_CD.pdf",
+  "document_type": "CADASTRAL",
+  "label_status": "manual_checked_draft",
+  "label_source": "user_supplied_ocr_text",
+  "quality_tags": [
+    "has_diagram_edges",
+    "change_history",
+    "mortgage_history",
+    "partial_transfer_history",
+    "noisy_ocr_history"
+  ],
+  "ground_truth": {
+    "thong_tin_gcn": {
+      "so_phat_hanh": "CY 808142",
+      "so_vao_so_cap": "CH-067/02",
+      "ngay_ky_cap": "15/06/2021",
+      "co_quan_cap": "ỦY BAN NHÂN DÂN HUYỆN TIÊN YÊN"
+    },
+    "chu_so_huu": [
+      {
+        "ho_ten": "LÊ ĐỨC THẮNG",
+        "nam_sinh": "1964",
+        "cmnd_so": "031064004016",
+        "dia_chi_thuong_tru": "Thôn Trung, xã Đồng Rui, huyện Tiên Yên, tỉnh Quảng Ninh"
+      },
+      {
+        "ho_ten": "VŨ THỊ THUẬN",
+        "nam_sinh": "1967",
+        "cmnd_so": "031167002893",
+        "dia_chi_thuong_tru": "Thôn Trung, xã Đồng Rui, huyện Tiên Yên, tỉnh Quảng Ninh"
+      }
+    ],
+    "thua_dat": {
+      "thua_dat_so": "430",
+      "to_ban_do_so": "60",
+      "dia_chi": "Thôn Trung, xã Đồng Rui, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dien_tich_phap_ly": "180,1 m2",
+      "dien_tich_do_dac_moi": null,
+      "hinh_thuc_su_dung": "Riêng: 180,1 m2; chung: Không",
+      "chi_tiet_su_dung": [
+        {
+          "muc_dich": "Đất ở nông thôn",
+          "dien_tich": "89,9 m2",
+          "thoi_han": "Ổn định lâu dài"
+        },
+        {
+          "muc_dich": "Đất trồng cây lâu năm",
+          "dien_tich": "90,2 m2",
+          "thoi_han": "Đến 15/06/2054"
+        }
+      ],
+      "nguon_goc": "Nhận chuyển quyền từ đất Nhà nước CNQSD đất như giao đất không thu tiền"
+    },
+    "nha_o": {
+      "loai_nha": "-/-",
+      "dia_chi": null,
+      "dien_tich_xay_dung_cu": null,
+      "dien_tich_san_cu": null,
+      "dien_tich_xay_dung_moi": null,
+      "dien_tich_san_moi": null,
+      "cap_hang": null,
+      "hinh_thuc_so_huu": null
+    },
+    "bang_toa_do_goc_ranh": {
+      "he_toa_do": null,
+      "diem_chi_tiet": [
+        {
+          "diem": "1",
+          "x": null,
+          "y": null,
+          "canh": "2.94"
+        },
+        {
+          "diem": "2",
+          "x": null,
+          "y": null,
+          "canh": "18.00"
+        },
+        {
+          "diem": "3",
+          "x": null,
+          "y": null,
+          "canh": "7.86"
+        },
+        {
+          "diem": "4",
+          "x": null,
+          "y": null,
+          "canh": "7.80"
+        },
+        {
+          "diem": "5",
+          "x": null,
+          "y": null,
+          "canh": "1.50"
+        },
+        {
+          "diem": "6",
+          "x": null,
+          "y": null,
+          "canh": "2.76"
+        },
+        {
+          "diem": "7",
+          "x": null,
+          "y": null,
+          "canh": "18.61"
+        },
+        {
+          "diem": "8",
+          "x": null,
+          "y": null,
+          "canh": "18.00"
+        },
+        {
+          "diem": "9",
+          "x": null,
+          "y": null,
+          "canh": "3.00"
+        },
+        {
+          "diem": "10",
+          "x": null,
+          "y": null,
+          "canh": "5.00"
+        }
+      ]
+    },
+    "lich_su_bien_dong": [
+      {
+        "ngay_ky": "23/06/2023",
+        "noi_dung": "Đã 'ho' chấp bằng quyền sử dụng đất tại Ngân hàng Nông nghiệp và Phát triển nông thôn Việt Nam - Chi nhánh huyện Tiên Yên, Quảng Ninh - theo số 80 80 - 000 00.23 H99 - 280 623 - 00.15. Xác nhận: Nguyễn Kim Nhi."
+      },
+      {
+        "ngay_ky": "25/11/2024",
+        "noi_dung": "Xác nhận chứng nhận quyền sử dụng đất cho ông Lê Đức Thắng. OCR kèm dòng: '25/06/2023: Hợp đồng số 8092, 16.000.000đ VP, ngày 25/11/2024.' Xác nhận: GIÁM ĐỐC Lương Ngọc Toàn."
+      },
+      {
+        "ngay_ky": "31/12/2024",
+        "noi_dung": "Tặng cho bà Lê Hương Thu, số 0221 88000 617, theo hồ sơ số 000904 1/002. Xác nhận: Lương Ngọc Toàn."
+      }
+    ],
+    "mortgage_status": "Có lịch sử thế chấp theo biến động ngày 23/06/2023; chưa thấy thông tin xóa thế chấp trong OCR."
+  },
+  "_review": {
+    "required": true,
+    "notes": "Created from user-supplied OCR text. Change-history text contains noisy fragments and is preserved with review notes.",
+    "fields": {
+      "signer": {
+        "issue_signer": "Vì Quốc Phương",
+        "position": "PHÓ CHỦ TỊCH"
+      },
+      "ghi_chu": [
+        "Nhận chuyển nhượng QSD đất từ ông Vũ Văn Sáng, bà Vũ Thị Lợi, STT CH-0181.",
+        "Thửa đất có 14,8 m2 nằm trong hành lang đường trục xã.",
+        "Thửa đất số 430 được tách từ thửa 108 khi chuyển nhượng."
+      ],
+      "post_transfer_parties": {
+        "donation_2024": {
+          "ho_ten": "LÊ HƯƠNG THU",
+          "cmnd_so": "022188000617"
+        }
+      },
+      "ocr_uncertain_text": {
+        "so_vao_so_cap": "Không thấy số vào sổ cấp GCN trong OCR text người dùng gửi.",
+        "area_in_words": "OCR bằng chữ ghi 'Một trăm tám mươi một mét vuông', lệch với diện tích số 180,1 m2.",
+        "mortgage_23_06_2023": "OCR ghi 'ho chấp'; hiểu gần nhất là thế chấp nhưng giữ nguyên dấu nháy trong lịch sử.",
+        "history_25_11_2024": "Dòng '25/06/2023: Hợp đồng số 8092, 16.000.000đ VP, ngày 25/11/2024' bị lẫn ngày/nội dung, giữ trong biến động 25/11/2024.",
+        "donation_31_12_2024": "Số giấy tờ '0221 88000 617' được chuẩn hóa vào _review là 022188000617; nội dung lịch sử giữ theo OCR."
+      }
+    }
+  }
+}

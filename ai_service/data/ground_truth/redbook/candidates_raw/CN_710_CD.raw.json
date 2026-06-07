@@ -1,0 +1,410 @@
+{
+  "status": "success",
+  "document_type": "CADASTRAL",
+  "type_confidence": 1.0,
+  "extracted_data": {
+    "thong_tin_gcn": {
+      "so_phat_hanh": "BQ 609107",
+      "so_vao_so_cap": null,
+      "ngay_ky_cap": "30/05/2016",
+      "co_quan_cap": "ỦY BAN NHÂN DÂN HUYỆN TIÊN YÊN"
+    },
+    "chu_so_huu": [
+      {
+        "ho_ten": "LƯƠNG VĂN LẠP",
+        "nam_sinh": 1950,
+        "cmnd_so": "100630016",
+        "dia_chi_thuong_tru": "Thôn Hạ xã Đông Rui, huyện Tiên Yên tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_goc": "Thôn Hạ xã Đông Rui, huyện Tiên Yên tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_moi": "Thôn Hạ xã Đông Rui, huyện Tiên Yên tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_normalized": false
+      },
+      {
+        "ho_ten": "NGUYỄN THỊ TOAN",
+        "nam_sinh": 1952,
+        "cmnd_so": "100194488",
+        "dia_chi_thuong_tru": "Thôn Hạ xã Đồng Rui; huyện Tiên Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_goc": "Thôn Hạ xã Đồng Rui; huyện Tiên Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_moi": "Thôn Hạ xã Đồng Rui; huyện Tiên Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_normalized": false
+      }
+    ],
+    "thua_dat": {
+      "thua_dat_so": "61",
+      "to_ban_do_so": "55",
+      "dia_chi": "Thôn Hạ, xã Đồng Rui, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dia_chi_goc": "Thôn Hạ, xã Đồng Rui, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dia_chi_moi": "Thôn Hạ, xã Đồng Rui, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dien_tich_phap_ly": "1614,9 m2",
+      "dien_tich_do_dac_moi": null,
+      "hinh_thuc_su_dung": "Riêng: 400 m2 Đất trồng cây nàm; 214,9 m2 Thời dụng đất; chung: Không",
+      "chi_tiet_su_dung": [
+        {
+          "muc_dich": "Đất trồng cây nàm",
+          "dien_tich": "400 m2",
+          "thoi_han": "Đến ngày 17/3/2003"
+        },
+        {
+          "muc_dich": "Thời dụng đất",
+          "dien_tich": "214,9 m2",
+          "thoi_han": "Đến ngày 17/3/2003"
+        }
+      ],
+      "nguon_goc": "Nguổn gốc sử dung Công nhân auvền dung như giao đất không tiền sử dung",
+      "wgs84_pos": null
+    },
+    "debug_field_trace": {
+      "thua_dat.to_ban_do_so": {
+        "raw_ocr": {
+          "raw_section_ii_candidate": "55"
+        },
+        "section_ii_crop": {
+          "regex_candidate": "55"
+        },
+        "post_process": {
+          "final": "55"
+        },
+        "issue_phase": "ok"
+      },
+      "thua_dat.dia_chi": {
+        "raw_ocr": {
+          "raw_section_ii_regex": "Thôn Hạ, xã Đồng Rui, huyện Tiên Yên, tỉnh Quảng Ninh",
+          "raw_section_ii_text_preview": "[RAW_SECTION_II]\nThửa đấtnhà"
+        },
+        "section_ii_crop": {
+          "section_ii_crop_preview": null,
+          "rejected_section_ii_preview": "Thửa đất số 61, tờ bản đồ số: 55\nĐịa chỉ: Thôn Hạ, xã Đồng Rui, huyện Tiên Yên, tỉnh Quảng Ninh\nDiện tích: 1.614,9 m2\nBằng chữ Môt nghìn sáu trăm mười bốn phẩy chín mét vuông\nHình thức sử dụng: riêng: 1.614,9 m²\nMục đích sử dụng đất Đất ở:...",
+          "parcel_regex_candidate": "Thôn Hạ, xã Đồng Rui, huyện Tiên Yên, tỉnh Quảng Ninh",
+          "merged_candidate": "Thôn Hạ, xã Đồng Rui, huyện Tiên Yên, tỉnh Quảng Ninh"
+        },
+        "post_process": {
+          "dia_chi_goc": "Thôn Hạ, xã Đồng Rui, huyện Tiên Yên, tỉnh Quảng Ninh",
+          "dia_chi_moi": "Thôn Hạ, xã Đồng Rui, huyện Tiên Yên, tỉnh Quảng Ninh",
+          "final": "Thôn Hạ, xã Đồng Rui, huyện Tiên Yên, tỉnh Quảng Ninh"
+        },
+        "issue_phase": "ok"
+      },
+      "thua_dat.dien_tich_phap_ly": {
+        "raw_ocr": {
+          "raw_section_ii_regex": "1,614,9 m2",
+          "raw_section_ii_text_preview": "[RAW_SECTION_II]\nThửa đấtnhà"
+        },
+        "section_ii_crop": {
+          "section_ii_crop_preview": null,
+          "regex_candidate": "1.614,9 m2",
+          "chi_tiet_area_candidates": [
+            "400 m2",
+            "214,9 m2"
+          ]
+        },
+        "post_process": {
+          "sum_from_chi_tiet": "614,9 m2",
+          "final": "1614,9 m2"
+        },
+        "issue_phase": "ok"
+      },
+      "thua_dat.hinh_thuc_su_dung": {
+        "raw_ocr": {
+          "raw_section_ii_regex": "Riêng: 400 m2 Đất ở; 1214,9 m2 Đất trồng cây lâu năm; chung: Không",
+          "raw_section_ii_text_preview": "[RAW_SECTION_II]\nThửa đấtnhà"
+        },
+        "section_ii_crop": {
+          "section_ii_crop_preview": null,
+          "regex_candidate": "Riêng: 1.614,9 m²"
+        },
+        "post_process": {
+          "normalized": "Riêng: 400 m2 Đất trồng cây nàm; 214,9 m2 Thời dụng đất; chung: Không",
+          "final": "Riêng: 400 m2 Đất trồng cây nàm; 214,9 m2 Thời dụng đất; chung: Không"
+        },
+        "issue_phase": "ok"
+      },
+      "thua_dat.chi_tiet_su_dung[0].muc_dich": {
+        "raw_ocr": {
+          "raw_section_ii_regex": "Đất ở",
+          "raw_section_ii_text_preview": "[RAW_SECTION_II]\nThửa đấtnhà"
+        },
+        "section_ii_crop": {
+          "section_ii_crop_preview": null,
+          "u_type_candidate": "đất Đất ở: 400 m2 + Đất trồng cây lâu năm: 1.214,9 m",
+          "split_parser_details": [
+            {
+              "muc_dich": "Đất trồng cây nàm",
+              "dien_tich": "400 m2",
+              "thoi_han": "Đến ngày 17/3/2003"
+            },
+            {
+              "muc_dich": "Thời dụng đất",
+              "dien_tich": "214,9 m2",
+              "thoi_han": "Đến ngày 17/3/2003"
+            }
+          ],
+          "first_detail_candidate": "Đất trồng cây nàm"
+        },
+        "post_process": {
+          "selection_reason": "split_area_then_purpose",
+          "final_primary_purpose": "Đất trồng cây nàm",
+          "final_details": [
+            {
+              "muc_dich": "Đất trồng cây nàm",
+              "dien_tich": "400 m2",
+              "thoi_han": "Đến ngày 17/3/2003"
+            },
+            {
+              "muc_dich": "Thời dụng đất",
+              "dien_tich": "214,9 m2",
+              "thoi_han": "Đến ngày 17/3/2003"
+            }
+          ]
+        },
+        "issue_phase": "ok"
+      },
+      "thua_dat.chi_tiet_su_dung[0].dien_tich": {
+        "raw_ocr": {
+          "raw_section_ii_legal_area": "1,614,9 m2",
+          "raw_section_ii_detail_areas": [
+            "400 m2",
+            "1214,9 m2"
+          ]
+        },
+        "section_ii_crop": {
+          "legal_area_candidate": "1614,9 m2",
+          "first_detail_area_candidate": "400 m2"
+        },
+        "post_process": {
+          "single_purpose_area_inferred": false,
+          "final": "400 m2"
+        },
+        "issue_phase": "ok"
+      },
+      "thua_dat.nguon_goc": {
+        "raw_ocr": {
+          "raw_section_ii_candidate": "Nguổn gốc sử dung Công nhân auvền dung như giao đất không tiền sử dung"
+        },
+        "section_ii_crop": {
+          "vlm_label_raw": null,
+          "vlm_label_candidate": null,
+          "vlm_label_reject_reason": "missing",
+          "vlm_after_term_raw": null,
+          "vlm_after_term_candidate": null,
+          "vlm_after_term_reject_reason": "missing",
+          "regex_candidate": null
+        },
+        "post_process": {
+          "selection_reason": "raw_section_ii_fuller_origin",
+          "final": "Nguổn gốc sử dung Công nhân auvền dung như giao đất không tiền sử dung"
+        },
+        "issue_phase": "ok"
+      },
+      "nha_o.cap_hang": {
+        "section_ii_crop": {
+          "house_empty_marker": true,
+          "grade_candidate": null
+        },
+        "post_process": {
+          "final": null
+        },
+        "issue_phase": "empty_house_section"
+      }
+    },
+    "nha_o": {
+      "loai_nha": "-/-",
+      "dia_chi": null,
+      "dia_chi_goc": null,
+      "dia_chi_moi": null,
+      "dien_tich_xay_dung_cu": null,
+      "dien_tich_san_cu": null,
+      "dien_tich_xay_dung_moi": null,
+      "dien_tich_san_moi": null,
+      "cap_hang": null,
+      "hinh_thuc_so_huu": null
+    },
+    "bang_toa_do_goc_ranh": {
+      "he_toa_do": null,
+      "diem_chi_tiet": []
+    },
+    "lich_su_bien_dong": [
+      {
+        "ngay_ky": null,
+        "noi_dung": "Những thay đổi ghi trong ảnh (kể cả thế chấp đã xóa). Tiên Yên, ngày tháng 2016 TM. UỶ BAN NHÂN DÂN HUYỆN TIÊN YÊN PHÓ CHU TỊCH 9max Lương Ái Phật vàc cấp GCN: CH-444."
+      },
+      {
+        "ngay_ky": "01/05/2024",
+        "noi_dung": "Xóa nội dung thế chấp/ngăn chặn không hợp lệ liên quan đăng ký ngày 08/05/2023; mã OCR: 0862 11.000777.XC VP, ngày 01/05/2024."
+      }
+    ],
+    "consultation_summary": "Sổ đỏ số BQ 609107. Chủ sở hữu: LƯƠNG VĂN LẠP & NGUYỄN THỊ TOAN. Thửa 61, diện tích 1614,9 m2. Tình trạng: Cleared. Biến động gần nhất: Xóa nội dung thế chấp/ngăn chặn không hợp lệ liên quan đăng ...",
+    "mortgage_status": "Đã xóa nội dung thế chấp/ngăn chặn"
+  },
+  "vector_point_ids": [
+    "d13d445b-3f11-4283-91bd-ec6076600769"
+  ],
+  "processing_time": 202.7826,
+  "latency_breakdown_ms": {
+    "preprocessing": 9264.81,
+    "classification": 0.0,
+    "ocr_engine": 187949.23,
+    "refinement": 0.0,
+    "field_extraction": 1556.18,
+    "ai_fallback": 0.0,
+    "ocr_detail": {
+      "crops": [
+        {
+          "cluster_index": 0,
+          "section": "SECTION_IV",
+          "vlm_calls": 1,
+          "status": "refined",
+          "elapsed_ms": 2047.64
+        },
+        {
+          "cluster_index": 1,
+          "section": "raw",
+          "vlm_calls": 0,
+          "status": "skipped_not_required",
+          "elapsed_ms": 0.0
+        },
+        {
+          "cluster_index": 2,
+          "section": "raw",
+          "vlm_calls": 0,
+          "status": "skipped_not_required",
+          "elapsed_ms": 0.0
+        },
+        {
+          "cluster_index": 3,
+          "section": "HEADER",
+          "vlm_calls": 0,
+          "status": "skipped_not_required",
+          "elapsed_ms": 0.0
+        },
+        {
+          "cluster_index": 4,
+          "section": "raw",
+          "vlm_calls": 0,
+          "status": "skipped_not_required",
+          "elapsed_ms": 0.0
+        },
+        {
+          "cluster_index": 5,
+          "section": "SECTION_I",
+          "vlm_calls": 1,
+          "status": "refined",
+          "elapsed_ms": 7991.84
+        },
+        {
+          "cluster_index": 6,
+          "section": "raw",
+          "vlm_calls": 0,
+          "status": "skipped_not_required",
+          "elapsed_ms": 0.0
+        },
+        {
+          "cluster_index": 7,
+          "section": "SECTION_II",
+          "vlm_calls": 2,
+          "status": "rejected:MISSING: g) Nguồn gốc sử dụng label",
+          "elapsed_ms": 39217.73
+        },
+        {
+          "cluster_index": 8,
+          "section": "SIGNATORY",
+          "vlm_calls": 1,
+          "status": "refined",
+          "elapsed_ms": 5985.93
+        },
+        {
+          "cluster_index": 9,
+          "section": "SECTION_II",
+          "vlm_calls": 1,
+          "status": "rejected:MISSING: Mục đích sử dụng (mục đ)",
+          "elapsed_ms": 3633.13
+        },
+        {
+          "cluster_index": 10,
+          "section": "raw",
+          "vlm_calls": 0,
+          "status": "skipped_not_required",
+          "elapsed_ms": 0.0
+        },
+        {
+          "cluster_index": 11,
+          "section": "SUPPLEMENT",
+          "vlm_calls": 0,
+          "status": "skipped_not_required",
+          "elapsed_ms": 0.0
+        }
+      ],
+      "vlm_calls": [
+        {
+          "phase": "crop_refine",
+          "cluster_index": 0,
+          "section": "SECTION_IV",
+          "crop_part": 0,
+          "max_num": 1,
+          "elapsed_ms": 2031.71,
+          "status": "ok"
+        },
+        {
+          "phase": "crop_refine",
+          "cluster_index": 5,
+          "section": "SECTION_I",
+          "crop_part": 0,
+          "max_num": 3,
+          "elapsed_ms": 7939.33,
+          "status": "ok"
+        },
+        {
+          "phase": "crop_refine",
+          "cluster_index": 7,
+          "section": "SECTION_II",
+          "crop_part": 0,
+          "max_num": 3,
+          "elapsed_ms": 21907.55,
+          "status": "ok"
+        },
+        {
+          "phase": "crop_refine",
+          "cluster_index": 7,
+          "section": "SECTION_II",
+          "crop_part": 1,
+          "max_num": 3,
+          "elapsed_ms": 17236.91,
+          "status": "ok"
+        },
+        {
+          "phase": "crop_refine",
+          "cluster_index": 8,
+          "section": "SIGNATORY",
+          "crop_part": 0,
+          "max_num": 3,
+          "elapsed_ms": 5967.98,
+          "status": "ok"
+        },
+        {
+          "phase": "crop_refine",
+          "cluster_index": 9,
+          "section": "SECTION_II",
+          "crop_part": 0,
+          "max_num": 3,
+          "elapsed_ms": 3619.37,
+          "status": "ok"
+        },
+        {
+          "phase": "json_pass",
+          "cluster_index": null,
+          "section": "FULL_IMAGE",
+          "crop_part": null,
+          "max_num": 4,
+          "elapsed_ms": 123378.86,
+          "status": "ok"
+        }
+      ],
+      "vlm_call_total": 182081.71,
+      "skipped_cadastral_sections": [
+        "HEADER",
+        "SUPPLEMENT",
+        "raw"
+      ]
+    },
+    "total": 202782.6
+  }
+}

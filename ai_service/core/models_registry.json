@@ -1,0 +1,67 @@
+{
+    "vintern_vlm_base": {
+        "name": "5CD-AI/Vintern-1B-v2",
+        "description": "Base Vintern 1B Model from HuggingFace",
+        "taskType": "DOCUMENT_EXTRACTION",
+        "format": "PYTORCH",
+        "huggingFaceRepo": "5CD-AI/Vintern-1B-v2",
+        "fileName": "",
+        "path": "",
+        "version": "1.0.0",
+        "status": "ACTIVE",
+        "tags": [
+            "vlm",
+            "ocr",
+            "vietnamese"
+        ]
+    },
+    "vintern_vlm_3b_beta": {
+        "name": "5CD-AI/Vintern-3B-beta",
+        "description": "Vintern 3B Beta Model for enhanced OCR",
+        "taskType": "DOCUMENT_EXTRACTION",
+        "format": "PYTORCH",
+        "huggingFaceRepo": "5CD-AI/Vintern-3B-beta",
+        "fileName": "",
+        "path": "",
+        "version": "1.0.1",
+        "status": "INACTIVE",
+        "tags": [
+            "vlm",
+            "ocr",
+            "vietnamese",
+            "3b"
+        ]
+    },
+    "vintern_vlm_finetuned": {
+        "name": "Local Finetuned Vintern",
+        "description": "Custom fine-tuned Vintern Model",
+        "taskType": "DOCUMENT_EXTRACTION",
+        "format": "PYTORCH",
+        "huggingFaceRepo": "YourCustomUsername/Vintern-1B-Finetuned",
+        "fileName": "",
+        "path": "./models/vintern_custom_v1",
+        "version": "1.1.0",
+        "status": "INACTIVE",
+        "tags": [
+            "finetuned",
+            "custom-data"
+        ]
+    },
+    "chandra_ocr_2": {
+        "name": "chandra-ocr-2-Q4_K_S.gguf",
+        "description": "Chandra OCR 2 GGUF Model for localized high-speed inference",
+        "taskType": "DOCUMENT_EXTRACTION",
+        "format": "GGUF",
+        "huggingFaceRepo": "prithivMLmods/chandra-ocr-2-GGUF",
+        "fileName": "chandra-ocr-2-Q4_K_S.gguf",
+        "path": "./models/chandra-ocr-2-Q4_K_S.gguf",
+        "version": "2.1.0",
+        "status": "ACTIVE",
+        "tags": [
+            "ocr",
+            "vlm",
+            "gguf",
+            "llama-cpp"
+        ]
+    }
+}

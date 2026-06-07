@@ -1,0 +1,109 @@
+{
+  "sample_id": "CN_749_750_TN",
+  "source_file": "CN-749-750_TN.pdf",
+  "document_type": "CADASTRAL",
+  "label_status": "manual_checked_draft",
+  "label_source": "user_supplied_first_two_pages_text",
+  "quality_tags": [
+    "first_two_pages_only",
+    "land_use_conversion",
+    "mortgage_history",
+    "gift_transfer_origin"
+  ],
+  "ground_truth": {
+    "thong_tin_gcn": {
+      "so_phat_hanh": "CU 49909",
+      "so_vao_so_cap": "CH-003820",
+      "ngay_ky_cap": "09/07/2020",
+      "co_quan_cap": "ỦY BAN NHÂN DÂN HUYỆN TIÊN YÊN"
+    },
+    "chu_so_huu": [
+      {
+        "ho_ten": "HOÀNG THỊ THỦY",
+        "nam_sinh": "1985",
+        "cmnd_so": "100868586",
+        "dia_chi_thuong_tru": "Thôn Hà Giàn, xã Đông Ngũ, huyện Tiên Yên, tỉnh Quảng Ninh"
+      }
+    ],
+    "thua_dat": {
+      "thua_dat_so": "931",
+      "to_ban_do_so": "163",
+      "dia_chi": "Thôn Sản Xế Nam, xã Đông Ngũ, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dien_tich_phap_ly": "208,5 m2",
+      "dien_tich_do_dac_moi": null,
+      "hinh_thuc_su_dung": "Riêng: 208,5 m2; chung: Không",
+      "chi_tiet_su_dung": [
+        {
+          "muc_dich": "Đất ở",
+          "dien_tich": "50,3 m2",
+          "thoi_han": "Lâu dài"
+        },
+        {
+          "muc_dich": "Đất trồng cây lâu năm",
+          "dien_tich": "158,2 m2",
+          "thoi_han": "50 năm"
+        }
+      ],
+      "nguon_goc": "Nhận tặng cho đất được Nhà nước giao đất không thu tiền sử dụng đất"
+    },
+    "nha_o": {
+      "loai_nha": "-/-",
+      "dia_chi": null,
+      "dien_tich_xay_dung_cu": null,
+      "dien_tich_san_cu": null,
+      "dien_tich_xay_dung_moi": null,
+      "dien_tich_san_moi": null,
+      "cap_hang": null,
+      "hinh_thuc_so_huu": null
+    },
+    "bang_toa_do_goc_ranh": {
+      "he_toa_do": null,
+      "diem_chi_tiet": [
+        {
+          "diem": null,
+          "x": null,
+          "y": null,
+          "canh": null
+        }
+      ]
+    },
+    "lich_su_bien_dong": [
+      {
+        "ngay_ky": "26/10/2023",
+        "noi_dung": "Bà Hoàng Thị Thủy được phép chuyển mục đích 158,2 m2 từ đất trồng cây lâu năm sang đất ở tại nông thôn, thời gian sử dụng lâu dài theo Quyết định số 3039/QĐ-UBND ngày 28/09/2023 của UBND huyện Tiên Yên. Diện tích sử dụng hiện tại là 208,5 m2 đất ở tại nông thôn."
+      },
+      {
+        "ngay_ky": "15/11/2023",
+        "noi_dung": "Đăng ký thế chấp quyền sử dụng đất tại Ngân hàng TMCP Đầu tư và Phát triển Việt Nam - Chi nhánh Nha Trang, PGD Tỉnh Khánh Hòa, theo hợp đồng số HĐ99-23/11/2023-0013."
+      },
+      {
+        "ngay_ky": "09/11/2024",
+        "noi_dung": "Xóa đăng ký thế chấp quyền sử dụng đất đã đăng ký ngày 15/11/2023."
+      }
+    ],
+    "mortgage_status": "Đã xóa đăng ký thế chấp"
+  },
+  "_review": {
+    "required": true,
+    "notes": "Mapped strictly from the user-supplied first-two-pages text only. No later-page/current-certificate fields were used.",
+    "fields": {
+      "signer": {
+        "position": "PHÓ CHỦ TỊCH",
+        "name": "Lương Ái Phật"
+      },
+      "ghi_chu": [
+        "Nhận tặng cho một phần diện tích đất của ông Xuân, bà Vượng.",
+        "Thửa đất số 931 được tách từ thửa đất số 56."
+      ],
+      "area_text_conflict": {
+        "numeric": "208,5 m2",
+        "words": "Hai trăm lăm mét vuông",
+        "used": "numeric"
+      },
+      "ocr_uncertain_text": {
+        "mortgage_registration": "OCR text around the mortgage bank/contract contains noise; normalized only the clear bank name, branch, date, and contract code.",
+        "mortgage_release": "OCR text reads 'xóa nở bằng chứng tự'; interpreted as xóa đăng ký thế chấp based on context."
+      }
+    }
+  }
+}

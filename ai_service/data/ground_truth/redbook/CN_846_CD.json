@@ -1,0 +1,126 @@
+{
+  "sample_id": "CN_846_CD",
+  "source_file": "CN-846_CD.pdf",
+  "document_type": "CADASTRAL",
+  "label_status": "manual_checked_draft",
+  "label_source": "user_supplied_ocr_text",
+  "quality_tags": [
+    "legacy_certificate_replacement_note",
+    "change_history",
+    "partial_transfer_history",
+    "mortgage_history",
+    "mortgage_release_history",
+    "noisy_ocr_history"
+  ],
+  "ground_truth": {
+    "thong_tin_gcn": {
+      "so_phat_hanh": "CH 372589",
+      "so_vao_so_cap": "CH-00295",
+      "ngay_ky_cap": "30/10/2019",
+      "co_quan_cap": "ỦY BAN NHÂN DÂN HUYỆN TIÊN YÊN"
+    },
+    "chu_so_huu": [
+      {
+        "ho_ten": "TRẦN XUÂN TIẾN",
+        "nam_sinh": "1972",
+        "cmnd_so": "100629068",
+        "dia_chi_thuong_tru": "Thôn Sản Xê Nam, xã Đông Ngũ, huyện Tiên Yên, tỉnh Quảng Ninh"
+      },
+      {
+        "ho_ten": "BÙI THỊ CHÚ",
+        "nam_sinh": "1973",
+        "cmnd_so": "101111164",
+        "dia_chi_thuong_tru": "Thôn Sản Xê Nam, xã Đông Ngũ, huyện Tiên Yên, tỉnh Quảng Ninh"
+      }
+    ],
+    "thua_dat": {
+      "thua_dat_so": "136",
+      "to_ban_do_so": "162",
+      "dia_chi": "Thôn Sản Xê Nam, xã Đông Ngũ, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dien_tich_phap_ly": "1309,2 m2",
+      "dien_tich_do_dac_moi": null,
+      "hinh_thuc_su_dung": "Riêng: 1309,2 m2; chung: Không m2",
+      "chi_tiet_su_dung": [
+        {
+          "muc_dich": "Đất ở",
+          "dien_tich": "400 m2",
+          "thoi_han": "Lâu dài"
+        },
+        {
+          "muc_dich": "Đất trồng cây lâu năm",
+          "dien_tich": "909,2 m2",
+          "thoi_han": "Sử dụng đến ngày 31/12/2053"
+        }
+      ],
+      "nguon_goc": "Đất ở được Nhà nước công nhận quyền sử dụng đất như giao đất có thu tiền sử dụng đất và đất trồng cây lâu năm được Nhà nước giao đất không thu tiền sử dụng đất"
+    },
+    "nha_o": {
+      "loai_nha": "-/-",
+      "dia_chi": null,
+      "dien_tich_xay_dung_cu": null,
+      "dien_tich_san_cu": null,
+      "dien_tich_xay_dung_moi": null,
+      "dien_tich_san_moi": null,
+      "cap_hang": null,
+      "hinh_thuc_so_huu": null
+    },
+    "bang_toa_do_goc_ranh": {
+      "he_toa_do": null,
+      "diem_chi_tiet": []
+    },
+    "lich_su_bien_dong": [
+      {
+        "ngay_ky": "07/12/2020",
+        "noi_dung": "Đã chuyển nhượng quyền sử dụng một phần diện tích là 281 m2 đất theo OCR, gồm 530 m2 đất ở và 231 m2 đất trồng cây lâu năm, tại thôn Sản Xê Nam, xã Đông Ngũ cho ông Trần Quốc Tuấn, sinh năm 1995, CMND số 101238353, cùng vợ là bà Lộc Thị Cúc, sinh năm 1997, CMND số 101312980, địa chỉ tại thôn Sản Xê Nam, xã Đông Ngũ, huyện Tiên Yên, tỉnh Quảng Ninh, theo Hợp đồng chuyển nhượng quyền sử dụng đất và TSGLVĐ số 78 được UBND xã Đông Ngũ chứng thực ngày 16/11/2020. Tổng diện tích sử dụng còn lại của ông Tiến, bà Chú là 350 m2 đất ở và 678 m2 đất trồng cây lâu năm."
+      },
+      {
+        "ngay_ky": "15/12/2020",
+        "noi_dung": "Đã thế chấp bằng quyền sử dụng đất tại Ngân hàng Nông nghiệp và Phát triển nông thôn Việt Nam - Chi nhánh huyện Tiên Yên, Quảng Ninh, PĐĐ Đông Ngũ, theo hồ sơ số 2019900402902."
+      },
+      {
+        "ngay_ky": "03/11/2023",
+        "noi_dung": "Đã xóa thế chấp bằng quyền sử dụng đất theo hồ sơ số 080.GD.SS.1749-LS/HĐTS-0009."
+      }
+    ],
+    "mortgage_status": "Đã xóa thế chấp theo biến động ngày 03/11/2023"
+  },
+  "_review": {
+    "required": true,
+    "notes": "Created from user-supplied OCR text. Coordinate/diagram data was not provided in this OCR text.",
+    "fields": {
+      "signer": {
+        "issue_signer": "Lương Ái Phát",
+        "position": "PHÓ CHỦ TỊCH"
+      },
+      "ghi_chu": [
+        "Cấp đổi lại Giấy chứng nhận QSD đất, Giấy chứng nhận này thay thế cho giấy chứng nhận QSD đất số X 697505 cấp ngày 31/12/2053. STT vào sổ: 858QSDĐ/12b."
+      ],
+      "post_transfer_parties": {
+        "partial_transfer_2020": [
+          {
+            "ho_ten": "TRẦN QUỐC TUẤN",
+            "nam_sinh": "1995",
+            "cmnd_so": "101238353"
+          },
+          {
+            "ho_ten": "LỘC THỊ CÚC",
+            "nam_sinh": "1997",
+            "cmnd_so": "101312980"
+          }
+        ]
+      },
+      "remaining_area_after_change": {
+        "ngay_ky": "07/12/2020",
+        "dat_o": "350 m2",
+        "dat_trong_cay_lau_nam": "678 m2"
+      },
+      "ocr_uncertain_text": {
+        "so_phat_hanh": "Không thấy số phát hành trong OCR text người dùng gửi.",
+        "so_vao_so_cap": "OCR ghi 'CH-. 0295'; giữ nguyên vì ký tự phân cách không rõ.",
+        "legacy_certificate_date": "Ghi chú OCR nêu giấy chứng nhận cũ số X 697505 cấp ngày 31/12/2053, ngày này bất thường nhưng giữ theo OCR.",
+        "transfer_area_07_12_2020": "Dòng biến động ghi chuyển nhượng 281 m2 nhưng chi tiết trong ngoặc là 530 m2 đất ở + 231 m2 đất trồng cây lâu năm, mâu thuẫn số học; giữ nguyên để review.",
+        "mortgage_15_12_2020": "OCR ghi 'thoả thuận bằng quyết sử dụng đất'; hiểu gần nhất là thế chấp bằng quyền sử dụng đất."
+      }
+    }
+  }
+}

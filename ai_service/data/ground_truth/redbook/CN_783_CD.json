@@ -1,0 +1,229 @@
+{
+  "sample_id": "CN_783_CD",
+  "source_file": "CN-783_CD.pdf",
+  "document_type": "CADASTRAL",
+  "label_status": "manual_checked_draft",
+  "label_source": "user_supplied_first_two_pages_text",
+  "quality_tags": [
+    "first_two_pages_only",
+    "has_coordinate_table",
+    "land_use_conversion",
+    "gift_or_dedication_history",
+    "transfer_history"
+  ],
+  "ground_truth": {
+    "thong_tin_gcn": {
+      "so_phat_hanh": "BV 534820",
+      "so_vao_so_cap": "CH - 00052/QDSD",
+      "ngay_ky_cap": "13/03/2015",
+      "co_quan_cap": "ỦY BAN NHÂN DÂN HUYỆN TIÊN YÊN"
+    },
+    "chu_so_huu": [
+      {
+        "ho_ten": "TRỊNH THÙY LINH",
+        "nam_sinh": "1988",
+        "cmnd_so": "101122204",
+        "dia_chi_thuong_tru": "Thôn Hà Đông Bắc, xã Hải Lạng, huyện Tiên Yên, tỉnh Quảng Ninh"
+      }
+    ],
+    "thua_dat": {
+      "thua_dat_so": "366",
+      "to_ban_do_so": "57",
+      "dia_chi": "Thôn Hà Đông Bắc, xã Hải Lạng, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dien_tich_phap_ly": "388,2 m2",
+      "dien_tich_do_dac_moi": null,
+      "hinh_thuc_su_dung": "Riêng: 388,2 m2; chung: Không",
+      "chi_tiet_su_dung": [
+        {
+          "muc_dich": "Đất trồng cây hàng năm khác",
+          "dien_tich": "388,2 m2",
+          "thoi_han": "Đến tháng 12/2015"
+        }
+      ],
+      "nguon_goc": "Được tặng cho đất được Nhà nước công nhận QSDĐ như giao đất không thu tiền sử dụng đất"
+    },
+    "nha_o": {
+      "loai_nha": "-/-",
+      "dia_chi": null,
+      "dien_tich_xay_dung_cu": null,
+      "dien_tich_san_cu": null,
+      "dien_tich_xay_dung_moi": null,
+      "dien_tich_san_moi": null,
+      "cap_hang": null,
+      "hinh_thuc_so_huu": null
+    },
+    "bang_toa_do_goc_ranh": {
+      "he_toa_do": "VN-2000",
+      "diem_chi_tiet": [
+        {
+          "diem": "1",
+          "x": "2358674.79",
+          "y": "458767.65",
+          "canh": "2.18"
+        },
+        {
+          "diem": "2",
+          "x": "2358674.22",
+          "y": "458699.73",
+          "canh": "1.96"
+        },
+        {
+          "diem": "3",
+          "x": "2358673.24",
+          "y": "458711.45",
+          "canh": "3.48"
+        },
+        {
+          "diem": "4",
+          "x": "2358670.79",
+          "y": "458739.95",
+          "canh": "4.66"
+        },
+        {
+          "diem": "5",
+          "x": "2358667.66",
+          "y": "458756.66",
+          "canh": "3.51"
+        },
+        {
+          "diem": "6",
+          "x": "2358663.44",
+          "y": "458773.56",
+          "canh": "2.23"
+        },
+        {
+          "diem": "7",
+          "x": "2358661.43",
+          "y": "458777.56",
+          "canh": "9.97"
+        },
+        {
+          "diem": "8",
+          "x": "2358655.22",
+          "y": "458770.14",
+          "canh": "8.31"
+        },
+        {
+          "diem": "9",
+          "x": "2358649.90",
+          "y": "458763.75",
+          "canh": "8.95"
+        },
+        {
+          "diem": "10",
+          "x": "2358649.54",
+          "y": "458761.83",
+          "canh": "1.47"
+        },
+        {
+          "diem": "11",
+          "x": "2358649.94",
+          "y": "458760.42",
+          "canh": "2.16"
+        },
+        {
+          "diem": "12",
+          "x": "2358651.49",
+          "y": "458759.89",
+          "canh": "2.80"
+        },
+        {
+          "diem": "13",
+          "x": "2358654.21",
+          "y": "458757.21",
+          "canh": "2.90"
+        },
+        {
+          "diem": "14",
+          "x": "2358658.88",
+          "y": "458757.18",
+          "canh": "1.90"
+        },
+        {
+          "diem": "15",
+          "x": "2358670.27",
+          "y": "458755.86",
+          "canh": "1.97"
+        },
+        {
+          "diem": "16",
+          "x": "2358671.08",
+          "y": "458756.10",
+          "canh": "1.79"
+        },
+        {
+          "diem": "17",
+          "x": "2358672.49",
+          "y": "458756.64",
+          "canh": "3.79"
+        },
+        {
+          "diem": "1",
+          "x": "2358674.79",
+          "y": "458767.65",
+          "canh": "8.03"
+        }
+      ]
+    },
+    "lich_su_bien_dong": [
+      {
+        "ngay_ky": "30/03/2015",
+        "noi_dung": "Bà Trịnh Thùy Linh được phép chuyển mục đích 109,5 m2 từ đất nông nghiệp (trồng cây hàng năm khác) thành đất ở tại thửa đất số 366, tờ bản đồ địa chính số 57 (tính theo thửa đất mới số 613, tờ bản đồ địa chính 57) theo Quyết định số 854/QĐ-UBND ngày 20/03/2015 của UBND huyện Tiên Yên. Diện tích chênh lệch của thửa đất số 366 là 278,7 m2 đất trồng cây hàng năm khác."
+      },
+      {
+        "ngay_ky": "19/01/2024",
+        "noi_dung": "Tiếp tục sử dụng đất đến tháng 12/2065 theo Khoản 1 Điều 126 Luật Đất đai 2013; mã biên nhận số 000.00.33.H49-240104-0006."
+      },
+      {
+        "ngay_ky": "06/05/2025",
+        "noi_dung": "Tặng cho 43,3 m2 để mở rộng đường giao thông theo quy hoạch, xét hồ sơ về việc tặng cho Nhà nước số 74/TTr-UBND của UBND xã Tiên Lãng chuyển đến ngày 27/03/2025. Diện tích còn lại là 235,4 m2."
+      },
+      {
+        "ngay_ky": "25/07/2025",
+        "noi_dung": "Chuyển mục đích 235,4 m2 đất trồng cây hàng năm khác sang mục đích ở theo Quyết định số 1963/QĐ-UBND ngày 09/06/2025. Thời hạn sử dụng lâu dài. NHS: 003942.CM.B05."
+      },
+      {
+        "ngay_ky": "01/12/2025",
+        "noi_dung": "Chuyển nhượng cho bà Trịnh Thị Mười, CCCD số 03183005242, trú tại phố Đông Tiến 1, thị trấn Tiên Yên, huyện Tiên Yên, tỉnh Quảng Ninh, theo hồ sơ số QCSN1 CM.003."
+      }
+    ],
+    "mortgage_status": null
+  },
+  "_review": {
+    "required": true,
+    "notes": "Created from user-supplied first-two-pages text only. Several OCR phrases are noisy and preserved in review notes.",
+    "fields": {
+      "signer": {
+        "issue_signer": "Vũ Hùng Thắng",
+        "change_confirmation_signers": [
+          "Mai Quang Vinh"
+        ]
+      },
+      "ghi_chu": [
+        "Nhận tặng cho QSD một phần diện tích đất từ ông Sênh Sản Sáng, số TT ông Sáng: CH-02574."
+      ],
+      "post_conversion_area": {
+        "after_2015_conversion": {
+          "dat_o": "109,5 m2",
+          "dat_trong_cay_hang_nam_khac": "278,7 m2"
+        },
+        "after_2025_gift_for_road": {
+          "dien_tich_con_lai": "235,4 m2"
+        },
+        "after_2025_conversion": {
+          "dat_o": "235,4 m2"
+        }
+      },
+      "transfer_receiver_2025": {
+        "ho_ten": "TRỊNH THỊ MƯỜI",
+        "cmnd_so": "03183005242",
+        "dia_chi": "Phố Đông Tiến 1, thị trấn Tiên Yên, huyện Tiên Yên, tỉnh Quảng Ninh"
+      },
+      "ocr_uncertain_text": {
+        "so_vao_so_cap": "No số vào sổ cấp GCN was supplied in the text.",
+        "history_25_07_2025": "OCR contains noisy phrase 'Người gửi: Anh Thanh. Nhà mặt giao đất có khu thôn sử dụng đất'; only clear decision/area/term was normalized.",
+        "coordinate_table": "Coordinates are kept as supplied; no PDF/image verification was performed."
+      }
+    }
+  }
+}

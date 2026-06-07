@@ -1,0 +1,187 @@
+{
+  "sample_id": "CN_784_TA",
+  "source_file": "CN-784_TA.pdf",
+  "document_type": "CADASTRAL",
+  "label_status": "manual_checked_draft",
+  "label_source": "user_supplied_first_two_pages_text",
+  "quality_tags": [
+    "first_two_pages_only",
+    "cap_doi_gcn",
+    "has_coordinate_table",
+    "inheritance_or_supplement_history"
+  ],
+  "ground_truth": {
+    "thong_tin_gcn": {
+      "so_phat_hanh": "CH 372793",
+      "so_vao_so_cap": "CH-02330",
+      "ngay_ky_cap": "14/07/2019",
+      "co_quan_cap": "ỦY BAN NHÂN DÂN HUYỆN TIÊN YÊN"
+    },
+    "chu_so_huu": [
+      {
+        "ho_ten": "PHẠM THỊ BÉ",
+        "nam_sinh": "1965",
+        "cmnd_so": "100415577",
+        "dia_chi_thuong_tru": "Thôn Đông Mạ, xã Tiên Lãng, huyện Tiên Yên, tỉnh Quảng Ninh"
+      }
+    ],
+    "thua_dat": {
+      "thua_dat_so": "238",
+      "to_ban_do_so": "60",
+      "dia_chi": "Thôn Đông Mạ, xã Tiên Lãng, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dien_tich_phap_ly": "374,2 m2",
+      "dien_tich_do_dac_moi": null,
+      "hinh_thuc_su_dung": "Riêng: 374,2 m2; chung: Không",
+      "chi_tiet_su_dung": [
+        {
+          "muc_dich": "Đất ở nông thôn",
+          "dien_tich": "374,2 m2",
+          "thoi_han": "Lâu dài"
+        }
+      ],
+      "nguon_goc": "Công nhận QSD đất như Nhà nước giao đất có thu tiền với diện tích 10,7 m2 đất ở và không thu tiền với diện tích 363,5 m2 đất ở"
+    },
+    "nha_o": {
+      "loai_nha": "-/-",
+      "dia_chi": null,
+      "dien_tich_xay_dung_cu": null,
+      "dien_tich_san_cu": null,
+      "dien_tich_xay_dung_moi": null,
+      "dien_tich_san_moi": null,
+      "cap_hang": null,
+      "hinh_thuc_so_huu": null
+    },
+    "bang_toa_do_goc_ranh": {
+      "he_toa_do": "VN-2000",
+      "diem_chi_tiet": [
+        {
+          "diem": "1",
+          "x": "2383335.046",
+          "y": "465212.811",
+          "canh": "3.19"
+        },
+        {
+          "diem": "2",
+          "x": "2383337.400",
+          "y": "465214.970",
+          "canh": "3.70"
+        },
+        {
+          "diem": "3",
+          "x": "238340.750",
+          "y": "465216.540",
+          "canh": "3.99"
+        },
+        {
+          "diem": "4",
+          "x": "238343.350",
+          "y": "465213.920",
+          "canh": "1.75"
+        },
+        {
+          "diem": "5",
+          "x": "238344.470",
+          "y": "465215.240",
+          "canh": "4.72"
+        },
+        {
+          "diem": "6",
+          "x": "238347.720",
+          "y": "465211.820",
+          "canh": "6.43"
+        },
+        {
+          "diem": "7",
+          "x": "238352.620",
+          "y": "465215.990",
+          "canh": "4.71"
+        },
+        {
+          "diem": "8",
+          "x": "238349.750",
+          "y": "465219.720",
+          "canh": "7.34"
+        },
+        {
+          "diem": "9",
+          "x": "238345.720",
+          "y": "465225.860",
+          "canh": "7.50"
+        },
+        {
+          "diem": "10",
+          "x": "238340.640",
+          "y": "465231.380",
+          "canh": "7.54"
+        },
+        {
+          "diem": "11",
+          "x": "238336.270",
+          "y": "465237.530",
+          "canh": "4.80"
+        },
+        {
+          "diem": "12",
+          "x": "238332.520",
+          "y": "465234.540",
+          "canh": "5.57"
+        },
+        {
+          "diem": "13",
+          "x": "238328.260",
+          "y": "465230.550",
+          "canh": "6.86"
+        },
+        {
+          "diem": "14",
+          "x": "238323.029",
+          "y": "465226.508",
+          "canh": "18.22"
+        },
+        {
+          "diem": "1",
+          "x": "238335.046",
+          "y": "465212.811",
+          "canh": null
+        }
+      ]
+    },
+    "lich_su_bien_dong": [
+      {
+        "ngay_ky": "15/09/2025",
+        "noi_dung": "Thửa đất được bổ sung cho bà Phạm Thị Bé, sinh năm 1965, thông tin CCCD/địa chỉ trong OCR bị nhiễu; theo hồ sơ ĐB: 00306-TK.001."
+      }
+    ],
+    "mortgage_status": null
+  },
+  "_review": {
+    "required": true,
+    "notes": "Mapped strictly from the user-supplied first-two-pages text only. No later-page/current-certificate fields were used.",
+    "fields": {
+      "replaced_certificate": {
+        "so_phat_hanh": "X 335470",
+        "ngay_cap": "24/06/2003",
+        "so_vao_so_cap": "391",
+        "co_quan_cap": "UBND huyện Tiên Yên"
+      },
+      "signer": {
+        "position": "PHÓ CHỦ TỊCH",
+        "name": "Lương Ái Phát"
+      },
+      "ghi_chu": [
+        "Cấp đổi lại giấy chứng nhận quyền sử dụng đất.",
+        "Giấy chứng nhận này thay thế cho giấy chứng nhận quyền sử dụng đất ở số X 335470 do UBND huyện cấp ngày 24/06/2003; số vào sổ cấp giấy: 391.",
+        "Tổng diện tích là 374,2 m2 đất; trong đó đất ở nông thôn 374,2 m2, đất trồng cây lâu năm 0 m2."
+      ],
+      "area_origin_breakdown": {
+        "giao_dat_co_thu_tien": "10,7 m2",
+        "giao_dat_khong_thu_tien": "363,5 m2"
+      },
+      "coordinate_normalization": "Coordinate values kept as supplied in OCR text. Some X values may be missing a digit compared with the first rows and should be reviewed against the image if final coordinate accuracy is required.",
+      "ocr_uncertain_text": {
+        "history_15_09_2025": "OCR text reads 'CACO 28: 034/6500-7169' and address 'thôn Đông Châu, xã Tiên Yên'; these are noisy and preserved only as a review note.",
+        "so_vao_so_cap": "OCR text reads CH.-02330; normalized to CH-02330."
+      }
+    }
+  }
+}

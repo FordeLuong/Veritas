@@ -1,0 +1,292 @@
+﻿sample_id,path,status,expected,predicted,match_reason,similarity,cer,car,wer
+CN_687_688_TN,thong_tin_gcn.so_vao_so_cap,missing,CH - 00814/3,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_687_688_TN,thong_tin_gcn.ngay_ky_cap,incorrect,16/05/2024,18/05/2024,different_or_invalid_date,0.9000,0.1000,0.9000,1.0000
+CN_687_688_TN,thua_dat.thua_dat_so,incorrect,09,148,different_primary_number,0.0000,1.5000,-0.5000,1.0000
+CN_687_688_TN,thua_dat.dien_tich_do_dac_moi,empty,,,both_blank,1.0000,,,
+CN_687_688_TN,bang_toa_do_goc_ranh.he_toa_do,empty,,,both_blank,1.0000,,,
+CN_687_688_TN,thua_dat.chi_tiet_su_dung[0].dien_tich,missing,320 m2,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_687_688_TN,thua_dat.chi_tiet_su_dung[1].dien_tich,missing,"1726,9 m2",,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_689_690_TN,thong_tin_gcn.so_vao_so_cap,incorrect,CH-018/02,CH-319,different_certificate_identifier,0.5333,0.5556,0.4444,1.0000
+CN_689_690_TN,thua_dat.dien_tich_do_dac_moi,empty,,,both_blank,1.0000,,,
+CN_689_690_TN,bang_toa_do_goc_ranh.he_toa_do,unexpected,,VN-2000,missing_or_unexpected_value,0.0000,,,
+CN_689_690_TN,thua_dat.chi_tiet_su_dung[0].thoi_han,missing,Ổn định lâu dài,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_689_690_TN,thua_dat.chi_tiet_su_dung[1].muc_dich,incorrect,Đất trồng cây lâu năm,Đất ở nông thôn,different_land_purpose_code,0.5000,0.6667,0.3333,0.8000
+CN_689_690_TN,thua_dat.chi_tiet_su_dung[1].thoi_han,missing,50 năm kể từ ngày ký,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_697_CD,thong_tin_gcn.so_vao_so_cap,missing,CH00205,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_697_CD,thong_tin_gcn.ngay_ky_cap,missing,24/12/2019,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_697_CD,thong_tin_gcn.co_quan_cap,incorrect,ỦY BAN NHÂN DÂN HUYỆN TIÊN YÊN,"tỉnh Quảng Ninh
+Bà Lương Thị Rỗi
+Si",different,0.2769,0.9667,0.0333,1.1429
+CN_697_CD,thua_dat.dien_tich_do_dac_moi,empty,,,both_blank,1.0000,,,
+CN_697_CD,chu_so_huu[1].ho_ten,missing,LƯƠNG THỊ RỐI,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_697_CD,chu_so_huu[1].nam_sinh,missing,1970,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_697_CD,chu_so_huu[1].cmnd_so,missing,100513688,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_697_CD,chu_so_huu[1].dia_chi_thuong_tru,missing,"Thôn Hạ, xã Đồng Rui, huyện Tiên Yên, tỉnh Quảng Ninh",,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_697_CD,thua_dat.chi_tiet_su_dung[1].dien_tich,incorrect,"254,7 m2","399,0 m2",different_area_number,0.5000,0.5000,0.5000,0.5000
+CN_699_700_TN,thong_tin_gcn.so_vao_so_cap,incorrect,CH-00481,CH-484.15,different_certificate_identifier,0.7059,0.5000,0.5000,1.0000
+CN_699_700_TN,thua_dat.dien_tich_do_dac_moi,empty,,,both_blank,1.0000,,,
+CN_699_700_TN,bang_toa_do_goc_ranh.he_toa_do,empty,,,both_blank,1.0000,,,
+CN_699_700_TN,thua_dat.chi_tiet_su_dung[0].muc_dich,incorrect,Đất ở tại đô thị,"Huyện Tiên Yên, tỉnh Quảng Ninh. Diện tích",different,0.3158,2.1875,-1.1875,1.6000
+CN_699_700_TN,thua_dat.chi_tiet_su_dung[0].thoi_han,missing,Lâu dài,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_710_CD,thong_tin_gcn.so_vao_so_cap,missing,CH-144,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_710_CD,thua_dat.dien_tich_do_dac_moi,empty,,,both_blank,1.0000,,,
+CN_710_CD,bang_toa_do_goc_ranh.he_toa_do,empty,,,both_blank,1.0000,,,
+CN_710_CD,thua_dat.chi_tiet_su_dung[0].muc_dich,incorrect,Đất ở,Đất trồng cây nàm,different,0.4545,2.6000,-1.6000,1.5000
+CN_710_CD,thua_dat.chi_tiet_su_dung[0].thoi_han,incorrect,Lâu dài,Đến ngày 17/3/2003,different_term_date,0.1600,2.2857,-1.2857,1.5000
+CN_710_CD,thua_dat.chi_tiet_su_dung[1].muc_dich,incorrect,Đất trồng cây lâu năm,Thời dụng đất,different,0.1765,0.8571,0.1429,1.0000
+CN_710_CD,thua_dat.chi_tiet_su_dung[1].dien_tich,incorrect,"1214,9 m2","214,9 m2",different_area_number,0.9412,0.1111,0.8889,0.5000
+CN_714_CD,thong_tin_gcn.so_vao_so_cap,missing,CH-067/02,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_714_CD,thong_tin_gcn.ngay_ky_cap,incorrect,15/06/2021,04/06/2021,different_or_invalid_date,0.8000,0.2000,0.8000,1.0000
+CN_714_CD,thong_tin_gcn.co_quan_cap,incorrect,ỦY BAN NHÂN DÂN HUYỆN TIÊN YÊN,"HUYỆN TIÊN YÊN
+KT",different,0.5957,0.6333,0.3667,0.7143
+CN_714_CD,thua_dat.dien_tich_do_dac_moi,empty,,,both_blank,1.0000,,,
+CN_714_CD,thua_dat.hinh_thuc_su_dung,incorrect,"Riêng: 180,1 m2; chung: Không",180.1 Không,missing_rieng,0.5946,0.6552,0.3448,0.8000
+CN_714_CD,bang_toa_do_goc_ranh.he_toa_do,unexpected,,VN-2000,missing_or_unexpected_value,0.0000,,,
+CN_714_CD,thua_dat.chi_tiet_su_dung[0].thoi_han,missing,Ổn định lâu dài,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_714_CD,thua_dat.chi_tiet_su_dung[1].dien_tich,incorrect,"90,2 m2","89,92 m2",different_area_number,0.8000,0.4286,0.5714,0.5000
+CN_714_CD,thua_dat.chi_tiet_su_dung[1].thoi_han,missing,Đến 15/06/2054,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_715_CD,thong_tin_gcn.so_vao_so_cap,missing,CH00273,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_715_CD,thong_tin_gcn.ngay_ky_cap,incorrect,21/12/2017,34/12/2019,different_or_invalid_date,0.7000,0.3000,0.7000,1.0000
+CN_715_CD,thua_dat.dien_tich_do_dac_moi,empty,,,both_blank,1.0000,,,
+CN_715_CD,thua_dat.nguon_goc,missing,Công nhận QSDĐ như giao đất không thu tiền sử dụng đất,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_715_CD,chu_so_huu[1].ho_ten,missing,LÊ THỊ NGUYÊN,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_715_CD,chu_so_huu[1].nam_sinh,missing,1964,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_715_CD,chu_so_huu[1].cmnd_so,missing,031164003477,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_715_CD,chu_so_huu[1].dia_chi_thuong_tru,missing,"Thôn Bồn, xã Đồng Rui, huyện Tiên Yên, tỉnh Quảng Ninh",,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_715_CD,thua_dat.chi_tiet_su_dung[0].muc_dich,incorrect,Đất ở tại nông thôn,Đất trông cây năm,different,0.5556,0.6316,0.3684,0.8000
+CN_715_CD,thua_dat.chi_tiet_su_dung[1].thoi_han,incorrect,Đến 31/12/2069,Lâu dài,different_term_date,0.0952,0.9286,0.0714,1.0000
+CN_717_TN,thong_tin_gcn.so_vao_so_cap,missing,CH-01950,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_717_TN,thong_tin_gcn.ngay_ky_cap,missing,07/12/2017,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_717_TN,thua_dat.thua_dat_so,missing,02 thửa,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_717_TN,thua_dat.dien_tich_phap_ly,incorrect,"383,3 m2",383 m2,different_area_number,0.8571,0.2500,0.7500,0.5000
+CN_717_TN,thua_dat.dien_tich_do_dac_moi,empty,,,both_blank,1.0000,,,
+CN_717_TN,thua_dat.nguon_goc,incorrect,Nhận chuyển nhượng đất được công nhận QSD đất như giao đất không thu tiền,17/8/2065,different,0.0488,1.0000,0.0000,1.0000
+CN_717_TN,bang_toa_do_goc_ranh.he_toa_do,unexpected,,VN-2000,missing_or_unexpected_value,0.0000,,,
+CN_717_TN,thua_dat.chi_tiet_su_dung[0].dien_tich,incorrect,"383,3 m2",383 m2,different_area_number,0.8571,0.2500,0.7500,0.5000
+CN_717_TN,thua_dat.chi_tiet_su_dung[0].thoi_han,missing,17/08/2065,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_723_TA,thong_tin_gcn.so_vao_so_cap,missing,CH00594,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_723_TA,thua_dat.dia_chi,incorrect,Thôn Bốn,thửa đất,different,0.3750,0.7500,0.2500,1.0000
+CN_723_TA,thua_dat.dien_tich_do_dac_moi,empty,,,both_blank,1.0000,,,
+CN_723_TA,bang_toa_do_goc_ranh.he_toa_do,unexpected,,VN-2000,missing_or_unexpected_value,0.0000,,,
+CN_723_TA,chu_so_huu[1].dia_chi_thuong_tru,incorrect,"Hồng Thạch A, phường Cẩm Thạch, thành phố Cẩm Phả, tỉnh Quảng Ninh","Hông Thạch phường Cẩm Thành phố, Cẩm Phả tinh Quảng Số CMND: 100567731, cấp ngày 02/11/2006, tại Công an Quảng Ninh",different,0.6111,1.0455,-0.0455,1.3077
+CN_723_TA,thua_dat.chi_tiet_su_dung[0].muc_dich,incorrect,LUC,"Bản đồ số, địa chỉ thửa đất, diện tích, ngày tháng",different,0.0755,16.6667,-15.6667,11.0000
+CN_723_TA,thua_dat.chi_tiet_su_dung[0].dien_tich,incorrect,"2168,0 m2",", m2",different_area_number,0.6154,0.5556,0.4444,0.5000
+CN_723_TA,thua_dat.chi_tiet_su_dung[0].thoi_han,missing,10/2016,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_724_TA,thong_tin_gcn.so_vao_so_cap,missing,CH00594,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_724_TA,thua_dat.thua_dat_so,missing,7 thửa,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_724_TA,thua_dat.dien_tich_do_dac_moi,empty,,,both_blank,1.0000,,,
+CN_724_TA,bang_toa_do_goc_ranh.he_toa_do,unexpected,,VN-2000,missing_or_unexpected_value,0.0000,,,
+CN_724_TA,chu_so_huu[1].ho_ten,incorrect,VŨ THỊ HÀNG,VÃ THỊ HẰNG,different_name,0.9091,0.1818,0.8182,0.6667
+CN_724_TA,thua_dat.chi_tiet_su_dung[0].muc_dich,missing,LUC,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_724_TA,thua_dat.chi_tiet_su_dung[0].dien_tich,missing,"2168,0 m2",,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_724_TA,thua_dat.chi_tiet_su_dung[0].thoi_han,missing,10/2016,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_736_CD,thua_dat.to_ban_do_so,missing,Khu quy hoạch khu dân cư sau Chi cục thuế,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_736_CD,thua_dat.dien_tich_do_dac_moi,empty,,,both_blank,1.0000,,,
+CN_736_CD,bang_toa_do_goc_ranh.he_toa_do,empty,,,both_blank,1.0000,,,
+CN_737_CD,thong_tin_gcn.so_vao_so_cap,missing,CH-H-18,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_737_CD,thong_tin_gcn.ngay_ky_cap,missing,12/05/2010,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_737_CD,thua_dat.thua_dat_so,empty,,,both_blank,1.0000,,,
+CN_737_CD,thua_dat.to_ban_do_so,empty,,,both_blank,1.0000,,,
+CN_737_CD,thua_dat.dien_tich_do_dac_moi,empty,,,both_blank,1.0000,,,
+CN_737_CD,bang_toa_do_goc_ranh.he_toa_do,empty,,,both_blank,1.0000,,,
+CN_738_739_740_TN,thong_tin_gcn.so_vao_so_cap,missing,CH-00096,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_738_739_740_TN,thua_dat.dien_tich_do_dac_moi,empty,,,both_blank,1.0000,,,
+CN_738_739_740_TN,thua_dat.nguon_goc,missing,Công nhận QSDĐ như giao đất không thu tiền sử dụng đất,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_738_739_740_TN,bang_toa_do_goc_ranh.he_toa_do,unexpected,,VN-2000,missing_or_unexpected_value,0.0000,,,
+CN_738_739_740_TN,chu_so_huu[0].ho_ten,incorrect,NGUYỄN XUÂN HỢP,NGUYỄN XUÂN HỢP (NGUYỄN VĂN HỢP),different_name,0.6667,1.1333,-0.1333,1.0000
+CN_738_739_740_TN,thua_dat.chi_tiet_su_dung[0].dien_tich,incorrect,270 m2,"168,7 m2",different_area_number,0.5714,0.8333,0.1667,0.5000
+CN_738_739_740_TN,thua_dat.chi_tiet_su_dung[1].muc_dich,missing,Đất trồng cây lâu năm,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_738_739_740_TN,thua_dat.chi_tiet_su_dung[1].dien_tich,missing,"168,7 m2",,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_738_739_740_TN,thua_dat.chi_tiet_su_dung[1].thoi_han,missing,50 năm,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_741_742_TN,thong_tin_gcn.so_vao_so_cap,incorrect,CH-02220,CH-2222.0,different_certificate_identifier,0.8235,0.2500,0.7500,1.0000
+CN_741_742_TN,thua_dat.dien_tich_do_dac_moi,empty,,,both_blank,1.0000,,,
+CN_741_742_TN,bang_toa_do_goc_ranh.he_toa_do,empty,,,both_blank,1.0000,,,
+CN_741_742_TN,thua_dat.chi_tiet_su_dung[0].thoi_han,incorrect,Lâu dài,21/8/2053,different_term_date,0.1250,1.2857,-0.2857,1.0000
+CN_743_CD,thong_tin_gcn.so_phat_hanh,missing,DB 308442,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_743_CD,thua_dat.thua_dat_so,incorrect,520,574676,different_primary_number,0.2222,1.6667,-0.6667,1.0000
+CN_743_CD,thua_dat.dien_tich_do_dac_moi,empty,,,both_blank,1.0000,,,
+CN_743_CD,thua_dat.chi_tiet_su_dung[0].thoi_han,missing,Lâu dài,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_743_CD,thua_dat.chi_tiet_su_dung[1].thoi_han,incorrect,Đến ngày 01/07/2064,Lâu dài,different_term_date,0.1538,0.8947,0.1053,1.0000
+CN_745_746_TN,thong_tin_gcn.so_phat_hanh,incorrect,DH 599252,DH 599452,different_certificate_identifier,0.8889,0.1111,0.8889,0.5000
+CN_745_746_TN,thua_dat.to_ban_do_so,missing,34,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_745_746_TN,thua_dat.dien_tich_phap_ly,incorrect,"25087,6 m2",250876 m2,different_area_number,0.9474,0.1000,0.9000,0.5000
+CN_745_746_TN,thua_dat.dien_tich_do_dac_moi,empty,,,both_blank,1.0000,,,
+CN_745_746_TN,bang_toa_do_goc_ranh.he_toa_do,empty,,,both_blank,1.0000,,,
+CN_745_746_TN,chu_so_huu[0].ho_ten,incorrect,LÝ VĂN NAM,THỊ MÚI,different_name,0.2353,0.9000,0.1000,1.0000
+CN_745_746_TN,chu_so_huu[0].nam_sinh,incorrect,1980,1986,different,0.7500,0.2500,0.7500,1.0000
+CN_745_746_TN,chu_so_huu[0].cmnd_so,incorrect,020080000911,022186007213,different_identifier_digits,0.4167,0.5000,0.5000,1.0000
+CN_745_746_TN,chu_so_huu[1].ho_ten,incorrect,LƯU THỊ MÚI,LÝ VĂN NAM,different_name,0.3810,0.7273,0.2727,1.0000
+CN_745_746_TN,chu_so_huu[1].nam_sinh,incorrect,1986,1980,different,0.7500,0.2500,0.7500,1.0000
+CN_745_746_TN,chu_so_huu[1].cmnd_so,incorrect,02186007213,020080000911,different_identifier_digits,0.4348,0.5455,0.4545,1.0000
+CN_749_750_TN,thong_tin_gcn.so_phat_hanh,incorrect,CU 49909,CU 499009,different_certificate_identifier,0.9412,0.1250,0.8750,0.5000
+CN_749_750_TN,thong_tin_gcn.so_vao_so_cap,incorrect,CH-003820,CH-330,different_certificate_identifier,0.5333,0.4444,0.5556,1.0000
+CN_749_750_TN,thua_dat.dien_tich_do_dac_moi,empty,,,both_blank,1.0000,,,
+CN_749_750_TN,bang_toa_do_goc_ranh.he_toa_do,unexpected,,VN-2000,missing_or_unexpected_value,0.0000,,,
+CN_749_750_TN,thua_dat.chi_tiet_su_dung[1].muc_dich,incorrect,Đất trồng cây lâu năm,Đất ở,different,0.3846,0.8095,0.1905,0.8000
+CN_749_750_TN,thua_dat.chi_tiet_su_dung[1].thoi_han,incorrect,50 năm,Lâu dài,different,0.3077,1.0000,0.0000,1.0000
+CN_761_ST,thong_tin_gcn.ngay_ky_cap,incorrect,06/12/2021,06/12/2024,different_or_invalid_date,0.9000,0.1000,0.9000,1.0000
+CN_761_ST,thua_dat.dien_tich_do_dac_moi,empty,,,both_blank,1.0000,,,
+CN_761_ST,bang_toa_do_goc_ranh.he_toa_do,unexpected,,VN-2000,missing_or_unexpected_value,0.0000,,,
+CN_768_769_TN,thua_dat.dien_tich_do_dac_moi,empty,,,both_blank,1.0000,,,
+CN_768_769_TN,thua_dat.chi_tiet_su_dung[0].muc_dich,incorrect,Đất ở tại nông thôn,"Thôn Hội Phố, xã Đông Hải, huyện Tiên Yên, tỉnh Quảng Ninh. Diện tích",different,0.2759,3.0526,-2.0526,2.8000
+CN_768_769_TN,thua_dat.chi_tiet_su_dung[0].dien_tich,incorrect,"200,0 m2","1657,2 m2",different_area_number,0.4706,0.6250,0.3750,0.5000
+CN_768_769_TN,thua_dat.chi_tiet_su_dung[0].thoi_han,missing,Lâu dài,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_768_769_TN,thua_dat.chi_tiet_su_dung[1].thoi_han,incorrect,Đến ngày 01/07/2064,Lâu dài,different_term_date,0.1538,0.8947,0.1053,1.0000
+CN_771_CD,thong_tin_gcn.so_vao_so_cap,missing,CH 00106,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_771_CD,thong_tin_gcn.ngay_ky_cap,missing,01/05/2021,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_771_CD,thua_dat.thua_dat_so,incorrect,75,167,different_primary_number,0.4000,1.5000,-0.5000,1.0000
+CN_771_CD,thua_dat.dien_tich_do_dac_moi,empty,,,both_blank,1.0000,,,
+CN_771_CD,bang_toa_do_goc_ranh.he_toa_do,unexpected,,VN-2000,missing_or_unexpected_value,0.0000,,,
+CN_771_CD,thua_dat.chi_tiet_su_dung[1].thoi_han,incorrect,01/07/2064,Đât ở nông thôn: Lâu dài; Đất trồng cây lâu năm trong giới HLE thôn trồng trồng Nhà,different_term_date,0.0440,8.3000,-7.3000,18.0000
+CN_779_CD,thong_tin_gcn.so_vao_so_cap,missing,CH 00255,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_779_CD,thong_tin_gcn.ngay_ky_cap,incorrect,17/12/2016,14/12/2016,different_or_invalid_date,0.9000,0.1000,0.9000,1.0000
+CN_779_CD,thua_dat.thua_dat_so,empty,,,both_blank,1.0000,,,
+CN_779_CD,thua_dat.to_ban_do_so,empty,,,both_blank,1.0000,,,
+CN_779_CD,thua_dat.dia_chi,missing,"Thôn Đầm Đề, xã Đông Ngũ, huyện Tiên Yên, tỉnh Quảng Ninh",,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_779_CD,thua_dat.dien_tich_do_dac_moi,empty,,,both_blank,1.0000,,,
+CN_779_CD,thua_dat.nguon_goc,missing,Nhận tặng cho quyền sử dụng đất,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_779_CD,bang_toa_do_goc_ranh.he_toa_do,empty,,,both_blank,1.0000,,,
+CN_779_CD,chu_so_huu[0].dia_chi_thuong_tru,incorrect,"Thôn Đầm Đề, xã Đông Ngũ, huyện Tiên Yên, Quảng Ninh","Năm sinh: 1985; CMND số: 101002891, cấp tai CA Quảng Ninh",different,0.4340,0.8077,0.1923,0.8182
+CN_779_CD,chu_so_huu[1].nam_sinh,empty,,,both_blank,1.0000,,,
+CN_779_CD,chu_so_huu[1].cmnd_so,empty,,,both_blank,1.0000,,,
+CN_779_CD,thua_dat.chi_tiet_su_dung[0].muc_dich,missing,Đất ở,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_779_CD,thua_dat.chi_tiet_su_dung[0].dien_tich,missing,100 m2,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_779_CD,thua_dat.chi_tiet_su_dung[0].thoi_han,missing,Lâu dài,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_779_CD,thua_dat.chi_tiet_su_dung[1].muc_dich,missing,Đất vườn,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_779_CD,thua_dat.chi_tiet_su_dung[1].dien_tich,missing,40 m2,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_779_CD,thua_dat.chi_tiet_su_dung[1].thoi_han,missing,Lâu dài,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_780_781_TN_CN,thong_tin_gcn.so_vao_so_cap,missing,CH-78,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_780_781_TN_CN,thua_dat.dien_tich_do_dac_moi,empty,,,both_blank,1.0000,,,
+CN_780_781_TN_CN,bang_toa_do_goc_ranh.he_toa_do,empty,,,both_blank,1.0000,,,
+CN_780_781_TN_CN,chu_so_huu[0].ho_ten,incorrect,TĂNG VĂN HOÀNG,HOÀNG THỊ PHÙNG,different_name,0.3448,0.6429,0.3571,1.0000
+CN_780_781_TN_CN,chu_so_huu[0].nam_sinh,missing,1977,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_780_781_TN_CN,chu_so_huu[0].cmnd_so,incorrect,100636217,101047862,different_identifier_digits,0.5556,0.6667,0.3333,1.0000
+CN_780_781_TN_CN,chu_so_huu[1].ho_ten,incorrect,HOÀNG THỊ PHÙNG,TANG VĂR HOÈNG,different_name,0.4828,0.6000,0.4000,1.0000
+CN_780_781_TN_CN,chu_so_huu[1].cmnd_so,missing,101047862,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_780_781_TN_CN,thua_dat.chi_tiet_su_dung[0].dien_tich,incorrect,400 m2,1600 m2,different_area_number,0.7692,0.3333,0.6667,0.5000
+CN_780_781_TN_CN,thua_dat.chi_tiet_su_dung[1].muc_dich,missing,Đất trồng cây hàng năm khác,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_780_781_TN_CN,thua_dat.chi_tiet_su_dung[1].dien_tich,missing,"564,63 m2",,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_780_781_TN_CN,thua_dat.chi_tiet_su_dung[1].thoi_han,missing,Đến tháng 06/2062,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_783_CD,thong_tin_gcn.so_vao_so_cap,incorrect,CH - 00052/QDSD,CH-02574,different_certificate_identifier,0.4762,0.6667,0.3333,1.0000
+CN_783_CD,thong_tin_gcn.co_quan_cap,incorrect,ỦY BAN NHÂN DÂN HUYỆN TIÊN YÊN,UBND CỦA UBND XÃ TIÊN EĂNGG-CNOÀN 3@]3 ĐỘNG ĐỂ OMM QUAN,different,0.2857,1.4333,-0.4333,1.5714
+CN_783_CD,thua_dat.dien_tich_do_dac_moi,empty,,,both_blank,1.0000,,,
+CN_783_CD,thua_dat.chi_tiet_su_dung[0].muc_dich,incorrect,Đất trồng cây hàng năm khác,Đất không rõ mục đích,different,0.4583,0.6296,0.3704,0.8333
+CN_783_CD,thua_dat.chi_tiet_su_dung[0].dien_tich,incorrect,"388,2 m2","278,7 m2",different_area_number,0.6250,0.3750,0.6250,0.5000
+CN_783_CD,thua_dat.chi_tiet_su_dung[0].thoi_han,missing,Đến tháng 12/2015,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_784_TA,thong_tin_gcn.so_vao_so_cap,missing,CH-02330,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_784_TA,thua_dat.dien_tich_do_dac_moi,empty,,,both_blank,1.0000,,,
+CN_784_TA,thua_dat.chi_tiet_su_dung[0].dien_tich,incorrect,"374,2 m2",372 m2,different_area_number,0.8571,0.2500,0.7500,0.5000
+CN_784_TA,thua_dat.chi_tiet_su_dung[0].thoi_han,incorrect,Lâu dài,dung: Công nhân QSD ư nhà nước giao thu tiên với diên tích 10.7 mđất không tiên với diên tích là 363.5 m2 ở,different,0.0531,14.5714,-13.5714,12.0000
+CN_785_TA,thua_dat.dien_tich_do_dac_moi,empty,,,both_blank,1.0000,,,
+CN_785_TA,thua_dat.chi_tiet_su_dung[0].dien_tich,incorrect,"374,2 m2",302 m2,different_area_number,0.7143,0.3750,0.6250,0.5000
+CN_785_TA,thua_dat.chi_tiet_su_dung[0].thoi_han,incorrect,Lâu dài,Thời han sử dụng đất gốc dung Công nhân QSD đất như nhà nước giao tiển với diện tích là 10.7 không diê Jà 363.5 m2?đất ở,different,0.0945,16.4286,-15.4286,13.5000
+CN_786_TA,thong_tin_gcn.so_vao_so_cap,missing,CH-02330,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_786_TA,thua_dat.dien_tich_do_dac_moi,empty,,,both_blank,1.0000,,,
+CN_787_TC,thong_tin_gcn.so_vao_so_cap,incorrect,CH-02330,CH-2231.0,different_certificate_identifier,0.7059,0.3750,0.6250,1.0000
+CN_787_TC,thua_dat.dien_tich_do_dac_moi,empty,,,both_blank,1.0000,,,
+CN_787_TC,bang_toa_do_goc_ranh.he_toa_do,unexpected,,VN-2000,missing_or_unexpected_value,0.0000,,,
+CN_787_TC,chu_so_huu[0].ho_ten,incorrect,PHẠM THỊ BÉ,"PHẠM THỊ BÉ, SINH NĂM",different_name,0.6875,0.9091,0.0909,1.0000
+CN_788_789_790_TN,thong_tin_gcn.so_vao_so_cap,incorrect,CH-02821,CH-028.24,different_certificate_identifier,0.8235,0.2500,0.7500,1.0000
+CN_788_789_790_TN,thong_tin_gcn.ngay_ky_cap,incorrect,15/11/2017,15/04/2017,different_or_invalid_date,0.8000,0.2000,0.8000,1.0000
+CN_788_789_790_TN,thua_dat.dien_tich_do_dac_moi,empty,,,both_blank,1.0000,,,
+CN_788_789_790_TN,bang_toa_do_goc_ranh.he_toa_do,empty,,,both_blank,1.0000,,,
+CN_788_789_790_TN,chu_so_huu[0].ho_ten,incorrect,PHẠM ĐỨC VĂN,TRẦN THỊ TUYẾT,different_name,0.1538,1.0000,0.0000,1.0000
+CN_788_789_790_TN,chu_so_huu[0].cmnd_so,incorrect,037083002034,02218300244,different_identifier_digits,0.6087,0.4167,0.5833,1.0000
+CN_788_789_790_TN,chu_so_huu[1].ho_ten,missing,TRẦN THỊ TUYẾT,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_788_789_790_TN,chu_so_huu[1].nam_sinh,missing,1985,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_788_789_790_TN,chu_so_huu[1].cmnd_so,missing,022183002444,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_788_789_790_TN,chu_so_huu[1].dia_chi_thuong_tru,missing,"Thôn Trường Tiến, xã Hải Lạng, huyện Tiên Yên, tỉnh Quảng Ninh",,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_788_789_790_TN,thua_dat.chi_tiet_su_dung[0].dien_tich,incorrect,69 m2,595 m2,different_area_number,0.7273,0.4000,0.6000,0.5000
+CN_788_789_790_TN,thua_dat.chi_tiet_su_dung[0].thoi_han,incorrect,Lâu dài,Đất ở dài: Đất trông cây hàng năm khác 30/12/2053,different_term_date,0.1818,6.4286,-5.4286,5.0000
+CN_788_789_790_TN,thua_dat.chi_tiet_su_dung[1].muc_dich,missing,Đất trồng cây hàng năm khác,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_788_789_790_TN,thua_dat.chi_tiet_su_dung[1].dien_tich,missing,"529,5 m2",,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_788_789_790_TN,thua_dat.chi_tiet_su_dung[1].thoi_han,missing,30/12/2053,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_799_CD,thong_tin_gcn.so_vao_so_cap,missing,CH-48,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_799_CD,thong_tin_gcn.co_quan_cap,incorrect,ỦY BAN NHÂN DÂN HUYỆN TIÊN YÊN,UỶ BAN NHÂN DÂN HUYỆIN TIÊN YÊX N X T M.,different,0.8696,0.4000,0.6000,1.0000
+CN_799_CD,thua_dat.thua_dat_so,empty,,,both_blank,1.0000,,,
+CN_799_CD,thua_dat.to_ban_do_so,unexpected,,2,missing_or_unexpected_value,0.0000,,,
+CN_799_CD,thua_dat.dien_tich_do_dac_moi,empty,,,both_blank,1.0000,,,
+CN_799_CD,bang_toa_do_goc_ranh.he_toa_do,empty,,,both_blank,1.0000,,,
+CN_799_CD,chu_so_huu[0].ho_ten,incorrect,QUÁCH THỊ THÙY,ĐPÀN VÉN PBÚ NẲM,different_name,0.1333,1.0714,-0.0714,1.3333
+CN_799_CD,chu_so_huu[0].cmnd_so,incorrect,100868579,151614391,different_identifier_digits,0.3333,0.7778,0.2222,1.0000
+CN_799_CD,chu_so_huu[1].ho_ten,missing,ĐOÀN VĂN PHÚ,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_799_CD,chu_so_huu[1].nam_sinh,missing,1987,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_799_CD,chu_so_huu[1].cmnd_so,missing,151614391,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_799_CD,chu_so_huu[1].dia_chi_thuong_tru,missing,"Thôn Sản Sẻ Đông, xã Đông Ngũ, huyện Tiên Yên, tỉnh Quảng Ninh",,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_803_CD,thong_tin_gcn.so_vao_so_cap,missing,CH-00239,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_803_CD,thong_tin_gcn.ngay_ky_cap,missing,24/09/2015,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_803_CD,thong_tin_gcn.co_quan_cap,incorrect,ỦY BAN NHÂN DÂN HUYỆN TIÊN YÊN,ỦY BAN NHÂN DÂN HUYỆN TIÊU K. CHÚ TỊCH,different,0.7761,0.4000,0.6000,0.5714
+CN_803_CD,thua_dat.thua_dat_so,empty,,,both_blank,1.0000,,,
+CN_803_CD,thua_dat.to_ban_do_so,empty,,,both_blank,1.0000,,,
+CN_803_CD,thua_dat.dien_tich_phap_ly,incorrect,"68,7 m2",75 m2,different_area_number,0.6667,0.5714,0.4286,0.5000
+CN_803_CD,thua_dat.dien_tich_do_dac_moi,empty,,,both_blank,1.0000,,,
+CN_803_CD,bang_toa_do_goc_ranh.he_toa_do,empty,,,both_blank,1.0000,,,
+CN_803_CD,thua_dat.chi_tiet_su_dung[0].muc_dich,missing,Đất ở tại nông thôn,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_803_CD,thua_dat.chi_tiet_su_dung[0].dien_tich,missing,"68,7 m2",,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_803_CD,thua_dat.chi_tiet_su_dung[0].thoi_han,missing,Lâu dài,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_817_CD,thong_tin_gcn.so_vao_so_cap,incorrect,CH-02689,CH-851004.00,different_certificate_identifier,0.4000,1.0000,0.0000,1.0000
+CN_817_CD,thua_dat.to_ban_do_so,missing,72,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_817_CD,thua_dat.dien_tich_do_dac_moi,empty,,,both_blank,1.0000,,,
+CN_817_CD,chu_so_huu[0].ho_ten,incorrect,VŨ VĂN HOÀNG,HOÀNG VĂN HIỀN (SINH NĂM,different_name,0.4000,1.4167,-0.4167,1.3333
+CN_817_CD,chu_so_huu[0].nam_sinh,incorrect,1990,1988,different,0.5000,0.5000,0.5000,1.0000
+CN_817_CD,chu_so_huu[0].cmnd_so,incorrect,101087782,022088006177,different_identifier_digits,0.4762,1.1111,-0.1111,1.0000
+CN_817_CD,chu_so_huu[0].dia_chi_thuong_tru,incorrect,"Thôn Đông Châu, xã Tiên Lãng, huyện Tiên Yên, tỉnh Quảng Ninh","ông Hoàng Văn Hiền (Sinh năm: 1988); CCCD: 022088006177) cùng vợ là Nguyễn Thùy Linh (Sinh năm: 1994); CMND: 101204265, Tên Yên, tỉnh Quảng Ninh",different,0.4845,1.7049,-0.7049,1.7500
+CN_817_CD,chu_so_huu[1].ho_ten,incorrect,CHIU THỊ THU,VŨ VĂN HOÀNG,different_name,0.2500,1.0000,0.0000,1.0000
+CN_817_CD,chu_so_huu[1].nam_sinh,incorrect,1992,1990,different,0.7500,0.2500,0.7500,1.0000
+CN_817_CD,chu_so_huu[1].cmnd_so,incorrect,101087367,101087782,different_identifier_digits,0.7778,0.3333,0.6667,1.0000
+CN_825_CD,thua_dat.dia_chi,incorrect,"Thôn Thác Bưởi 1, xã Tiên Lãng, huyện Tiên Yên, tỉnh Quảng Ninh",diện tích,different,0.1944,0.9048,0.0952,1.0000
+CN_825_CD,thua_dat.dien_tich_do_dac_moi,empty,,,both_blank,1.0000,,,
+CN_825_CD,thua_dat.hinh_thuc_su_dung,missing,"Riêng: 1209,6 m2; chung: không m2",,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_825_CD,thua_dat.nguon_goc,incorrect,Công nhận QSDĐ như giao đất không thu tiền sử dụng đất,Có 6 trường hợp cần lưu ý khi đọc các thông tin trong ảnh. Mỗi trường hợp được đánh dấu bằng một số thứ tự và mô tả chi tiết về nội dung của từng trường hợp đó,different,0.3396,2.3519,-1.3519,3.1667
+CN_825_CD,bang_toa_do_goc_ranh.he_toa_do,missing,VN-2000,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_825_CD,chu_so_huu[0].cmnd_so,empty,,,both_blank,1.0000,,,
+CN_825_CD,thua_dat.chi_tiet_su_dung[0].muc_dich,incorrect,Đất trồng cây hàng năm khác,"Ảnh chụp một phần văn bản tiếng Việt, có thể là tài liệu học tập hoặc bài kiểm tra. Nội dung chính của ảnh là mô tả về Thửa đất số 51 và tờ bản đồ số 39. Bên cạnh đó còn liệt kê các thông tin bổ sung như địa chỉ, diện tích, hình thức,,, nguồn gốc . Có 6 trường hợp cần lưu ý khi đọc các thông tin trong ảnh. Mỗi trường hợp được đánh dấu bằng một số thứ tự và mô tả chi tiết về nội dung của từng trường hợp đó",different,0.0326,14.3704,-13.3704,16.1667
+CN_825_CD,thua_dat.chi_tiet_su_dung[0].thoi_han,incorrect,Sử dụng đến 25/06/2017,"Ảnh chụp một phần văn bản tiếng Việt, có thể là tài liệu học tập hoặc bài kiểm tra. Nội dung chính của ảnh là mô tả về Thửa đất số 51 và tờ bản đồ số 39. Bên cạnh đó còn liệt kê các thông tin bổ sung như địa chỉ, diện tích, hình thức sử dụng, mục đích sử dụng, thời hạn sử dụng, nguồn gốc sử dụng. Có 6 trường hợp cần lưu ý khi đọc các thông tin trong ảnh. Mỗi trường hợp được đánh dấu bằng một số thứ tự và mô tả chi tiết về nội dung của từng trường hợp đó",different_term_date,0.0126,20.2727,-19.2727,27.0000
+CN_829_830_TN,thong_tin_gcn.so_vao_so_cap,missing,CH00128,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_829_830_TN,thong_tin_gcn.ngay_ky_cap,missing,31/12/2019,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_829_830_TN,thua_dat.dien_tich_do_dac_moi,empty,,,both_blank,1.0000,,,
+CN_829_830_TN,chu_so_huu[0].ho_ten,incorrect,ĐOÀN QUANG TUẤN,BÙI THỊ HÒA,different_name,0.1538,0.8667,0.1333,1.0000
+CN_829_830_TN,chu_so_huu[0].nam_sinh,incorrect,1968,1974,different,0.5000,0.5000,0.5000,1.0000
+CN_829_830_TN,chu_so_huu[0].cmnd_so,incorrect,101002264,100630050,different_identifier_digits,0.4444,0.7778,0.2222,1.0000
+CN_829_830_TN,chu_so_huu[1].ho_ten,missing,BÙI THỊ HÒA,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_829_830_TN,chu_so_huu[1].nam_sinh,missing,1974,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_829_830_TN,chu_so_huu[1].cmnd_so,missing,100630050,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_829_830_TN,chu_so_huu[1].dia_chi_thuong_tru,missing,"Thôn Thường, xã Đồng Rui, huyện Tiên Yên, tỉnh Quảng Ninh",,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_829_830_TN,thua_dat.chi_tiet_su_dung[1].muc_dich,missing,Đất trồng cây lâu năm,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_829_830_TN,thua_dat.chi_tiet_su_dung[1].dien_tich,missing,"313,9 m2",,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_829_830_TN,thua_dat.chi_tiet_su_dung[1].thoi_han,missing,Đến 31/12/2069,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_840_CD,thong_tin_gcn.so_vao_so_cap,missing,CH 01461,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_840_CD,thua_dat.to_ban_do_so,missing,40,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_840_CD,thua_dat.dien_tich_phap_ly,missing,"651,1 m2",,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_840_CD,thua_dat.dien_tich_do_dac_moi,empty,,,both_blank,1.0000,,,
+CN_840_CD,thua_dat.hinh_thuc_su_dung,incorrect,"Riêng: đất ở 162,2 m2; đất trồng cây lâu năm 488,5 m2; chung: không m2",Đất ở tai nôn sthôl Đất trông,missing_rieng,0.3579,0.8000,0.2000,0.9333
+CN_840_CD,bang_toa_do_goc_ranh.he_toa_do,empty,,,both_blank,1.0000,,,
+CN_840_CD,chu_so_huu[0].ho_ten,incorrect,NGUYỄN VĂN PHẬT,D) HÌNH THỨ,different_name,0.1600,0.8000,0.2000,1.0000
+CN_840_CD,chu_so_huu[0].nam_sinh,missing,1955,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_840_CD,chu_so_huu[0].cmnd_so,missing,190280650,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_840_CD,chu_so_huu[0].dia_chi_thuong_tru,missing,"Thôn Thác Bưởi 1, xã Tiên Lãng, huyện Tiên Yên, tỉnh Quảng Ninh",,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_840_CD,thua_dat.chi_tiet_su_dung[0].dien_tich,missing,"162,2 m2",,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_840_CD,thua_dat.chi_tiet_su_dung[1].muc_dich,missing,Đất trồng cây lâu năm,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_840_CD,thua_dat.chi_tiet_su_dung[1].dien_tich,missing,"488,5 m2",,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_840_CD,thua_dat.chi_tiet_su_dung[1].thoi_han,missing,Sử dụng đến ngày 12/11/2053,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_846_CD,thong_tin_gcn.so_vao_so_cap,missing,CH-00295,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_846_CD,thong_tin_gcn.ngay_ky_cap,incorrect,30/10/2019,20/10/2019,different_or_invalid_date,0.9000,0.1000,0.9000,1.0000
+CN_846_CD,thua_dat.dien_tich_do_dac_moi,empty,,,both_blank,1.0000,,,
+CN_846_CD,thua_dat.nguon_goc,incorrect,Đất ở được Nhà nước công nhận quyền sử dụng đất như giao đất có thu tiền sử dụng đất và đất trồng cây lâu năm được Nhà nước giao đất không thu tiền sử dụng đất,Đất ở được nhà nước công nhận quyền dụng đất như giao đất thu tiền,different_origin_charge_status,0.5867,0.5912,0.4088,0.6216
+CN_846_CD,bang_toa_do_goc_ranh.he_toa_do,unexpected,,VN-2000,missing_or_unexpected_value,0.0000,,,
+CN_846_CD,chu_so_huu[1].cmnd_so,missing,101111164,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_846_CD,thua_dat.chi_tiet_su_dung[1].thoi_han,incorrect,Sử dụng đến ngày 31/12/2053,Lâu dài,different_term_date,0.2353,0.9259,0.0741,1.0000
+CN_849_CD,thong_tin_gcn.so_vao_so_cap,missing,CH-00396/3,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_849_CD,thua_dat.dien_tich_do_dac_moi,empty,,,both_blank,1.0000,,,
+CN_849_CD,thua_dat.nguon_goc,incorrect,Nhà nước công nhận quyền sử dụng đất,= dụng: Nhà nước công nhận,different,0.6102,0.7222,0.2778,0.7500
+CN_849_CD,chu_so_huu[0].ho_ten,incorrect,LÝ NGỌC LIÊN,TÔ DIỂNG,different_name,0.4000,0.8333,0.1667,1.0000
+CN_849_CD,chu_so_huu[0].nam_sinh,incorrect,1973,1974,different,0.7500,0.2500,0.7500,1.0000
+CN_849_CD,chu_so_huu[0].cmnd_so,incorrect,022073002653,022174002582,different_identifier_digits,0.6667,0.4167,0.5833,1.0000
+CN_849_CD,chu_so_huu[0].dia_chi_thuong_tru,missing,"Thôn Thông Nhất, xã Hải Lạng, huyện Tiên Yên, tỉnh Quảng Ninh",,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_849_CD,chu_so_huu[1].ho_ten,incorrect,TÔ THỊ DIÊNG,LÝ NGỌC LIÊN,different_name,0.4167,0.6667,0.3333,1.0000
+CN_849_CD,chu_so_huu[1].nam_sinh,incorrect,1974,1973,different,0.7500,0.2500,0.7500,1.0000
+CN_849_CD,chu_so_huu[1].cmnd_so,incorrect,022174002582,022073002653,different_identifier_digits,0.6667,0.4167,0.5833,1.0000
+CN_850_TN_TA,thong_tin_gcn.ngay_ky_cap,missing,31/04/2020,,missing_or_unexpected_value,0.0000,1.0000,0.0000,1.0000
+CN_850_TN_TA,thua_dat.dien_tich_do_dac_moi,empty,,,both_blank,1.0000,,,
+CN_850_TN_TA,chu_so_huu[0].cmnd_so,incorrect,100445862,00445862,different_identifier_digits,0.9412,0.1111,0.8889,1.0000
+CN_850_TN_TA,chu_so_huu[1].cmnd_so,incorrect,100513463,00513463,different_identifier_digits,0.9412,0.1111,0.8889,1.0000

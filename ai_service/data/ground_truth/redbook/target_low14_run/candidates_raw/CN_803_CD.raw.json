@@ -1,0 +1,353 @@
+{
+  "status": "success",
+  "document_type": "CADASTRAL",
+  "type_confidence": 1.0,
+  "extracted_data": {
+    "thong_tin_gcn": {
+      "so_phat_hanh": "BV 534629",
+      "so_vao_so_cap": null,
+      "ngay_ky_cap": null,
+      "co_quan_cap": "ỦY BAN NHÂN DÂN HUYỆN TIÊU K. CHÚ TỊCH"
+    },
+    "chu_so_huu": [
+      {
+        "ho_ten": "HOÀNG THANH XUÂN",
+        "nam_sinh": 1988,
+        "cmnd_so": "100972635",
+        "dia_chi_thuong_tru": "thôn Đông Mạ, xã Tiên Lãng, huyện Tiên Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_goc": "thôn Đông Mạ, xã Tiên Lãng, huyện Tiên Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_moi": "thôn Đông Mạ, xã Tiên Lãng, huyện Tiên Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_normalized": false
+      },
+      {
+        "ho_ten": "ĐỖ THỊ XIÊM",
+        "nam_sinh": 1989,
+        "cmnd_so": "100972609",
+        "dia_chi_thuong_tru": "thôn Đông Mạ, xã Tỉên, huyện Tiên Yên; tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_goc": "thôn Đông Mạ, xã Tỉên, huyện Tiên Yên; tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_moi": "thôn Đông Mạ, xã Tỉên, huyện Tiên Yên; tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_normalized": false
+      }
+    ],
+    "thua_dat": {
+      "thua_dat_so": null,
+      "to_ban_do_so": null,
+      "dia_chi": "Thôn Đồng Ma, xã Tiên ~ãng, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dia_chi_goc": "Thôn Đồng Ma, xã Tiên ~ãng, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dia_chi_moi": "Thôn Đồng Ma, xã Tiên ~ãng, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dien_tich_phap_ly": "75 m2",
+      "dien_tich_do_dac_moi": null,
+      "hinh_thuc_su_dung": "Riêng: 75 m2; chung: Không",
+      "chi_tiet_su_dung": [],
+      "nguon_goc": "Được tặng cho đất được Nhà nước Công nhận QSDĐ như giao đất tiền sử dụng đất",
+      "wgs84_pos": null
+    },
+    "debug_field_trace": {
+      "thua_dat.to_ban_do_so": {
+        "raw_ocr": {
+          "raw_section_ii_candidate": null
+        },
+        "section_ii_crop": {
+          "regex_candidate": null
+        },
+        "post_process": {
+          "final": null
+        },
+        "issue_phase": "raw_ocr"
+      },
+      "thua_dat.dia_chi": {
+        "raw_ocr": {
+          "raw_section_ii_regex": "Thôn Đổng xã Tiên ~ãng, huyện Tiên Yên tỉnb Quảng Ninh",
+          "raw_section_ii_text_preview": "[RAW_SECTION_II]\nThửa đất, nhà ở và"
+        },
+        "section_ii_crop": {
+          "section_ii_crop_preview": "Thửa đất, nhà ở và",
+          "rejected_section_ii_preview": null,
+          "parcel_regex_candidate": "Thôn Đồng Ma, xã Tiên ~ãng, huyện Tiên Yên, tỉnh Quảng Ninh",
+          "merged_candidate": "Thôn Đồng Ma, xã Tiên ~ãng, huyện Tiên Yên, tỉnh Quảng Ninh"
+        },
+        "post_process": {
+          "dia_chi_goc": "Thôn Đồng Ma, xã Tiên ~ãng, huyện Tiên Yên, tỉnh Quảng Ninh",
+          "dia_chi_moi": "Thôn Đồng Ma, xã Tiên ~ãng, huyện Tiên Yên, tỉnh Quảng Ninh",
+          "final": "Thôn Đồng Ma, xã Tiên ~ãng, huyện Tiên Yên, tỉnh Quảng Ninh"
+        },
+        "issue_phase": "ok"
+      },
+      "thua_dat.dien_tich_phap_ly": {
+        "raw_ocr": {
+          "raw_section_ii_regex": "75 m2",
+          "raw_section_ii_text_preview": "[RAW_SECTION_II]\nThửa đất, nhà ở và"
+        },
+        "section_ii_crop": {
+          "section_ii_crop_preview": "Thửa đất, nhà ở và",
+          "regex_candidate": null,
+          "chi_tiet_area_candidates": []
+        },
+        "post_process": {
+          "sum_from_chi_tiet": null,
+          "final": "75 m2"
+        },
+        "issue_phase": "ok"
+      },
+      "thua_dat.hinh_thuc_su_dung": {
+        "raw_ocr": {
+          "raw_section_ii_regex": "Riêng: 75 m2; chung: Không",
+          "raw_section_ii_text_preview": "[RAW_SECTION_II]\nThửa đất, nhà ở và"
+        },
+        "section_ii_crop": {
+          "section_ii_crop_preview": "Thửa đất, nhà ở và",
+          "regex_candidate": "Riêng: 68,7 m2, - Chung: không đích sử dung đất: Đất ở tai nông thôn"
+        },
+        "post_process": {
+          "normalized": "Riêng: 75 m2; chung: Không",
+          "final": "Riêng: 75 m2; chung: Không"
+        },
+        "issue_phase": "ok"
+      },
+      "thua_dat.chi_tiet_su_dung[0].muc_dich": {
+        "raw_ocr": {
+          "raw_section_ii_regex": null,
+          "raw_section_ii_text_preview": "[RAW_SECTION_II]\nThửa đất, nhà ở và"
+        },
+        "section_ii_crop": {
+          "section_ii_crop_preview": "Thửa đất, nhà ở và",
+          "u_type_candidate": null,
+          "split_parser_details": [],
+          "first_detail_candidate": null
+        },
+        "post_process": {
+          "selection_reason": "legacy_parser",
+          "final_primary_purpose": null,
+          "final_details": []
+        },
+        "issue_phase": "raw_ocr"
+      },
+      "thua_dat.chi_tiet_su_dung[0].dien_tich": {
+        "raw_ocr": {
+          "raw_section_ii_legal_area": "75 m2",
+          "raw_section_ii_detail_areas": []
+        },
+        "section_ii_crop": {
+          "legal_area_candidate": "75 m2",
+          "first_detail_area_candidate": null
+        },
+        "post_process": {
+          "single_purpose_area_inferred": false,
+          "final": null
+        },
+        "issue_phase": "post_process_merge"
+      },
+      "thua_dat.nguon_goc": {
+        "raw_ocr": {
+          "raw_section_ii_candidate": "Đươc tăng cho đất nhà nước Công nhận QSDĐ như giao đất tiền dung đất"
+        },
+        "section_ii_crop": {
+          "vlm_label_raw": "Được tặng cho đất được Nhà nước Công nhận QSDĐ như giao đất tiền sử dụng đất, Nhà",
+          "vlm_label_candidate": "Được tặng cho đất được Nhà nước Công nhận QSDĐ như giao đất tiền sử dụng đất, Nhà",
+          "vlm_label_reject_reason": null,
+          "vlm_after_term_raw": null,
+          "vlm_after_term_candidate": null,
+          "vlm_after_term_reject_reason": "missing",
+          "regex_candidate": "Được tặng cho đất được Nhà nước Công nhận QSDĐ như giao đất tiền sử dụng đất, Nhà"
+        },
+        "post_process": {
+          "selection_reason": "section_ii_vlm_labeled_origin",
+          "final": "Được tặng cho đất được Nhà nước Công nhận QSDĐ như giao đất tiền sử dụng đất"
+        },
+        "issue_phase": "ok"
+      },
+      "nha_o.cap_hang": {
+        "section_ii_crop": {
+          "house_empty_marker": true,
+          "grade_candidate": null
+        },
+        "post_process": {
+          "final": null
+        },
+        "issue_phase": "empty_house_section"
+      }
+    },
+    "nha_o": {
+      "loai_nha": "-/-",
+      "dia_chi": null,
+      "dia_chi_goc": null,
+      "dia_chi_moi": null,
+      "dien_tich_xay_dung_cu": null,
+      "dien_tich_san_cu": null,
+      "dien_tich_xay_dung_moi": null,
+      "dien_tich_san_moi": null,
+      "cap_hang": null,
+      "hinh_thuc_so_huu": null
+    },
+    "bang_toa_do_goc_ranh": {
+      "he_toa_do": null,
+      "diem_chi_tiet": []
+    },
+    "lich_su_bien_dong": [],
+    "consultation_summary": "Sổ đỏ số BV 534629. Chủ sở hữu: HOÀNG THANH XUÂN & ĐỖ THỊ XIÊM. Thửa None, diện tích 75 m2. Tình trạng: Cleared. Biến động gần nhất: Không có...",
+    "mortgage_status": "None"
+  },
+  "vector_point_ids": [
+    "ef17a617-5bb4-435c-939a-43acb5dfce05"
+  ],
+  "processing_time": 104.25791000000001,
+  "latency_breakdown_ms": {
+    "preprocessing": 8091.89,
+    "classification": 0.0,
+    "ocr_engine": 94055.17,
+    "refinement": 0.0,
+    "field_extraction": 687.87,
+    "ai_fallback": 0.0,
+    "ocr_detail": {
+      "crops": [
+        {
+          "cluster_index": 0,
+          "section": "SECTION_IV",
+          "vlm_calls": 1,
+          "status": "refined",
+          "elapsed_ms": 2300.98
+        },
+        {
+          "cluster_index": 1,
+          "section": "SUPPLEMENT",
+          "vlm_calls": 0,
+          "status": "skipped_not_required",
+          "elapsed_ms": 0.0
+        },
+        {
+          "cluster_index": 2,
+          "section": "SUPPLEMENT",
+          "vlm_calls": 0,
+          "status": "skipped_not_required",
+          "elapsed_ms": 0.0
+        },
+        {
+          "cluster_index": 3,
+          "section": "raw",
+          "vlm_calls": 0,
+          "status": "skipped_not_required",
+          "elapsed_ms": 0.0
+        },
+        {
+          "cluster_index": 4,
+          "section": "HEADER",
+          "vlm_calls": 0,
+          "status": "skipped_not_required",
+          "elapsed_ms": 0.0
+        },
+        {
+          "cluster_index": 5,
+          "section": "raw",
+          "vlm_calls": 0,
+          "status": "skipped_not_required",
+          "elapsed_ms": 0.0
+        },
+        {
+          "cluster_index": 6,
+          "section": "SECTION_I",
+          "vlm_calls": 1,
+          "status": "refined",
+          "elapsed_ms": 9491.95
+        },
+        {
+          "cluster_index": 7,
+          "section": "raw",
+          "vlm_calls": 0,
+          "status": "skipped_not_required",
+          "elapsed_ms": 0.0
+        },
+        {
+          "cluster_index": 8,
+          "section": "SECTION_II",
+          "vlm_calls": 2,
+          "status": "refined",
+          "elapsed_ms": 25551.58
+        },
+        {
+          "cluster_index": 9,
+          "section": "SIGNATORY",
+          "vlm_calls": 1,
+          "status": "refined",
+          "elapsed_ms": 7675.11
+        },
+        {
+          "cluster_index": 10,
+          "section": "raw",
+          "vlm_calls": 0,
+          "status": "skipped_not_required",
+          "elapsed_ms": 0.0
+        },
+        {
+          "cluster_index": 11,
+          "section": "raw",
+          "vlm_calls": 0,
+          "status": "skipped_not_required",
+          "elapsed_ms": 0.0
+        }
+      ],
+      "vlm_calls": [
+        {
+          "phase": "crop_refine",
+          "cluster_index": 0,
+          "section": "SECTION_IV",
+          "crop_part": 0,
+          "max_num": 1,
+          "elapsed_ms": 2287.57,
+          "status": "ok"
+        },
+        {
+          "phase": "crop_refine",
+          "cluster_index": 6,
+          "section": "SECTION_I",
+          "crop_part": 0,
+          "max_num": 3,
+          "elapsed_ms": 9444.46,
+          "status": "ok"
+        },
+        {
+          "phase": "crop_refine",
+          "cluster_index": 8,
+          "section": "SECTION_II",
+          "crop_part": 0,
+          "max_num": 3,
+          "elapsed_ms": 15026.24,
+          "status": "ok"
+        },
+        {
+          "phase": "crop_refine",
+          "cluster_index": 8,
+          "section": "SECTION_II",
+          "crop_part": 1,
+          "max_num": 3,
+          "elapsed_ms": 10449.36,
+          "status": "ok"
+        },
+        {
+          "phase": "crop_refine",
+          "cluster_index": 9,
+          "section": "SIGNATORY",
+          "crop_part": 0,
+          "max_num": 3,
+          "elapsed_ms": 7656.71,
+          "status": "ok"
+        },
+        {
+          "phase": "json_pass",
+          "cluster_index": null,
+          "section": "FULL_IMAGE",
+          "crop_part": null,
+          "max_num": 4,
+          "elapsed_ms": 44619.21,
+          "status": "ok"
+        }
+      ],
+      "vlm_call_total": 89483.55,
+      "skipped_cadastral_sections": [
+        "HEADER",
+        "SUPPLEMENT",
+        "raw"
+      ]
+    },
+    "total": 104257.91
+  }
+}

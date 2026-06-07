@@ -1,0 +1,157 @@
+{
+  "sample_id": "CN_737_CD",
+  "source_file": "CN-737_CD.pdf",
+  "document_type": "CADASTRAL",
+  "label_status": "manual_checked_draft",
+  "label_source": "user_supplied_first_two_pages_text",
+  "quality_tags": [
+    "first_two_pages_only",
+    "revoked_certificate",
+    "cap_doi_gcn",
+    "mortgage_history",
+    "inheritance_history"
+  ],
+  "ground_truth": {
+    "thong_tin_gcn": {
+      "so_phat_hanh": "BA 350137",
+      "so_vao_so_cap": "CH-H-18",
+      "ngay_ky_cap": "12/05/2010",
+      "co_quan_cap": "ỦY BAN NHÂN DÂN HUYỆN TIÊN YÊN"
+    },
+    "chu_so_huu": [
+      {
+        "ho_ten": "VŨ THỊ HÀ",
+        "nam_sinh": "1972",
+        "cmnd_so": "100960656",
+        "dia_chi_thuong_tru": "Thôn Đông Ngũ, xã Đông Ngũ, huyện Tiên Yên, tỉnh Quảng Ninh"
+      }
+    ],
+    "thua_dat": {
+      "thua_dat_so": null,
+      "to_ban_do_so": null,
+      "dia_chi": "Thôn Đông Ngũ, xã Đông Ngũ, huyện Tiên Yên",
+      "dien_tich_phap_ly": "79 m2",
+      "dien_tich_do_dac_moi": null,
+      "hinh_thuc_su_dung": "Riêng: 79 m2; chung: Không",
+      "chi_tiet_su_dung": [
+        {
+          "muc_dich": "Đất ở",
+          "dien_tich": "79 m2",
+          "thoi_han": "Lâu dài"
+        }
+      ],
+      "nguon_goc": "Nhận chuyển nhượng quyền sử dụng đất"
+    },
+    "nha_o": {
+      "loai_nha": null,
+      "dia_chi": null,
+      "dien_tich_xay_dung_cu": null,
+      "dien_tich_san_cu": null,
+      "dien_tich_xay_dung_moi": null,
+      "dien_tich_san_moi": null,
+      "cap_hang": null,
+      "hinh_thuc_so_huu": null
+    },
+    "bang_toa_do_goc_ranh": {
+      "he_toa_do": null,
+      "diem_chi_tiet": [
+        {
+          "diem": "AB",
+          "x": null,
+          "y": null,
+          "canh": "5 m"
+        },
+        {
+          "diem": "CI",
+          "x": null,
+          "y": null,
+          "canh": "0.9 m"
+        },
+        {
+          "diem": "AC",
+          "x": null,
+          "y": null,
+          "canh": "4.0 m"
+        },
+        {
+          "diem": "BD",
+          "x": null,
+          "y": null,
+          "canh": "4.0 m"
+        },
+        {
+          "diem": "ID",
+          "x": null,
+          "y": null,
+          "canh": "4.1 m"
+        },
+        {
+          "diem": "EF",
+          "x": null,
+          "y": null,
+          "canh": "4.1 m"
+        },
+        {
+          "diem": "IE",
+          "x": null,
+          "y": null,
+          "canh": "14.3 m"
+        },
+        {
+          "diem": "DF",
+          "x": null,
+          "y": null,
+          "canh": "14.3 m"
+        }
+      ]
+    },
+    "lich_su_bien_dong": [
+      {
+        "ngay_ky": "08/12/2021",
+        "noi_dung": "Đã thực hiện thế chấp bằng quyền sử dụng đất tại Ngân hàng Nông nghiệp và Phát triển nông thôn Việt Nam - chi nhánh huyện Tiên Yên Quảng Ninh - PNB Đặng Ngải, theo hợp số 88 LM990405451."
+      },
+      {
+        "ngay_ky": "22/04/2025",
+        "noi_dung": "Phê duyệt toàn bộ quyền sử dụng đất cho bà Vũ Thị Hà (SN: 1972; CMTND: 034472005782)."
+      },
+      {
+        "ngay_ky": "09/15/2025",
+        "noi_dung": "Đã xin chứng tự thi hợp lệ."
+      }
+    ],
+    "mortgage_status": "Đang/đã từng thế chấp; chưa thấy thông tin xóa thế chấp trong 2 trang đầu"
+  },
+  "_review": {
+    "required": true,
+    "notes": "Remapped strictly from the user-supplied first-two-pages text only. No later-page/current-certificate data or preview/PDF inspection was used.",
+    "fields": {
+      "revoked_status": "ĐÃ THU HỒI",
+      "cmnd_issue": {
+        "noi_cap": "CA Quảng Ninh",
+        "ngay_cap": "21/10/2004"
+      },
+      "signer": {
+        "issue_signer": "Vũ Hùng Thắng",
+        "change_confirmation_signer": "Đặng Ngọc Thanh"
+      },
+      "ghi_chu": [
+        "Cấp đổi lại giấy chứng nhận quyền sử dụng đất.",
+        "Tổng diện tích đất: 79 m2; đất ở: 79 m2.",
+        "Sơ đồ thửa đất tỷ lệ 1:500, khu chợ Đông Ngũ."
+      ],
+      "diagram_labels": [
+        "Ô.Từ",
+        "Ô.Sáng",
+        "Ô.Coòng",
+        "Khu chợ Đông Ngũ"
+      ],
+      "uncertain_fields": {
+        "thua_dat_so": "Text leaves thửa đất số blank.",
+        "to_ban_do_so": "Text leaves tờ bản đồ số blank.",
+        "history_09_15_2025": "Date format kept as supplied because OCR uses 09/15/2025.",
+        "history_22_04_2025_cmnd": "OCR text gives CMTND 034472005782, different from owner CMND 100960656; kept only in history text.",
+        "mortgage_status": "Two-page text includes mortgage registration on 08/12/2021 but no mortgage release entry."
+      }
+    }
+  }
+}

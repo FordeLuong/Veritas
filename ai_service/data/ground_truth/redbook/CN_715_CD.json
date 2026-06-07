@@ -1,0 +1,188 @@
+{
+  "sample_id": "CN_715_CD",
+  "source_file": "CN-715_CD.pdf",
+  "document_type": "CADASTRAL",
+  "label_status": "manual_checked_draft",
+  "label_source": "user_supplied_ocr_text",
+  "quality_tags": [
+    "legacy_certificate_replacement_note",
+    "has_coordinate_table",
+    "no_change_history"
+  ],
+  "ground_truth": {
+    "thong_tin_gcn": {
+      "so_phat_hanh": "CX 447268",
+      "so_vao_so_cap": "CH00273",
+      "ngay_ky_cap": "21/12/2017",
+      "co_quan_cap": "ỦY BAN NHÂN DÂN HUYỆN TIÊN YÊN"
+    },
+    "chu_so_huu": [
+      {
+        "ho_ten": "PHẠM VĂN THẮM",
+        "nam_sinh": "1963",
+        "cmnd_so": "101141404",
+        "dia_chi_thuong_tru": "Thôn Bồn, xã Đồng Rui, huyện Tiên Yên, tỉnh Quảng Ninh"
+      },
+      {
+        "ho_ten": "LÊ THỊ NGUYÊN",
+        "nam_sinh": "1964",
+        "cmnd_so": "031164003477",
+        "dia_chi_thuong_tru": "Thôn Bồn, xã Đồng Rui, huyện Tiên Yên, tỉnh Quảng Ninh"
+      }
+    ],
+    "thua_dat": {
+      "thua_dat_so": "124",
+      "to_ban_do_so": "48",
+      "dia_chi": "Thôn Bốn, xã Đồng Rui, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dien_tich_phap_ly": "784,7 m2",
+      "dien_tich_do_dac_moi": null,
+      "hinh_thuc_su_dung": "Riêng: 784,7 m2; chung: không m2",
+      "chi_tiet_su_dung": [
+        {
+          "muc_dich": "Đất ở tại nông thôn",
+          "dien_tich": "372,0 m2",
+          "thoi_han": "Lâu dài"
+        },
+        {
+          "muc_dich": "Đất trồng cây lâu năm",
+          "dien_tich": "412,7 m2",
+          "thoi_han": "Đến 31/12/2069"
+        }
+      ],
+      "nguon_goc": "Công nhận QSDĐ như giao đất không thu tiền sử dụng đất"
+    },
+    "nha_o": {
+      "loai_nha": "-/-",
+      "dia_chi": null,
+      "dien_tich_xay_dung_cu": null,
+      "dien_tich_san_cu": null,
+      "dien_tich_xay_dung_moi": null,
+      "dien_tich_san_moi": null,
+      "cap_hang": null,
+      "hinh_thuc_so_huu": null
+    },
+    "bang_toa_do_goc_ranh": {
+      "he_toa_do": "VN-2000",
+      "diem_chi_tiet": [
+        {
+          "diem": "1",
+          "x": "2348895,14",
+          "y": "464188,36",
+          "canh": null
+        },
+        {
+          "diem": "2",
+          "x": "2348895,42",
+          "y": "464166,10",
+          "canh": null
+        },
+        {
+          "diem": "3",
+          "x": "2348869,13",
+          "y": "464156,39",
+          "canh": null
+        },
+        {
+          "diem": "4",
+          "x": "2348870,74",
+          "y": "464153,22",
+          "canh": null
+        },
+        {
+          "diem": "5",
+          "x": "2348869,80",
+          "y": "464152,32",
+          "canh": null
+        },
+        {
+          "diem": "6",
+          "x": "2348874,67",
+          "y": "464150,78",
+          "canh": null
+        },
+        {
+          "diem": "7",
+          "x": "2348875,20",
+          "y": "464150,20",
+          "canh": null
+        },
+        {
+          "diem": "8",
+          "x": "2348875,26",
+          "y": "464151,45",
+          "canh": null
+        },
+        {
+          "diem": "9",
+          "x": "2348877,34",
+          "y": "464153,51",
+          "canh": null
+        },
+        {
+          "diem": "10",
+          "x": "2348877,32",
+          "y": "464154,14",
+          "canh": null
+        },
+        {
+          "diem": "11",
+          "x": "2348877,18",
+          "y": "464154,94",
+          "canh": null
+        },
+        {
+          "diem": "12",
+          "x": "2348904,71",
+          "y": "464153,47",
+          "canh": null
+        },
+        {
+          "diem": "13",
+          "x": "2348903,86",
+          "y": "464166,97",
+          "canh": null
+        },
+        {
+          "diem": "14",
+          "x": "2348902,44",
+          "y": "464176,44",
+          "canh": null
+        },
+        {
+          "diem": "15",
+          "x": "2348899,76",
+          "y": "464183,70",
+          "canh": null
+        },
+        {
+          "diem": "16",
+          "x": "2348895,14",
+          "y": "464188,36",
+          "canh": null
+        }
+      ]
+    },
+    "lich_su_bien_dong": [],
+    "mortgage_status": null
+  },
+  "_review": {
+    "required": true,
+    "notes": "Created from user-supplied OCR text. Change-history table is blank in the provided OCR.",
+    "fields": {
+      "signer": {
+        "issue_signer": "Lương Ái Phát",
+        "position": "PHÓ CHỦ TỊCH"
+      },
+      "ghi_chu": [
+        "Thửa đất có 4 m2 thuộc hành lang an toàn giao thông.",
+        "Cấp đổi từ GCNQSD đất số T 982647, cấp ngày 31/03/2003."
+      ],
+      "ocr_uncertain_text": {
+        "so_phat_hanh": "Không thấy số phát hành trong OCR text người dùng gửi.",
+        "dia_chi_thua_dat": "OCR ghi địa chỉ thửa đất là 'Thôn Bốn', trong khi địa chỉ thường trú chủ sử dụng là 'thôn Bồn'; giữ theo từng đoạn OCR.",
+        "coordinate_table": "Bảng OCR có tiêu đề 'Chiều dài' nhưng các dòng chỉ có hai trị tọa độ sau số hiệu; mapped vào x/y, để canh null.",
+        "co_quan_cap": "OCR ghi 'HUYỆN TIÊN YẾN'; chuẩn hóa theo ngữ cảnh các mẫu cùng bộ thành 'HUYỆN TIÊN YÊN'."
+      }
+    }
+  }
+}

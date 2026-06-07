@@ -1,0 +1,627 @@
+{
+  "status": "success",
+  "document_type": "CADASTRAL",
+  "type_confidence": 1.0,
+  "extracted_data": {
+    "thong_tin_gcn": {
+      "so_phat_hanh": "CU 499271",
+      "so_vao_so_cap": "CH-319",
+      "ngay_ky_cap": "23/09/2020",
+      "co_quan_cap": "UỶ BAN NHÂN DÂN HUYỀN TIÊN KI"
+    },
+    "chu_so_huu": [
+      {
+        "ho_ten": "VŨ VĂN KHỞI",
+        "nam_sinh": 1964,
+        "cmnd_so": "100394500",
+        "dia_chi_thuong_tru": "thôn Thuợng Đông Rui, huyện Tiên Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_goc": "thôn Thuợng Đông Rui, huyện Tiên Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_moi": "thôn Thuợng Đông Rui, huyện Tiên Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_normalized": false
+      },
+      {
+        "ho_ten": "BÙI THỊ MAI",
+        "nam_sinh": 1967,
+        "cmnd_so": "100431256",
+        "dia_chi_thuong_tru": "thôn Thượng, xã Đồng Rui, huy rện Tiên Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_goc": "thôn Thượng, xã Đồng Rui, huy rện Tiên Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_moi": "thôn Thượng, xã Đồng Rui, huy rện Tiên Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_normalized": false
+      }
+    ],
+    "thua_dat": {
+      "thua_dat_so": "39",
+      "to_ban_do_so": "66",
+      "dia_chi": "thôn Thượngs Đồng Rui, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dia_chi_goc": "thôn Thượngs Đồng Rui, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dia_chi_moi": "thôn Thượngs Đồng Rui, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dien_tich_phap_ly": "722,8 m2",
+      "dien_tich_do_dac_moi": null,
+      "hinh_thuc_su_dung": "Riêng: 300 m2 Đất ở nông thôn; 422,8 m2 Đất ở nông thôn; 422,8 m2 Đất ở; 300 m2 Đất; chung: Không",
+      "chi_tiet_su_dung": [
+        {
+          "muc_dich": "Đất ở nông thôn",
+          "dien_tich": "300 m2",
+          "thoi_han": null
+        },
+        {
+          "muc_dich": "Đất ở nông thôn",
+          "dien_tich": "422,8 m2",
+          "thoi_han": null
+        },
+        {
+          "muc_dich": "Đất ở",
+          "dien_tich": "422,8 m2",
+          "thoi_han": null
+        },
+        {
+          "muc_dich": "Đất",
+          "dien_tich": "300 m2",
+          "thoi_han": null
+        }
+      ],
+      "nguon_goc": "Nhà nước CNQSD đất như giao đất không thu tiền",
+      "wgs84_pos": {
+        "lat": 21.21278812,
+        "lng": 107.38105887,
+        "diem": "10",
+        "google_maps_url": "https://www.google.com/maps?q=21.21278812,107.38105887"
+      }
+    },
+    "debug_field_trace": {
+      "thua_dat.to_ban_do_so": {
+        "raw_ocr": {
+          "raw_section_ii_candidate": "66"
+        },
+        "section_ii_crop": {
+          "regex_candidate": "66"
+        },
+        "post_process": {
+          "final": "66"
+        },
+        "issue_phase": "ok"
+      },
+      "thua_dat.dia_chi": {
+        "raw_ocr": {
+          "raw_section_ii_regex": "thôn Thượngs Đồng Rui, huyện Tiên Yên, tỉnh Quảng Ninh",
+          "raw_section_ii_text_preview": "[RAW_SECTION_II]\nThửa đất, nhà"
+        },
+        "section_ii_crop": {
+          "section_ii_crop_preview": "Thửa đất số 39, tờ bản đồ số: 66 Thừa đất chỉ thôn Thượng, xã Đồng Rui, huyện Tiên Yên, tỉnh Quảng Ninh. Diện tích 722,8 m²; Bằng chữ : 722,8 m². Hình thức sử dụng riêng : 722,8 chung Không Mục đích sử dụng đất : 300 m2 đất ở nông thôn và 4...",
+          "rejected_section_ii_preview": null,
+          "parcel_regex_candidate": "thôn Thượngs Đồng Rui, huyện Tiên Yên, tỉnh Quảng Ninh",
+          "merged_candidate": "thôn Thượngs Đồng Rui, huyện Tiên Yên, tỉnh Quảng Ninh"
+        },
+        "post_process": {
+          "dia_chi_goc": "thôn Thượngs Đồng Rui, huyện Tiên Yên, tỉnh Quảng Ninh",
+          "dia_chi_moi": "thôn Thượngs Đồng Rui, huyện Tiên Yên, tỉnh Quảng Ninh",
+          "final": "thôn Thượngs Đồng Rui, huyện Tiên Yên, tỉnh Quảng Ninh"
+        },
+        "issue_phase": "ok"
+      },
+      "thua_dat.dien_tich_phap_ly": {
+        "raw_ocr": {
+          "raw_section_ii_regex": null,
+          "raw_section_ii_text_preview": "[RAW_SECTION_II]\nThửa đất, nhà"
+        },
+        "section_ii_crop": {
+          "section_ii_crop_preview": "Thửa đất số 39, tờ bản đồ số: 66 Thừa đất chỉ thôn Thượng, xã Đồng Rui, huyện Tiên Yên, tỉnh Quảng Ninh. Diện tích 722,8 m²; Bằng chữ : 722,8 m². Hình thức sử dụng riêng : 722,8 chung Không Mục đích sử dụng đất : 300 m2 đất ở nông thôn và 4...",
+          "regex_candidate": "722,8 m2",
+          "chi_tiet_area_candidates": [
+            "300 m2",
+            "422,8 m2",
+            "422,8 m2",
+            "300 m2"
+          ]
+        },
+        "post_process": {
+          "sum_from_chi_tiet": "1445,6 m2",
+          "final": "722,8 m2"
+        },
+        "issue_phase": "ok"
+      },
+      "thua_dat.hinh_thuc_su_dung": {
+        "raw_ocr": {
+          "raw_section_ii_regex": "Riêng: 300 m2 Đất ở nông thôn; 422,8 m2 Đất ở nông thôn; 422,8 m2 Đất ở; 300 m2 Đất; chung: Không",
+          "raw_section_ii_text_preview": "[RAW_SECTION_II]\nThửa đất, nhà"
+        },
+        "section_ii_crop": {
+          "section_ii_crop_preview": "Thửa đất số 39, tờ bản đồ số: 66 Thừa đất chỉ thôn Thượng, xã Đồng Rui, huyện Tiên Yên, tỉnh Quảng Ninh. Diện tích 722,8 m²; Bằng chữ : 722,8 m². Hình thức sử dụng riêng : 722,8 chung Không Mục đích sử dụng đất : 300 m2 đất ở nông thôn và 4...",
+          "regex_candidate": "Riêng: 722,8 - Chung: Không"
+        },
+        "post_process": {
+          "normalized": "Riêng: 300 m2 Đất ở nông thôn; 422,8 m2 Đất ở nông thôn; 422,8 m2 Đất ở; 300 m2 Đất; chung: Không",
+          "final": "Riêng: 300 m2 Đất ở nông thôn; 422,8 m2 Đất ở nông thôn; 422,8 m2 Đất ở; 300 m2 Đất; chung: Không"
+        },
+        "issue_phase": "ok"
+      },
+      "thua_dat.chi_tiet_su_dung[0].muc_dich": {
+        "raw_ocr": {
+          "raw_section_ii_regex": "Đất ở nông thôn",
+          "raw_section_ii_text_preview": "[RAW_SECTION_II]\nThửa đất, nhà"
+        },
+        "section_ii_crop": {
+          "section_ii_crop_preview": "Thửa đất số 39, tờ bản đồ số: 66 Thừa đất chỉ thôn Thượng, xã Đồng Rui, huyện Tiên Yên, tỉnh Quảng Ninh. Diện tích 722,8 m²; Bằng chữ : 722,8 m². Hình thức sử dụng riêng : 722,8 chung Không Mục đích sử dụng đất : 300 m2 đất ở nông thôn và 4...",
+          "u_type_candidate": "đất : 300 m2 đất ở nông thôn và 422,8 m đất trồng cây lâu năm han dung đất : Đất ở ổn định lâu dài ; đất trồng cây lâu năm ) năm (kể từ ngày ký)",
+          "split_parser_details": [
+            {
+              "muc_dich": "Đất ở nông thôn",
+              "dien_tich": "300 m2",
+              "thoi_han": "Lâu dài"
+            },
+            {
+              "muc_dich": "Đất ở",
+              "dien_tich": "422,8 m2",
+              "thoi_han": "Lâu dài"
+            }
+          ],
+          "first_detail_candidate": "Đất ở nông thôn"
+        },
+        "post_process": {
+          "selection_reason": "split_area_then_purpose",
+          "final_primary_purpose": "Đất ở nông thôn",
+          "final_details": [
+            {
+              "muc_dich": "Đất ở nông thôn",
+              "dien_tich": "300 m2",
+              "thoi_han": null
+            },
+            {
+              "muc_dich": "Đất ở nông thôn",
+              "dien_tich": "422,8 m2",
+              "thoi_han": null
+            },
+            {
+              "muc_dich": "Đất ở",
+              "dien_tich": "422,8 m2",
+              "thoi_han": null
+            },
+            {
+              "muc_dich": "Đất",
+              "dien_tich": "300 m2",
+              "thoi_han": null
+            }
+          ]
+        },
+        "issue_phase": "ok"
+      },
+      "thua_dat.chi_tiet_su_dung[0].dien_tich": {
+        "raw_ocr": {
+          "raw_section_ii_legal_area": null,
+          "raw_section_ii_detail_areas": [
+            "300 m2",
+            "422,8 m2",
+            "422,8 m2",
+            "300 m2"
+          ]
+        },
+        "section_ii_crop": {
+          "legal_area_candidate": "722,8 m2",
+          "first_detail_area_candidate": "300 m2"
+        },
+        "post_process": {
+          "single_purpose_area_inferred": false,
+          "final": "300 m2"
+        },
+        "issue_phase": "ok"
+      },
+      "thua_dat.nguon_goc": {
+        "raw_ocr": {
+          "raw_section_ii_candidate": "Nhà nước CNQSD đất như giao đất không thu tiền Nhà Công ' trình xây dựng khác"
+        },
+        "section_ii_crop": {
+          "vlm_label_raw": "Nhà nước CNQSD đất như giao đất không thu tiền",
+          "vlm_label_candidate": "Nhà nước CNQSD đất như giao đất không thu tiền",
+          "vlm_label_reject_reason": null,
+          "vlm_after_term_raw": null,
+          "vlm_after_term_candidate": null,
+          "vlm_after_term_reject_reason": "missing",
+          "regex_candidate": "Nhà nước CNQSD đất như giao đất không thu tiền"
+        },
+        "post_process": {
+          "selection_reason": "section_ii_vlm_labeled_origin",
+          "final": "Nhà nước CNQSD đất như giao đất không thu tiền"
+        },
+        "issue_phase": "ok"
+      },
+      "nha_o.cap_hang": {
+        "section_ii_crop": {
+          "house_empty_marker": false,
+          "grade_candidate": null
+        },
+        "post_process": {
+          "final": null
+        },
+        "issue_phase": "raw_ocr"
+      }
+    },
+    "nha_o": {
+      "loai_nha": null,
+      "dia_chi": "thôn Thượngs Đồng Rui, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dia_chi_goc": "thôn Thượngs Đồng Rui, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dia_chi_moi": "thôn Thượngs Đồng Rui, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dien_tich_xay_dung_cu": null,
+      "dien_tich_san_cu": null,
+      "dien_tich_xay_dung_moi": null,
+      "dien_tich_san_moi": null,
+      "cap_hang": null,
+      "hinh_thuc_so_huu": null
+    },
+    "bang_toa_do_goc_ranh": {
+      "he_toa_do": "VN-2000",
+      "diem_chi_tiet": [
+        {
+          "diem": "1",
+          "x": "2346450.000",
+          "y": "461690.260",
+          "canh": "2.22",
+          "canh_source": "calculated",
+          "wgs84": {
+            "lat": 21.21282056,
+            "lng": 107.38097166
+          },
+          "google_maps_url": "https://www.google.com/maps?q=21.21282056,107.38097166"
+        },
+        {
+          "diem": "2",
+          "x": "2346447.780",
+          "y": "461690.206",
+          "canh": "24.63",
+          "canh_source": "calculated",
+          "wgs84": {
+            "lat": 21.2128005,
+            "lng": 107.38097118
+          },
+          "google_maps_url": "https://www.google.com/maps?q=21.2128005,107.38097118"
+        },
+        {
+          "diem": "3",
+          "x": "2346446.655",
+          "y": "461665.606",
+          "canh": "10.11",
+          "canh_source": "calculated",
+          "wgs84": {
+            "lat": 21.21278982,
+            "lng": 107.38073425
+          },
+          "google_maps_url": "https://www.google.com/maps?q=21.21278982,107.38073425"
+        },
+        {
+          "diem": "4",
+          "x": "2346456.359",
+          "y": "461668.444",
+          "canh": "20.56",
+          "canh_source": "calculated",
+          "wgs84": {
+            "lat": 21.21287753,
+            "lng": 107.38076137
+          },
+          "google_maps_url": "https://www.google.com/maps?q=21.21287753,107.38076137"
+        },
+        {
+          "diem": "5",
+          "x": "2346476.550",
+          "y": "461672.301",
+          "canh": "6.00",
+          "canh_source": "calculated",
+          "wgs84": {
+            "lat": 21.21305999,
+            "lng": 107.38079807
+          },
+          "google_maps_url": "https://www.google.com/maps?q=21.21305999,107.38079807"
+        },
+        {
+          "diem": "6",
+          "x": "2346482.496",
+          "y": "461673.088",
+          "canh": "18.60",
+          "canh_source": "calculated",
+          "wgs84": {
+            "lat": 21.21311371,
+            "lng": 107.38080551
+          },
+          "google_maps_url": "https://www.google.com/maps?q=21.21311371,107.38080551"
+        },
+        {
+          "diem": "7",
+          "x": "2346480.690",
+          "y": "461691.600",
+          "canh": "24.89",
+          "canh_source": "calculated",
+          "wgs84": {
+            "lat": 21.21309779,
+            "lng": 107.38098387
+          },
+          "google_maps_url": "https://www.google.com/maps?q=21.21309779,107.38098387"
+        },
+        {
+          "diem": "8",
+          "x": "2346455.850",
+          "y": "461690.000",
+          "canh": "5.88",
+          "canh_source": "calculated",
+          "wgs84": {
+            "lat": 21.21287339,
+            "lng": 107.38096902
+          },
+          "google_maps_url": "https://www.google.com/maps?q=21.21287339,107.38096902"
+        },
+        {
+          "diem": "9",
+          "x": "2346450.000",
+          "y": "461690.600",
+          "canh": "9.43",
+          "canh_source": "calculated",
+          "wgs84": {
+            "lat": 21.21282056,
+            "lng": 107.38097493
+          },
+          "google_maps_url": "https://www.google.com/maps?q=21.21282056,107.38097493"
+        },
+        {
+          "diem": "10",
+          "x": "2346446.388",
+          "y": "461699.306",
+          "canh": "9.74",
+          "canh_source": "calculated",
+          "wgs84": {
+            "lat": 21.21278812,
+            "lng": 107.38105887
+          },
+          "google_maps_url": "https://www.google.com/maps?q=21.21278812,107.38105887"
+        }
+      ],
+      "wgs84_center": {
+        "lat": 21.21282056,
+        "lng": 107.38097166,
+        "diem": "1",
+        "google_maps_url": "https://www.google.com/maps?q=21.21282056,107.38097166"
+      },
+      "google_maps_url": "https://www.google.com/maps?q=21.21282056,107.38097166",
+      "he_toa_do_wgs84": "WGS84",
+      "diem_chi_tiet_wgs84": [
+        {
+          "diem": "1",
+          "lat": "21.21282056",
+          "lng": "107.38097166",
+          "google_maps_url": "https://www.google.com/maps?q=21.21282056,107.38097166"
+        },
+        {
+          "diem": "2",
+          "lat": "21.21280050",
+          "lng": "107.38097118",
+          "google_maps_url": "https://www.google.com/maps?q=21.2128005,107.38097118"
+        },
+        {
+          "diem": "3",
+          "lat": "21.21278982",
+          "lng": "107.38073425",
+          "google_maps_url": "https://www.google.com/maps?q=21.21278982,107.38073425"
+        },
+        {
+          "diem": "4",
+          "lat": "21.21287753",
+          "lng": "107.38076137",
+          "google_maps_url": "https://www.google.com/maps?q=21.21287753,107.38076137"
+        },
+        {
+          "diem": "5",
+          "lat": "21.21305999",
+          "lng": "107.38079807",
+          "google_maps_url": "https://www.google.com/maps?q=21.21305999,107.38079807"
+        },
+        {
+          "diem": "6",
+          "lat": "21.21311371",
+          "lng": "107.38080551",
+          "google_maps_url": "https://www.google.com/maps?q=21.21311371,107.38080551"
+        },
+        {
+          "diem": "7",
+          "lat": "21.21309779",
+          "lng": "107.38098387",
+          "google_maps_url": "https://www.google.com/maps?q=21.21309779,107.38098387"
+        },
+        {
+          "diem": "8",
+          "lat": "21.21287339",
+          "lng": "107.38096902",
+          "google_maps_url": "https://www.google.com/maps?q=21.21287339,107.38096902"
+        },
+        {
+          "diem": "9",
+          "lat": "21.21282056",
+          "lng": "107.38097493",
+          "google_maps_url": "https://www.google.com/maps?q=21.21282056,107.38097493"
+        },
+        {
+          "diem": "10",
+          "lat": "21.21278812",
+          "lng": "107.38105887",
+          "google_maps_url": "https://www.google.com/maps?q=21.21278812,107.38105887"
+        }
+      ]
+    },
+    "lich_su_bien_dong": [],
+    "consultation_summary": "Sổ đỏ số CU 499271. Chủ sở hữu: VŨ VĂN KHỞI & BÙI THỊ MAI. Thửa 39, diện tích 722,8 m2. Tình trạng: Cleared. Biến động gần nhất: Không có...",
+    "mortgage_status": "None"
+  },
+  "vector_point_ids": [
+    "5adc8ebe-7c1b-4b6a-b2f4-a77d20428460"
+  ],
+  "processing_time": 126.12738,
+  "latency_breakdown_ms": {
+    "preprocessing": 9509.9,
+    "classification": 0.0,
+    "ocr_engine": 106314.83,
+    "refinement": 0.0,
+    "field_extraction": 8671.13,
+    "ai_fallback": 0.0,
+    "ocr_detail": {
+      "crops": [
+        {
+          "cluster_index": 0,
+          "section": "SECTION_IV",
+          "vlm_calls": 1,
+          "status": "refined",
+          "elapsed_ms": 2256.15
+        },
+        {
+          "cluster_index": 1,
+          "section": "raw",
+          "vlm_calls": 0,
+          "status": "skipped_not_required",
+          "elapsed_ms": 0.0
+        },
+        {
+          "cluster_index": 2,
+          "section": "HEADER",
+          "vlm_calls": 0,
+          "status": "skipped_not_required",
+          "elapsed_ms": 0.0
+        },
+        {
+          "cluster_index": 3,
+          "section": "HEADER",
+          "vlm_calls": 0,
+          "status": "skipped_not_required",
+          "elapsed_ms": 0.0
+        },
+        {
+          "cluster_index": 4,
+          "section": "raw",
+          "vlm_calls": 0,
+          "status": "skipped_not_required",
+          "elapsed_ms": 0.0
+        },
+        {
+          "cluster_index": 5,
+          "section": "HEADER",
+          "vlm_calls": 0,
+          "status": "skipped_not_required",
+          "elapsed_ms": 0.0
+        },
+        {
+          "cluster_index": 6,
+          "section": "SECTION_I",
+          "vlm_calls": 1,
+          "status": "refined",
+          "elapsed_ms": 9355.11
+        },
+        {
+          "cluster_index": 7,
+          "section": "raw",
+          "vlm_calls": 0,
+          "status": "skipped_not_required",
+          "elapsed_ms": 0.0
+        },
+        {
+          "cluster_index": 8,
+          "section": "SECTION_II",
+          "vlm_calls": 2,
+          "status": "refined",
+          "elapsed_ms": 25225.25
+        },
+        {
+          "cluster_index": 9,
+          "section": "SIGNATORY",
+          "vlm_calls": 1,
+          "status": "refined",
+          "elapsed_ms": 5907.27
+        },
+        {
+          "cluster_index": 10,
+          "section": "raw",
+          "vlm_calls": 0,
+          "status": "skipped_not_required",
+          "elapsed_ms": 0.0
+        },
+        {
+          "cluster_index": 11,
+          "section": "COORD_TABLE",
+          "vlm_calls": 0,
+          "status": "easyocr_table",
+          "elapsed_ms": 8976.88
+        },
+        {
+          "cluster_index": 12,
+          "section": "SECTION_IV",
+          "vlm_calls": 1,
+          "status": "empty_vlm_output",
+          "elapsed_ms": 18811.43
+        }
+      ],
+      "vlm_calls": [
+        {
+          "phase": "crop_refine",
+          "cluster_index": 0,
+          "section": "SECTION_IV",
+          "crop_part": 0,
+          "max_num": 1,
+          "elapsed_ms": 2241.92,
+          "status": "ok"
+        },
+        {
+          "phase": "crop_refine",
+          "cluster_index": 6,
+          "section": "SECTION_I",
+          "crop_part": 0,
+          "max_num": 3,
+          "elapsed_ms": 9323.53,
+          "status": "ok"
+        },
+        {
+          "phase": "crop_refine",
+          "cluster_index": 8,
+          "section": "SECTION_II",
+          "crop_part": 0,
+          "max_num": 3,
+          "elapsed_ms": 18002.91,
+          "status": "ok"
+        },
+        {
+          "phase": "crop_refine",
+          "cluster_index": 8,
+          "section": "SECTION_II",
+          "crop_part": 1,
+          "max_num": 3,
+          "elapsed_ms": 7121.46,
+          "status": "ok"
+        },
+        {
+          "phase": "crop_refine",
+          "cluster_index": 9,
+          "section": "SIGNATORY",
+          "crop_part": 0,
+          "max_num": 3,
+          "elapsed_ms": 5880.53,
+          "status": "ok"
+        },
+        {
+          "phase": "crop_refine",
+          "cluster_index": 12,
+          "section": "SECTION_IV",
+          "crop_part": 0,
+          "max_num": 1,
+          "elapsed_ms": 18756.55,
+          "status": "ok"
+        },
+        {
+          "phase": "json_pass",
+          "cluster_index": null,
+          "section": "FULL_IMAGE",
+          "crop_part": null,
+          "max_num": 4,
+          "elapsed_ms": 29530.79,
+          "status": "ok"
+        }
+      ],
+      "vlm_call_total": 90857.69,
+      "skipped_cadastral_sections": [
+        "HEADER",
+        "raw"
+      ]
+    },
+    "total": 126127.38
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "sample_id": "CN_771_CD",
+  "source_file": "CN-771_CD.pdf",
+  "document_type": "CADASTRAL",
+  "label_status": "manual_checked_draft",
+  "label_source": "user_supplied_ocr_text",
+  "quality_tags": [
+    "revoked_or_recovered_mark",
+    "legacy_certificate_replacement_note",
+    "no_change_history"
+  ],
+  "ground_truth": {
+    "thong_tin_gcn": {
+      "so_phat_hanh": "DB 308224",
+      "so_vao_so_cap": "CH 00106",
+      "ngay_ky_cap": "01/05/2021",
+      "co_quan_cap": "ỦY BAN NHÂN DÂN HUYỆN TIÊN YÊN"
+    },
+    "chu_so_huu": [
+      {
+        "ho_ten": "BÙI VĂN HÂN",
+        "nam_sinh": "1960",
+        "cmnd_so": "100190855",
+        "dia_chi_thuong_tru": "Thôn Sản Xế Nam, xã Đông Ngũ, huyện Tiên Yên, tỉnh Quảng Ninh"
+      },
+      {
+        "ho_ten": "BÙI THỊ NHẬT",
+        "nam_sinh": "1960",
+        "cmnd_so": "100299289",
+        "dia_chi_thuong_tru": "Thôn Sản Xế Nam, xã Đông Ngũ, huyện Tiên Yên, tỉnh Quảng Ninh"
+      }
+    ],
+    "thua_dat": {
+      "thua_dat_so": "75",
+      "to_ban_do_so": "167",
+      "dia_chi": "Thôn Sản Xẻ Nam, xã Đông Ngũ, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dien_tich_phap_ly": "1448,8 m2",
+      "dien_tich_do_dac_moi": null,
+      "hinh_thuc_su_dung": "Sử dụng riêng",
+      "chi_tiet_su_dung": [
+        {
+          "muc_dich": "Đất ở tại nông thôn",
+          "dien_tich": "400,0 m2",
+          "thoi_han": "Lâu dài"
+        },
+        {
+          "muc_dich": "Đất trồng cây lâu năm",
+          "dien_tich": "1048,8 m2",
+          "thoi_han": "01/07/2064"
+        }
+      ],
+      "nguon_goc": "Công nhận QSDĐ như giao đất không thu tiền sử dụng đất"
+    },
+    "nha_o": {
+      "loai_nha": "-/-",
+      "dia_chi": null,
+      "dien_tich_xay_dung_cu": null,
+      "dien_tich_san_cu": null,
+      "dien_tich_xay_dung_moi": null,
+      "dien_tich_san_moi": null,
+      "cap_hang": null,
+      "hinh_thuc_so_huu": null
+    },
+    "bang_toa_do_goc_ranh": {
+      "he_toa_do": null,
+      "diem_chi_tiet": []
+    },
+    "lich_su_bien_dong": [],
+    "mortgage_status": null
+  },
+  "_review": {
+    "required": true,
+    "notes": "Created from user-supplied OCR text. Change-history table is present but has no entries in the provided OCR.",
+    "fields": {
+      "signer": {
+        "issue_signer": "Vi Quốc Phương",
+        "position": "PHÓ CHỦ TỊCH"
+      },
+      "cover_mark": "ĐÃ THU HỒI",
+      "ghi_chu": [
+        "Cấp đổi giấy chứng nhận QSD đất này thay thế cho giấy chứng nhận QSD đất số X 697410 cấp ngày 31/12/2003.",
+        "Thửa đất có 24,3 m2 đất trồng cây lâu năm nằm trong chỉ giới HLD thôn.",
+        "Được giới hạn bởi các điểm 1,2,...........,12,1."
+      ],
+      "ocr_uncertain_text": {
+        "so_vao_so_cap": "Không thấy số vào sổ cấp GCN trong OCR text người dùng gửi.",
+        "area_in_words": "OCR bằng chữ ghi 'Một nghìn bốn trăm năm mươi tám mét vuông', lệch với diện tích số 1448,8 m2.",
+        "dia_chi": "OCR có 'Sản Xế Nam' ở địa chỉ chủ sử dụng và 'Sản Xẻ Nam' ở địa chỉ thửa đất; giữ theo từng đoạn OCR.",
+        "signer": "OCR ghi 'Vi Quốc Phương'; các mẫu khác thường là 'Vì Quốc Phương', nhưng giữ đúng OCR."
+      }
+    }
+  }
+}

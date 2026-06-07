@@ -1,0 +1,693 @@
+{
+  "status": "success",
+  "document_type": "CADASTRAL",
+  "type_confidence": 1.0,
+  "extracted_data": {
+    "thong_tin_gcn": {
+      "so_phat_hanh": "CX 447268",
+      "so_vao_so_cap": null,
+      "ngay_ky_cap": "34/12/2019",
+      "co_quan_cap": "ỦY BAN NHÂN DÂN HUYỀN TIÊNYÊAT"
+    },
+    "chu_so_huu": [
+      {
+        "ho_ten": "PHẠM VĂN THẨM",
+        "nam_sinh": 1963,
+        "cmnd_so": "101141404",
+        "dia_chi_thuong_tru": "thường trú: Thôn Bốn, xã Đồng Rui, huyện Tiên Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_goc": "thường trú: Thôn Bốn, xã Đồng Rui, huyện Tiên Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_moi": "thường trú: Thôn Bốn, xã Đồng Rui, huyện Tiên Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_normalized": false
+      }
+    ],
+    "thua_dat": {
+      "thua_dat_so": "124",
+      "to_ban_do_so": "48",
+      "dia_chi": "Thôn Bốn, xã Đông Rui, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dia_chi_goc": "Thôn Bốn, xã Đông Rui, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dia_chi_moi": "Thôn Bốn, xã Đông Rui, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dien_tich_phap_ly": "784,7 m2",
+      "dien_tich_do_dac_moi": null,
+      "hinh_thuc_su_dung": "Riêng: 372,0 m2 Đất trông cây năm; 412,7 m2 Đất trông cây năm; chung: Không",
+      "chi_tiet_su_dung": [
+        {
+          "muc_dich": "Đất trông cây năm",
+          "dien_tich": "372,0 m2",
+          "thoi_han": "Lâu dài"
+        },
+        {
+          "muc_dich": "Đất trông cây năm",
+          "dien_tich": "412,7 m2",
+          "thoi_han": "Lâu dài"
+        }
+      ],
+      "nguon_goc": null,
+      "wgs84_pos": {
+        "lat": 21.23499888,
+        "lng": 107.40493856,
+        "diem": "15",
+        "google_maps_url": "https://www.google.com/maps?q=21.23499888,107.40493856"
+      }
+    },
+    "debug_field_trace": {
+      "thua_dat.to_ban_do_so": {
+        "raw_ocr": {
+          "raw_section_ii_candidate": "48"
+        },
+        "section_ii_crop": {
+          "regex_candidate": "48"
+        },
+        "post_process": {
+          "final": "48"
+        },
+        "issue_phase": "ok"
+      },
+      "thua_dat.dia_chi": {
+        "raw_ocr": {
+          "raw_section_ii_regex": "Thôn Bốn, xã Đông Rui, huyện Tiên Yên; tỉnh Quảng Ninh",
+          "raw_section_ii_text_preview": "[RAW_SECTION_II]\nThửa đất, nhà ở và"
+        },
+        "section_ii_crop": {
+          "section_ii_crop_preview": "Thửa đất số 124, tờ bản đồ số: 48\nĐịa chỉ: Thôn Bốn, xã Đông Rui, huyện Tiên Yên; tỉnh Quảng Ninh\nDiện tích: 784,7 m² (bằng chữ: bảy trăm tám mươi bốn phẩy bảy mét vuông)\nHình thức sử dụng: riêng 784,7 m2 chung: m2 đ) Mục đích sử dung Đất ở...",
+          "rejected_section_ii_preview": null,
+          "parcel_regex_candidate": "Thôn Bốn, xã Đông Rui, huyện Tiên Yên, tỉnh Quảng Ninh",
+          "merged_candidate": "Thôn Bốn, xã Đông Rui, huyện Tiên Yên, tỉnh Quảng Ninh"
+        },
+        "post_process": {
+          "dia_chi_goc": "Thôn Bốn, xã Đông Rui, huyện Tiên Yên, tỉnh Quảng Ninh",
+          "dia_chi_moi": "Thôn Bốn, xã Đông Rui, huyện Tiên Yên, tỉnh Quảng Ninh",
+          "final": "Thôn Bốn, xã Đông Rui, huyện Tiên Yên, tỉnh Quảng Ninh"
+        },
+        "issue_phase": "ok"
+      },
+      "thua_dat.dien_tich_phap_ly": {
+        "raw_ocr": {
+          "raw_section_ii_regex": null,
+          "raw_section_ii_text_preview": "[RAW_SECTION_II]\nThửa đất, nhà ở và"
+        },
+        "section_ii_crop": {
+          "section_ii_crop_preview": "Thửa đất số 124, tờ bản đồ số: 48\nĐịa chỉ: Thôn Bốn, xã Đông Rui, huyện Tiên Yên; tỉnh Quảng Ninh\nDiện tích: 784,7 m² (bằng chữ: bảy trăm tám mươi bốn phẩy bảy mét vuông)\nHình thức sử dụng: riêng 784,7 m2 chung: m2 đ) Mục đích sử dung Đất ở...",
+          "regex_candidate": "784,7 m2",
+          "chi_tiet_area_candidates": [
+            "372,0 m2",
+            "412,7 m2"
+          ]
+        },
+        "post_process": {
+          "sum_from_chi_tiet": "784,7 m2",
+          "final": "784,7 m2"
+        },
+        "issue_phase": "ok"
+      },
+      "thua_dat.hinh_thuc_su_dung": {
+        "raw_ocr": {
+          "raw_section_ii_regex": null,
+          "raw_section_ii_text_preview": "[RAW_SECTION_II]\nThửa đất, nhà ở và"
+        },
+        "section_ii_crop": {
+          "section_ii_crop_preview": "Thửa đất số 124, tờ bản đồ số: 48\nĐịa chỉ: Thôn Bốn, xã Đông Rui, huyện Tiên Yên; tỉnh Quảng Ninh\nDiện tích: 784,7 m² (bằng chữ: bảy trăm tám mươi bốn phẩy bảy mét vuông)\nHình thức sử dụng: riêng 784,7 m2 chung: m2 đ) Mục đích sử dung Đất ở...",
+          "regex_candidate": "Riêng: 784,7 m2 - Chung: m2"
+        },
+        "post_process": {
+          "normalized": "Riêng: 372,0 m2 Đất trông cây năm; 412,7 m2 Đất trông cây năm; chung: Không",
+          "final": "Riêng: 372,0 m2 Đất trông cây năm; 412,7 m2 Đất trông cây năm; chung: Không"
+        },
+        "issue_phase": "ok"
+      },
+      "thua_dat.chi_tiet_su_dung[0].muc_dich": {
+        "raw_ocr": {
+          "raw_section_ii_regex": "Đất trông cây năm",
+          "raw_section_ii_text_preview": "[RAW_SECTION_II]\nThửa đất, nhà ở và"
+        },
+        "section_ii_crop": {
+          "section_ii_crop_preview": "Thửa đất số 124, tờ bản đồ số: 48\nĐịa chỉ: Thôn Bốn, xã Đông Rui, huyện Tiên Yên; tỉnh Quảng Ninh\nDiện tích: 784,7 m² (bằng chữ: bảy trăm tám mươi bốn phẩy bảy mét vuông)\nHình thức sử dụng: riêng 784,7 m2 chung: m2 đ) Mục đích sử dung Đất ở...",
+          "u_type_candidate": "Mục đích sử dung Đất ở tại nông thôn: 372,0 m2 Đất trông cây năm: 412.,7 m2",
+          "split_parser_details": [
+            {
+              "muc_dich": "Đất trông cây năm",
+              "dien_tich": "372,0 m2",
+              "thoi_han": "Đến ngày 31/12/2069"
+            },
+            {
+              "muc_dich": "2",
+              "dien_tich": "412,7 m2",
+              "thoi_han": "Đến ngày 31/12/2069"
+            }
+          ],
+          "first_detail_candidate": "Đất trông cây năm"
+        },
+        "post_process": {
+          "selection_reason": "split_area_then_purpose",
+          "final_primary_purpose": "Đất trông cây năm",
+          "final_details": [
+            {
+              "muc_dich": "Đất trông cây năm",
+              "dien_tich": "372,0 m2",
+              "thoi_han": "Lâu dài"
+            },
+            {
+              "muc_dich": "Đất trông cây năm",
+              "dien_tich": "412,7 m2",
+              "thoi_han": "Lâu dài"
+            }
+          ]
+        },
+        "issue_phase": "ok"
+      },
+      "thua_dat.chi_tiet_su_dung[0].dien_tich": {
+        "raw_ocr": {
+          "raw_section_ii_legal_area": null,
+          "raw_section_ii_detail_areas": [
+            "372,0 m2",
+            "412,7 m2"
+          ]
+        },
+        "section_ii_crop": {
+          "legal_area_candidate": "784,7 m2",
+          "first_detail_area_candidate": "372,0 m2"
+        },
+        "post_process": {
+          "single_purpose_area_inferred": false,
+          "final": "372,0 m2"
+        },
+        "issue_phase": "ok"
+      },
+      "thua_dat.nguon_goc": {
+        "raw_ocr": {
+          "raw_section_ii_candidate": null
+        },
+        "section_ii_crop": {
+          "vlm_label_raw": null,
+          "vlm_label_candidate": null,
+          "vlm_label_reject_reason": "missing",
+          "vlm_after_term_raw": null,
+          "vlm_after_term_candidate": null,
+          "vlm_after_term_reject_reason": "missing",
+          "regex_candidate": null
+        },
+        "post_process": {
+          "selection_reason": "missing",
+          "final": null
+        },
+        "issue_phase": "raw_ocr"
+      },
+      "nha_o.cap_hang": {
+        "section_ii_crop": {
+          "house_empty_marker": true,
+          "grade_candidate": null
+        },
+        "post_process": {
+          "final": null
+        },
+        "issue_phase": "empty_house_section"
+      }
+    },
+    "nha_o": {
+      "loai_nha": "-/-",
+      "dia_chi": null,
+      "dia_chi_goc": null,
+      "dia_chi_moi": null,
+      "dien_tich_xay_dung_cu": null,
+      "dien_tich_san_cu": null,
+      "dien_tich_xay_dung_moi": null,
+      "dien_tich_san_moi": null,
+      "cap_hang": null,
+      "hinh_thuc_so_huu": null
+    },
+    "bang_toa_do_goc_ranh": {
+      "he_toa_do": "VN-2000",
+      "diem_chi_tiet": [
+        {
+          "diem": "1",
+          "x": "2348895.140",
+          "y": "464188.360",
+          "canh": "29.09",
+          "canh_source": "calculated",
+          "wgs84": {
+            "lat": 21.23495724,
+            "lng": 107.40498355
+          },
+          "google_maps_url": "https://www.google.com/maps?q=21.23495724,107.40498355"
+        },
+        {
+          "diem": "2",
+          "x": "2348876.420",
+          "y": "464166.100",
+          "canh": "12.14",
+          "canh_source": "calculated",
+          "wgs84": {
+            "lat": 21.23478771,
+            "lng": 107.40476949
+          },
+          "google_maps_url": "https://www.google.com/maps?q=21.23478771,107.40476949"
+        },
+        {
+          "diem": "3",
+          "x": "2348869.130",
+          "y": "464156.390",
+          "canh": "3.56",
+          "canh_source": "calculated",
+          "wgs84": {
+            "lat": 21.23472167,
+            "lng": 107.4046761
+          },
+          "google_maps_url": "https://www.google.com/maps?q=21.23472167,107.4046761"
+        },
+        {
+          "diem": "4",
+          "x": "2348870.740",
+          "y": "464153.220",
+          "canh": "1.30",
+          "canh_source": "calculated",
+          "wgs84": {
+            "lat": 21.23473615,
+            "lng": 107.40464553
+          },
+          "google_maps_url": "https://www.google.com/maps?q=21.23473615,107.40464553"
+        },
+        {
+          "diem": "5",
+          "x": "2348869.800",
+          "y": "464152.320",
+          "canh": "39.33",
+          "canh_source": "calculated",
+          "wgs84": {
+            "lat": 21.23472764,
+            "lng": 107.40463688
+          },
+          "google_maps_url": "https://www.google.com/maps?q=21.23472764,107.40463688"
+        },
+        {
+          "diem": "6",
+          "x": "2348830.520",
+          "y": "464150.280",
+          "canh": "56.75",
+          "canh_source": "calculated",
+          "wgs84": {
+            "lat": 21.23437281,
+            "lng": 107.40461805
+          },
+          "google_maps_url": "https://www.google.com/maps?q=21.23437281,107.40461805"
+        },
+        {
+          "diem": "7",
+          "x": "2348887.260",
+          "y": "464151.450",
+          "canh": "2.06",
+          "canh_source": "calculated",
+          "wgs84": {
+            "lat": 21.23488534,
+            "lng": 107.40462813
+          },
+          "google_maps_url": "https://www.google.com/maps?q=21.23488534,107.40462813"
+        },
+        {
+          "diem": "8",
+          "x": "2348887.340",
+          "y": "464153.510",
+          "canh": "0.63",
+          "canh_source": "calculated",
+          "wgs84": {
+            "lat": 21.2348861,
+            "lng": 107.40464797
+          },
+          "google_maps_url": "https://www.google.com/maps?q=21.2348861,107.40464797"
+        },
+        {
+          "diem": "9",
+          "x": "2348887.320",
+          "y": "464154.140",
+          "canh": "0.81",
+          "canh_source": "calculated",
+          "wgs84": {
+            "lat": 21.23488593,
+            "lng": 107.40465404
+          },
+          "google_maps_url": "https://www.google.com/maps?q=21.23488593,107.40465404"
+        },
+        {
+          "diem": "10",
+          "x": "2348887.180",
+          "y": "464154.940",
+          "canh": "7.26",
+          "canh_source": "calculated",
+          "wgs84": {
+            "lat": 21.23488468,
+            "lng": 107.40466175
+          },
+          "google_maps_url": "https://www.google.com/maps?q=21.23488468,107.40466175"
+        },
+        {
+          "diem": "11",
+          "x": "2348894.410",
+          "y": "464154.260",
+          "canh": "10.33",
+          "canh_source": "calculated",
+          "wgs84": {
+            "lat": 21.23494997,
+            "lng": 107.40465505
+          },
+          "google_maps_url": "https://www.google.com/maps?q=21.23494997,107.40465505"
+        },
+        {
+          "diem": "12",
+          "x": "2348904.710",
+          "y": "464153.470",
+          "canh": "13.53",
+          "canh_source": "calculated",
+          "wgs84": {
+            "lat": 21.23504299,
+            "lng": 107.40464722
+          },
+          "google_maps_url": "https://www.google.com/maps?q=21.23504299,107.40464722"
+        },
+        {
+          "diem": "13",
+          "x": "2348903.860",
+          "y": "464166.970",
+          "canh": "9.58",
+          "canh_source": "calculated",
+          "wgs84": {
+            "lat": 21.23503558,
+            "lng": 107.4047773
+          },
+          "google_maps_url": "https://www.google.com/maps?q=21.23503558,107.4047773"
+        },
+        {
+          "diem": "14",
+          "x": "2348902.440",
+          "y": "464176.440",
+          "canh": "7.74",
+          "canh_source": "calculated",
+          "wgs84": {
+            "lat": 21.23502294,
+            "lng": 107.40486856
+          },
+          "google_maps_url": "https://www.google.com/maps?q=21.23502294,107.40486856"
+        },
+        {
+          "diem": "15",
+          "x": "2348899.760",
+          "y": "464183.700",
+          "canh": "6.56",
+          "canh_source": "calculated",
+          "wgs84": {
+            "lat": 21.23499888,
+            "lng": 107.40493856
+          },
+          "google_maps_url": "https://www.google.com/maps?q=21.23499888,107.40493856"
+        }
+      ],
+      "wgs84_center": {
+        "lat": 21.23495724,
+        "lng": 107.40498355,
+        "diem": "1",
+        "google_maps_url": "https://www.google.com/maps?q=21.23495724,107.40498355"
+      },
+      "google_maps_url": "https://www.google.com/maps?q=21.23495724,107.40498355",
+      "he_toa_do_wgs84": "WGS84",
+      "diem_chi_tiet_wgs84": [
+        {
+          "diem": "1",
+          "lat": "21.23495724",
+          "lng": "107.40498355",
+          "google_maps_url": "https://www.google.com/maps?q=21.23495724,107.40498355"
+        },
+        {
+          "diem": "2",
+          "lat": "21.23478771",
+          "lng": "107.40476949",
+          "google_maps_url": "https://www.google.com/maps?q=21.23478771,107.40476949"
+        },
+        {
+          "diem": "3",
+          "lat": "21.23472167",
+          "lng": "107.40467610",
+          "google_maps_url": "https://www.google.com/maps?q=21.23472167,107.4046761"
+        },
+        {
+          "diem": "4",
+          "lat": "21.23473615",
+          "lng": "107.40464553",
+          "google_maps_url": "https://www.google.com/maps?q=21.23473615,107.40464553"
+        },
+        {
+          "diem": "5",
+          "lat": "21.23472764",
+          "lng": "107.40463688",
+          "google_maps_url": "https://www.google.com/maps?q=21.23472764,107.40463688"
+        },
+        {
+          "diem": "6",
+          "lat": "21.23437281",
+          "lng": "107.40461805",
+          "google_maps_url": "https://www.google.com/maps?q=21.23437281,107.40461805"
+        },
+        {
+          "diem": "7",
+          "lat": "21.23488534",
+          "lng": "107.40462813",
+          "google_maps_url": "https://www.google.com/maps?q=21.23488534,107.40462813"
+        },
+        {
+          "diem": "8",
+          "lat": "21.23488610",
+          "lng": "107.40464797",
+          "google_maps_url": "https://www.google.com/maps?q=21.2348861,107.40464797"
+        },
+        {
+          "diem": "9",
+          "lat": "21.23488593",
+          "lng": "107.40465404",
+          "google_maps_url": "https://www.google.com/maps?q=21.23488593,107.40465404"
+        },
+        {
+          "diem": "10",
+          "lat": "21.23488468",
+          "lng": "107.40466175",
+          "google_maps_url": "https://www.google.com/maps?q=21.23488468,107.40466175"
+        },
+        {
+          "diem": "11",
+          "lat": "21.23494997",
+          "lng": "107.40465505",
+          "google_maps_url": "https://www.google.com/maps?q=21.23494997,107.40465505"
+        },
+        {
+          "diem": "12",
+          "lat": "21.23504299",
+          "lng": "107.40464722",
+          "google_maps_url": "https://www.google.com/maps?q=21.23504299,107.40464722"
+        },
+        {
+          "diem": "13",
+          "lat": "21.23503558",
+          "lng": "107.40477730",
+          "google_maps_url": "https://www.google.com/maps?q=21.23503558,107.4047773"
+        },
+        {
+          "diem": "14",
+          "lat": "21.23502294",
+          "lng": "107.40486856",
+          "google_maps_url": "https://www.google.com/maps?q=21.23502294,107.40486856"
+        },
+        {
+          "diem": "15",
+          "lat": "21.23499888",
+          "lng": "107.40493856",
+          "google_maps_url": "https://www.google.com/maps?q=21.23499888,107.40493856"
+        }
+      ]
+    },
+    "lich_su_bien_dong": [],
+    "consultation_summary": "Sổ đỏ số CX 447268. Chủ sở hữu: PHẠM VĂN THẨM. Thửa 124, diện tích 784,7 m2. Tình trạng: Cleared. Biến động gần nhất: Không có...",
+    "mortgage_status": "None"
+  },
+  "vector_point_ids": [
+    "1a4423f3-9810-446b-958b-426ce0c8ed33"
+  ],
+  "processing_time": 122.57853,
+  "latency_breakdown_ms": {
+    "preprocessing": 9792.36,
+    "classification": 0.0,
+    "ocr_engine": 102884.94,
+    "refinement": 0.0,
+    "field_extraction": 8919.34,
+    "ai_fallback": 0.0,
+    "ocr_detail": {
+      "crops": [
+        {
+          "cluster_index": 0,
+          "section": "SECTION_IV",
+          "vlm_calls": 1,
+          "status": "refined",
+          "elapsed_ms": 2448.86
+        },
+        {
+          "cluster_index": 1,
+          "section": "SUPPLEMENT",
+          "vlm_calls": 0,
+          "status": "skipped_not_required",
+          "elapsed_ms": 0.0
+        },
+        {
+          "cluster_index": 2,
+          "section": "SUPPLEMENT",
+          "vlm_calls": 0,
+          "status": "skipped_not_required",
+          "elapsed_ms": 0.0
+        },
+        {
+          "cluster_index": 3,
+          "section": "HEADER",
+          "vlm_calls": 0,
+          "status": "skipped_not_required",
+          "elapsed_ms": 0.0
+        },
+        {
+          "cluster_index": 4,
+          "section": "HEADER",
+          "vlm_calls": 0,
+          "status": "skipped_not_required",
+          "elapsed_ms": 0.0
+        },
+        {
+          "cluster_index": 5,
+          "section": "SECTION_I",
+          "vlm_calls": 1,
+          "status": "refined",
+          "elapsed_ms": 10864.75
+        },
+        {
+          "cluster_index": 6,
+          "section": "raw",
+          "vlm_calls": 0,
+          "status": "skipped_not_required",
+          "elapsed_ms": 0.0
+        },
+        {
+          "cluster_index": 7,
+          "section": "SECTION_II",
+          "vlm_calls": 2,
+          "status": "refined",
+          "elapsed_ms": 29003.92
+        },
+        {
+          "cluster_index": 8,
+          "section": "SIGNATORY",
+          "vlm_calls": 1,
+          "status": "refined",
+          "elapsed_ms": 8741.19
+        },
+        {
+          "cluster_index": 9,
+          "section": "Sovaoso",
+          "vlm_calls": 0,
+          "status": "skipped_not_required",
+          "elapsed_ms": 0.0
+        },
+        {
+          "cluster_index": 10,
+          "section": "raw",
+          "vlm_calls": 0,
+          "status": "skipped_not_required",
+          "elapsed_ms": 0.0
+        },
+        {
+          "cluster_index": 11,
+          "section": "COORD_TABLE",
+          "vlm_calls": 0,
+          "status": "easyocr_table",
+          "elapsed_ms": 13622.5
+        },
+        {
+          "cluster_index": 12,
+          "section": "COORD_TABLE",
+          "vlm_calls": 0,
+          "status": "easyocr_table",
+          "elapsed_ms": 4008.59
+        },
+        {
+          "cluster_index": 13,
+          "section": "SECTION_IV",
+          "vlm_calls": 1,
+          "status": "refined",
+          "elapsed_ms": 3564.46
+        }
+      ],
+      "vlm_calls": [
+        {
+          "phase": "crop_refine",
+          "cluster_index": 0,
+          "section": "SECTION_IV",
+          "crop_part": 0,
+          "max_num": 1,
+          "elapsed_ms": 2434.88,
+          "status": "ok"
+        },
+        {
+          "phase": "crop_refine",
+          "cluster_index": 5,
+          "section": "SECTION_I",
+          "crop_part": 0,
+          "max_num": 3,
+          "elapsed_ms": 10821.81,
+          "status": "ok"
+        },
+        {
+          "phase": "crop_refine",
+          "cluster_index": 7,
+          "section": "SECTION_II",
+          "crop_part": 0,
+          "max_num": 3,
+          "elapsed_ms": 21839.13,
+          "status": "ok"
+        },
+        {
+          "phase": "crop_refine",
+          "cluster_index": 7,
+          "section": "SECTION_II",
+          "crop_part": 1,
+          "max_num": 3,
+          "elapsed_ms": 7082.03,
+          "status": "ok"
+        },
+        {
+          "phase": "crop_refine",
+          "cluster_index": 8,
+          "section": "SIGNATORY",
+          "crop_part": 0,
+          "max_num": 3,
+          "elapsed_ms": 8725.98,
+          "status": "ok"
+        },
+        {
+          "phase": "crop_refine",
+          "cluster_index": 13,
+          "section": "SECTION_IV",
+          "crop_part": 0,
+          "max_num": 1,
+          "elapsed_ms": 3517.06,
+          "status": "ok"
+        },
+        {
+          "phase": "json_pass",
+          "cluster_index": null,
+          "section": "FULL_IMAGE",
+          "crop_part": null,
+          "max_num": 4,
+          "elapsed_ms": 25654.5,
+          "status": "ok"
+        }
+      ],
+      "vlm_call_total": 80075.39,
+      "skipped_cadastral_sections": [
+        "HEADER",
+        "SUPPLEMENT",
+        "Sovaoso",
+        "raw"
+      ]
+    },
+    "total": 122578.53
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "sample_id": "CN_745_746_TN",
+  "source_file": "CN-745_746_TN.pdf",
+  "document_type": "CADASTRAL",
+  "label_status": "manual_checked_draft",
+  "label_source": "user_supplied_first_two_pages_text",
+  "quality_tags": [
+    "first_two_pages_only",
+    "aquaculture_land",
+    "allocated_and_leased_land",
+    "empty_change_table"
+  ],
+  "ground_truth": {
+    "thong_tin_gcn": {
+      "so_phat_hanh": "DH 599252",
+      "so_vao_so_cap": "CH-0229",
+      "ngay_ky_cap": "23/02/2023",
+      "co_quan_cap": "ỦY BAN NHÂN DÂN HUYỆN TIÊN YÊN"
+    },
+    "chu_so_huu": [
+      {
+        "ho_ten": "LÝ VĂN NAM",
+        "nam_sinh": "1980",
+        "cmnd_so": "020080000911",
+        "dia_chi_thuong_tru": "Thôn Hà Đông Nam, xã Hải Lạng, huyện Tiên Yên, tỉnh Quảng Ninh"
+      },
+      {
+        "ho_ten": "LƯU THỊ MÚI",
+        "nam_sinh": "1986",
+        "cmnd_so": "02186007213",
+        "dia_chi_thuong_tru": "Thôn Hà Đông Nam, xã Hải Lạng, huyện Tiên Yên, tỉnh Quảng Ninh"
+      }
+    ],
+    "thua_dat": {
+      "thua_dat_so": "25",
+      "to_ban_do_so": "34",
+      "dia_chi": "Thôn Bình Minh, xã Hải Lạng, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dien_tich_phap_ly": "25087,6 m2",
+      "dien_tich_do_dac_moi": null,
+      "hinh_thuc_su_dung": "Riêng: 25087,6 m2; chung: Không",
+      "chi_tiet_su_dung": [
+        {
+          "muc_dich": "Nuôi trồng thủy sản",
+          "dien_tich": "20000 m2",
+          "thoi_han": "Đến ngày 01/07/2064"
+        },
+        {
+          "muc_dich": "Nuôi trồng thủy sản",
+          "dien_tich": "5087,6 m2",
+          "thoi_han": "Từ ngày 01/01/2022 đến ngày 01/01/2042"
+        }
+      ],
+      "nguon_goc": "Nhà nước giao đất không thu tiền sử dụng đất diện tích 20000 m2; Nhà nước cho thuê đất trả tiền hàng năm diện tích 5087,6 m2"
+    },
+    "nha_o": {
+      "loai_nha": "-/-",
+      "dia_chi": null,
+      "dien_tich_xay_dung_cu": null,
+      "dien_tich_san_cu": null,
+      "dien_tich_xay_dung_moi": null,
+      "dien_tich_san_moi": null,
+      "cap_hang": null,
+      "hinh_thuc_so_huu": null
+    },
+    "bang_toa_do_goc_ranh": {
+      "he_toa_do": null,
+      "diem_chi_tiet": [
+        {
+          "diem": null,
+          "x": null,
+          "y": null,
+          "canh": null
+        }
+      ]
+    },
+    "lich_su_bien_dong": [
+      {
+        "ngay_ky": null,
+        "noi_dung": null
+      }
+    ],
+    "mortgage_status": null
+  },
+  "_review": {
+    "required": true,
+    "notes": "Mapped strictly from the user-supplied first-two-pages text only. No later-page/current-certificate fields were used.",
+    "fields": {
+      "signer": {
+        "position": "PHÓ CHỦ TỊCH",
+        "name": "Vì Quốc Phương"
+      },
+      "ghi_chu": [
+        "Theo Quyết định số 404/QĐ-UBND ngày 23/02/2023 của UBND huyện Tiên Yên"
+      ],
+      "land_area_breakdown": {
+        "tong_dien_tich": "25087,6 m2",
+        "dien_tich_giao_dat": "20000 m2",
+        "dien_tich_thue_dat": "5087,6 m2"
+      },
+      "empty_change_table": true,
+      "uncertain_fields": {
+        "so_vao_so_cap": "Supplied text reads CH-0229; keep as-is from OCR text.",
+        "cccd_luu_thi_mui": "Supplied text reads 02186007213; keep as-is from first-two-pages text even though other sources may show a longer CCCD."
+      }
+    }
+  }
+}

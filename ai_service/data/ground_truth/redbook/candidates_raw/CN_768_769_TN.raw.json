@@ -1,0 +1,934 @@
+{
+  "status": "success",
+  "document_type": "CADASTRAL",
+  "type_confidence": 1.0,
+  "extracted_data": {
+    "thong_tin_gcn": {
+      "so_phat_hanh": "DB 308707",
+      "so_vao_so_cap": "CH 00130",
+      "ngay_ky_cap": "31/12/2021",
+      "co_quan_cap": "ỦY BAN NHÂN DÂN HUYỆN TIÊN YÊN"
+    },
+    "chu_so_huu": [
+      {
+        "ho_ten": "ĐỖ THANH DIỆN",
+        "nam_sinh": 1957,
+        "cmnd_so": "100710100",
+        "dia_chi_thuong_tru": "Thôn Hội Phố, xã Đông Hải, Huyện Tiên Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_goc": "Thôn Hội Phố, xã Đông Hải, Huyện Tiên Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_moi": "Thôn Hội Phố, xã Đông Hải, Huyện Tiên Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_normalized": false
+      },
+      {
+        "ho_ten": "NGUYỄN THỊ MINH",
+        "nam_sinh": 1963,
+        "cmnd_so": "100107835",
+        "dia_chi_thuong_tru": "Thôn Hội Phố, xã Đông Hải, huyện Tiên Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_goc": "Thôn Hội Phố, xã Đông Hải, huyện Tiên Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_moi": "Thôn Hội Phố, xã Đông Hải, huyện Tiên Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_normalized": false
+      }
+    ],
+    "thua_dat": {
+      "thua_dat_so": "666",
+      "to_ban_do_so": "114",
+      "dia_chi": "Thôn Hội Phố, xã Đông Hải, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dia_chi_goc": "Thôn Hội Phố, xã Đông Hải, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dia_chi_moi": "Thôn Hội Phố, xã Đông Hải, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dien_tich_phap_ly": "1657,2 m2",
+      "dien_tich_do_dac_moi": null,
+      "hinh_thuc_su_dung": "Riêng: 1457,2 m2 Đất trồng cây lâu năm; 92,8 m2 Cấp đổi",
+      "chi_tiet_su_dung": [
+        {
+          "muc_dich": "Thôn Hội Phố, xã Đông Hải, huyện Tiên Yên, tỉnh Quảng Ninh. Diện tích",
+          "dien_tich": "1657,2 m2",
+          "thoi_han": null
+        },
+        {
+          "muc_dich": "Đất trồng cây lâu năm",
+          "dien_tich": "1457,2 m2",
+          "thoi_han": "Lâu dài"
+        },
+        {
+          "muc_dich": "Cấp đổi",
+          "dien_tich": "92,8 m2",
+          "thoi_han": null
+        }
+      ],
+      "nguon_goc": "Công nhận QSDĐ như giao không tiên sử dụng đẩt",
+      "wgs84_pos": {
+        "lat": 21.31826664,
+        "lng": 107.50021321,
+        "diem": "2",
+        "google_maps_url": "https://www.google.com/maps?q=21.31826664,107.50021321"
+      }
+    },
+    "debug_field_trace": {
+      "thua_dat.to_ban_do_so": {
+        "raw_ocr": {
+          "raw_section_ii_candidate": "114"
+        },
+        "section_ii_crop": {
+          "regex_candidate": null
+        },
+        "post_process": {
+          "final": "114"
+        },
+        "issue_phase": "ok"
+      },
+      "thua_dat.dia_chi": {
+        "raw_ocr": {
+          "raw_section_ii_regex": "Thôn Hội Phố, xã Đông Hải, huyện Tiên Yên, tỉnh Quảng Ninh. Diện tích: 1657,2 m2 (Bẳng chữ: Một nghìn sáu trăm năm mươi bảy phẩy hai mét vuông). Hình thức sử dụng: Sử dun riêng đ) Muc đích dụng: Đất tại nông thôn: 200,0 m2; Đất trồng cây lâ...",
+          "raw_section_ii_text_preview": "[RAW_SECTION_II]\nII. Thửa đất, nhà ở và sản khác gắn liền với đất"
+        },
+        "section_ii_crop": {
+          "section_ii_crop_preview": "II. Thửa đất, nhà ở và sản khác gắn liền với đất",
+          "rejected_section_ii_preview": "Thửa đất số 666, địa chỉ: Thôn Hội Phố, xã Đông Hải, huyện Tiên Yên, tỉnh Quảng Ninh. Diện tích: 1657,2 m (Bẳng chữ: Một nghìn sáu trăm năm mươi bảy phẩy hai mét vuông). Hình thức sử dụng: Sử dun riêng đ) Muc đích dụng: Đất tại nông thôn: 2...",
+          "parcel_regex_candidate": "Thôn Hội Phố, Hải, huyện Tiên Yên, tỉnh Quảng Ninh",
+          "merged_candidate": "Thôn Hội Phố, xã Đông Hải, huyện Tiên Yên, tỉnh Quảng Ninh"
+        },
+        "post_process": {
+          "dia_chi_goc": "Thôn Hội Phố, xã Đông Hải, huyện Tiên Yên, tỉnh Quảng Ninh",
+          "dia_chi_moi": "Thôn Hội Phố, xã Đông Hải, huyện Tiên Yên, tỉnh Quảng Ninh",
+          "final": "Thôn Hội Phố, xã Đông Hải, huyện Tiên Yên, tỉnh Quảng Ninh"
+        },
+        "issue_phase": "ok"
+      },
+      "thua_dat.dien_tich_phap_ly": {
+        "raw_ocr": {
+          "raw_section_ii_regex": "1657,2 m2",
+          "raw_section_ii_text_preview": "[RAW_SECTION_II]\nII. Thửa đất, nhà ở và sản khác gắn liền với đất"
+        },
+        "section_ii_crop": {
+          "section_ii_crop_preview": "II. Thửa đất, nhà ở và sản khác gắn liền với đất",
+          "regex_candidate": "1657,2 m2",
+          "chi_tiet_area_candidates": [
+            "1657,2 m2",
+            "1457,2 m2",
+            "92,8 m2"
+          ]
+        },
+        "post_process": {
+          "sum_from_chi_tiet": "3207,2 m2",
+          "final": "1657,2 m2"
+        },
+        "issue_phase": "ok"
+      },
+      "thua_dat.hinh_thuc_su_dung": {
+        "raw_ocr": {
+          "raw_section_ii_regex": "Riêng: 1457,2 m2 Đất trồng cây lâu năm; 92,8 m2 Cấp đổi",
+          "raw_section_ii_text_preview": "[RAW_SECTION_II]\nII. Thửa đất, nhà ở và sản khác gắn liền với đất"
+        },
+        "section_ii_crop": {
+          "section_ii_crop_preview": "II. Thửa đất, nhà ở và sản khác gắn liền với đất",
+          "regex_candidate": "dung: Sử dun Riêng"
+        },
+        "post_process": {
+          "normalized": "Riêng: 1457,2 m2 Đất trồng cây lâu năm; 92,8 m2 Cấp đổi",
+          "final": "Riêng: 1457,2 m2 Đất trồng cây lâu năm; 92,8 m2 Cấp đổi"
+        },
+        "issue_phase": "post_process_merge"
+      },
+      "thua_dat.chi_tiet_su_dung[0].muc_dich": {
+        "raw_ocr": {
+          "raw_section_ii_regex": "Thôn Hội Phố, xã Đông Hải, huyện Tiên Yên, tỉnh Quảng Ninh. Diện tích",
+          "raw_section_ii_text_preview": "[RAW_SECTION_II]\nII. Thửa đất, nhà ở và sản khác gắn liền với đất"
+        },
+        "section_ii_crop": {
+          "section_ii_crop_preview": "II. Thửa đất, nhà ở và sản khác gắn liền với đất",
+          "u_type_candidate": "Muc đích dụng: Đất tại nông thôn: 200,0 m2; Đất trồng cây lâu năm: 1457,2 m2 han dụng: Đât 'tại nông thôn: Lâu dài; Đất cây lâu năm: 01/07/206",
+          "split_parser_details": [
+            {
+              "muc_dich": "Đất trồng",
+              "dien_tich": "200,0 m2",
+              "thoi_han": "01/07/206"
+            }
+          ],
+          "first_detail_candidate": "Thôn Hội Phố, xã Đông Hải, huyện Tiên Yên, tỉnh Quảng Ninh. Diện tích"
+        },
+        "post_process": {
+          "selection_reason": "legacy_parser",
+          "final_primary_purpose": "Thôn Hội Phố, xã Đông Hải, huyện Tiên Yên, tỉnh Quảng Ninh. Diện tích",
+          "final_details": [
+            {
+              "muc_dich": "Thôn Hội Phố, xã Đông Hải, huyện Tiên Yên, tỉnh Quảng Ninh. Diện tích",
+              "dien_tich": "1657,2 m2",
+              "thoi_han": null
+            },
+            {
+              "muc_dich": "Đất trồng cây lâu năm",
+              "dien_tich": "1457,2 m2",
+              "thoi_han": "Lâu dài"
+            },
+            {
+              "muc_dich": "Cấp đổi",
+              "dien_tich": "92,8 m2",
+              "thoi_han": null
+            }
+          ]
+        },
+        "issue_phase": "ok"
+      },
+      "thua_dat.chi_tiet_su_dung[0].dien_tich": {
+        "raw_ocr": {
+          "raw_section_ii_legal_area": "1657,2 m2",
+          "raw_section_ii_detail_areas": [
+            "1657,2 m2",
+            "1457,2 m2",
+            "92,8 m2"
+          ]
+        },
+        "section_ii_crop": {
+          "legal_area_candidate": "1657,2 m2",
+          "first_detail_area_candidate": "1657,2 m2"
+        },
+        "post_process": {
+          "single_purpose_area_inferred": false,
+          "final": "1657,2 m2"
+        },
+        "issue_phase": "ok"
+      },
+      "thua_dat.nguon_goc": {
+        "raw_ocr": {
+          "raw_section_ii_candidate": "Công nhận QSDĐ như giao không tiên sử dụng栻"
+        },
+        "section_ii_crop": {
+          "vlm_label_raw": "Công nhận QSDĐ như giao không tiên sử dụng đẩt",
+          "vlm_label_candidate": "Công nhận QSDĐ như giao không tiên sử dụng đẩt",
+          "vlm_label_reject_reason": null,
+          "vlm_after_term_raw": null,
+          "vlm_after_term_candidate": null,
+          "vlm_after_term_reject_reason": "missing",
+          "regex_candidate": "Công nhận QSDĐ như giao không tiên sử dụng đẩt"
+        },
+        "post_process": {
+          "selection_reason": "section_ii_vlm_labeled_origin",
+          "final": "Công nhận QSDĐ như giao không tiên sử dụng đẩt"
+        },
+        "issue_phase": "ok"
+      },
+      "nha_o.cap_hang": {
+        "section_ii_crop": {
+          "house_empty_marker": false,
+          "grade_candidate": null
+        },
+        "post_process": {
+          "final": null
+        },
+        "issue_phase": "raw_ocr"
+      }
+    },
+    "nha_o": {
+      "loai_nha": null,
+      "dia_chi": "Thôn Hội Phố, xã Đông Hải, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dia_chi_goc": "Thôn Hội Phố, xã Đông Hải, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dia_chi_moi": "Thôn Hội Phố, xã Đông Hải, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dien_tich_xay_dung_cu": null,
+      "dien_tich_san_cu": null,
+      "dien_tich_xay_dung_moi": null,
+      "dien_tich_san_moi": null,
+      "cap_hang": null,
+      "hinh_thuc_so_huu": null
+    },
+    "bang_toa_do_goc_ranh": {
+      "he_toa_do": "VN-2000",
+      "diem_chi_tiet": [
+        {
+          "diem": "1",
+          "x": "2358098.430",
+          "y": "474086.440",
+          "canh": "27.00",
+          "canh_source": "ocr",
+          "wgs84": {
+            "lat": 21.31825452,
+            "lng": 107.50020253
+          },
+          "google_maps_url": "https://www.google.com/maps?q=21.31825452,107.50020253"
+        },
+        {
+          "diem": "1",
+          "x": "2358137.230",
+          "y": "474050.810",
+          "canh": "28.00",
+          "canh_source": "ocr",
+          "wgs84": {
+            "lat": 21.31860448,
+            "lng": 107.49985848
+          },
+          "google_maps_url": "https://www.google.com/maps?q=21.31860448,107.49985848"
+        },
+        {
+          "diem": "2",
+          "x": "2358131.640",
+          "y": "474065.480",
+          "canh": "37.17",
+          "canh_source": "calculated",
+          "wgs84": {
+            "lat": 21.31855419,
+            "lng": 107.49999998
+          },
+          "google_maps_url": "https://www.google.com/maps?q=21.31855419,107.49999998"
+        },
+        {
+          "diem": "2",
+          "x": "2358099.670",
+          "y": "474084.440",
+          "canh": "2.13",
+          "canh_source": "ocr",
+          "wgs84": {
+            "lat": 21.3182657,
+            "lng": 107.50018323
+          },
+          "google_maps_url": "https://www.google.com/maps?q=21.3182657,107.50018323"
+        },
+        {
+          "diem": "22",
+          "x": "2358102.910",
+          "y": "474039.830",
+          "canh": "29.00",
+          "canh_source": "ocr",
+          "wgs84": {
+            "lat": 21.31829432,
+            "lng": 107.49975316
+          },
+          "google_maps_url": "https://www.google.com/maps?q=21.31829432,107.49975316"
+        },
+        {
+          "diem": "22",
+          "x": "2358100.671",
+          "y": "474082.650",
+          "canh": "33.18",
+          "canh_source": "calculated",
+          "wgs84": {
+            "lat": 21.31827471,
+            "lng": 107.50016596
+          },
+          "google_maps_url": "https://www.google.com/maps?q=21.31827471,107.50016596"
+        },
+        {
+          "diem": "22",
+          "x": "2358130.130",
+          "y": "474067.390",
+          "canh": "30.00",
+          "canh_source": "ocr",
+          "wgs84": {
+            "lat": 21.31854058,
+            "lng": 107.50001841
+          },
+          "google_maps_url": "https://www.google.com/maps?q=21.31854058,107.50001841"
+        },
+        {
+          "diem": "4",
+          "x": "2358100.721",
+          "y": "474082.640",
+          "canh": "122287.95",
+          "canh_source": "calculated",
+          "wgs84": {
+            "lat": 21.31827516,
+            "lng": 107.50016586
+          },
+          "google_maps_url": "https://www.google.com/maps?q=21.31827516,107.50016586"
+        },
+        {
+          "diem": "22",
+          "x": "2235812.773",
+          "y": "474070.440",
+          "canh": "31.00",
+          "canh_source": "ocr",
+          "wgs84": {
+            "lat": 20.21363612,
+            "lng": 107.50185833
+          },
+          "google_maps_url": "https://www.google.com/maps?q=20.21363612,107.50185833"
+        },
+        {
+          "diem": "2",
+          "x": "2358099.230",
+          "y": "474080.830",
+          "canh": "21.34",
+          "canh_source": "calculated",
+          "wgs84": {
+            "lat": 21.31826167,
+            "lng": 107.50014844
+          },
+          "google_maps_url": "https://www.google.com/maps?q=21.31826167,107.50014844"
+        },
+        {
+          "diem": "2",
+          "x": "2358120.190",
+          "y": "474076.820",
+          "canh": "32.00",
+          "canh_source": "ocr",
+          "wgs84": {
+            "lat": 21.31845093,
+            "lng": 107.50010946
+          },
+          "google_maps_url": "https://www.google.com/maps?q=21.31845093,107.50010946"
+        },
+        {
+          "diem": "2",
+          "x": "2358097.651",
+          "y": "474079.200",
+          "canh": "18.94",
+          "canh_source": "calculated",
+          "wgs84": {
+            "lat": 21.31824738,
+            "lng": 107.50013275
+          },
+          "google_maps_url": "https://www.google.com/maps?q=21.31824738,107.50013275"
+        },
+        {
+          "diem": "2",
+          "x": "2358116.570",
+          "y": "474080.060",
+          "canh": "33.00",
+          "canh_source": "ocr",
+          "wgs84": {
+            "lat": 21.31841828,
+            "lng": 107.50014075
+          },
+          "google_maps_url": "https://www.google.com/maps?q=21.31841828,107.50014075"
+        },
+        {
+          "diem": "2",
+          "x": "2358096.500",
+          "y": "474080.110",
+          "canh": "17.13",
+          "canh_source": "calculated",
+          "wgs84": {
+            "lat": 21.318237,
+            "lng": 107.50014154
+          },
+          "google_maps_url": "https://www.google.com/maps?q=21.318237,107.50014154"
+        },
+        {
+          "diem": "2",
+          "x": "2358112.940",
+          "y": "474084.920",
+          "canh": "14.21",
+          "canh_source": "ocr",
+          "wgs84": {
+            "lat": 21.31838556,
+            "lng": 107.50018766
+          },
+          "google_maps_url": "https://www.google.com/maps?q=21.31838556,107.50018766"
+        },
+        {
+          "diem": "2",
+          "x": "2358124.590",
+          "y": "474043.170",
+          "canh": "34.00",
+          "canh_source": "ocr",
+          "wgs84": {
+            "lat": 21.31849019,
+            "lng": 107.49978503
+          },
+          "google_maps_url": "https://www.google.com/maps?q=21.31849019,107.49978503"
+        },
+        {
+          "diem": "2",
+          "x": "2358093.470",
+          "y": "474084.320",
+          "canh": "16.19",
+          "canh_source": "calculated",
+          "wgs84": {
+            "lat": 21.31820969,
+            "lng": 107.50018217
+          },
+          "google_maps_url": "https://www.google.com/maps?q=21.31820969,107.50018217"
+        },
+        {
+          "diem": "2",
+          "x": "2358106.970",
+          "y": "474093.260",
+          "canh": "35.00",
+          "canh_source": "ocr",
+          "wgs84": {
+            "lat": 21.31833176,
+            "lng": 107.50026814
+          },
+          "google_maps_url": "https://www.google.com/maps?q=21.31833176,107.50026814"
+        },
+        {
+          "diem": "2",
+          "x": "2358081.980",
+          "y": "474076.160",
+          "canh": "28.87",
+          "canh_source": "calculated",
+          "wgs84": {
+            "lat": 21.31810579,
+            "lng": 107.50010369
+          },
+          "google_maps_url": "https://www.google.com/maps?q=21.31810579,107.50010369"
+        },
+        {
+          "diem": "2",
+          "x": "2358105.710",
+          "y": "474092.600",
+          "canh": "36.00",
+          "canh_source": "ocr",
+          "wgs84": {
+            "lat": 21.31832037,
+            "lng": 107.5002618
+          },
+          "google_maps_url": "https://www.google.com/maps?q=21.31832037,107.5002618"
+        },
+        {
+          "diem": "2",
+          "x": "2358127.450",
+          "y": "474049.510",
+          "canh": "48.29",
+          "canh_source": "calculated",
+          "wgs84": {
+            "lat": 21.31851612,
+            "lng": 107.4998461
+          },
+          "google_maps_url": "https://www.google.com/maps?q=21.31851612,107.4998461"
+        },
+        {
+          "diem": "2",
+          "x": "2358104.680",
+          "y": "474092.100",
+          "canh": "9.87",
+          "canh_source": "ocr",
+          "wgs84": {
+            "lat": 21.31831106,
+            "lng": 107.50025699
+          },
+          "google_maps_url": "https://www.google.com/maps?q=21.31831106,107.50025699"
+        },
+        {
+          "diem": "2",
+          "x": "2358091.630",
+          "y": "474053.480",
+          "canh": "11.82",
+          "canh_source": "calculated",
+          "wgs84": {
+            "lat": 21.31819263,
+            "lng": 107.49988491
+          },
+          "google_maps_url": "https://www.google.com/maps?q=21.31819263,107.49988491"
+        },
+        {
+          "diem": "2",
+          "x": "2358103.144",
+          "y": "474050.810",
+          "canh": "7.43",
+          "canh_source": "calculated",
+          "wgs84": {
+            "lat": 21.31829659,
+            "lng": 107.499859
+          },
+          "google_maps_url": "https://www.google.com/maps?q=21.31829659,107.499859"
+        },
+        {
+          "diem": "12",
+          "x": "2358097.150",
+          "y": "474046.420",
+          "canh": "43.11",
+          "canh_source": "calculated",
+          "wgs84": {
+            "lat": 21.31824239,
+            "lng": 107.49981677
+          },
+          "google_maps_url": "https://www.google.com/maps?q=21.31824239,107.49981677"
+        },
+        {
+          "diem": "2",
+          "x": "2358101.950",
+          "y": "474089.260",
+          "canh": "122291.96",
+          "canh_source": "calculated",
+          "wgs84": {
+            "lat": 21.31828636,
+            "lng": 107.50022966
+          },
+          "google_maps_url": "https://www.google.com/maps?q=21.31828636,107.50022966"
+        },
+        {
+          "diem": "13",
+          "x": "2235810.000",
+          "y": "474042.800",
+          "canh": "122289.78",
+          "canh_source": "calculated",
+          "wgs84": {
+            "lat": 20.21361069,
+            "lng": 107.50159386
+          },
+          "google_maps_url": "https://www.google.com/maps?q=20.21361069,107.50159386"
+        },
+        {
+          "diem": "2",
+          "x": "2358099.770",
+          "y": "474087.550",
+          "canh": "1.74",
+          "canh_source": "calculated",
+          "wgs84": {
+            "lat": 21.31826664,
+            "lng": 107.50021321
+          },
+          "google_maps_url": "https://www.google.com/maps?q=21.31826664,107.50021321"
+        }
+      ],
+      "wgs84_center": {
+        "lat": 21.31825452,
+        "lng": 107.50020253,
+        "diem": "1",
+        "google_maps_url": "https://www.google.com/maps?q=21.31825452,107.50020253"
+      },
+      "google_maps_url": "https://www.google.com/maps?q=21.31825452,107.50020253",
+      "he_toa_do_wgs84": "WGS84",
+      "diem_chi_tiet_wgs84": [
+        {
+          "diem": "1",
+          "lat": "21.31825452",
+          "lng": "107.50020253",
+          "google_maps_url": "https://www.google.com/maps?q=21.31825452,107.50020253"
+        },
+        {
+          "diem": "1",
+          "lat": "21.31860448",
+          "lng": "107.49985848",
+          "google_maps_url": "https://www.google.com/maps?q=21.31860448,107.49985848"
+        },
+        {
+          "diem": "2",
+          "lat": "21.31855419",
+          "lng": "107.49999998",
+          "google_maps_url": "https://www.google.com/maps?q=21.31855419,107.49999998"
+        },
+        {
+          "diem": "2",
+          "lat": "21.31826570",
+          "lng": "107.50018323",
+          "google_maps_url": "https://www.google.com/maps?q=21.3182657,107.50018323"
+        },
+        {
+          "diem": "22",
+          "lat": "21.31829432",
+          "lng": "107.49975316",
+          "google_maps_url": "https://www.google.com/maps?q=21.31829432,107.49975316"
+        },
+        {
+          "diem": "22",
+          "lat": "21.31827471",
+          "lng": "107.50016596",
+          "google_maps_url": "https://www.google.com/maps?q=21.31827471,107.50016596"
+        },
+        {
+          "diem": "22",
+          "lat": "21.31854058",
+          "lng": "107.50001841",
+          "google_maps_url": "https://www.google.com/maps?q=21.31854058,107.50001841"
+        },
+        {
+          "diem": "4",
+          "lat": "21.31827516",
+          "lng": "107.50016586",
+          "google_maps_url": "https://www.google.com/maps?q=21.31827516,107.50016586"
+        },
+        {
+          "diem": "22",
+          "lat": "20.21363612",
+          "lng": "107.50185833",
+          "google_maps_url": "https://www.google.com/maps?q=20.21363612,107.50185833"
+        },
+        {
+          "diem": "2",
+          "lat": "21.31826167",
+          "lng": "107.50014844",
+          "google_maps_url": "https://www.google.com/maps?q=21.31826167,107.50014844"
+        },
+        {
+          "diem": "2",
+          "lat": "21.31845093",
+          "lng": "107.50010946",
+          "google_maps_url": "https://www.google.com/maps?q=21.31845093,107.50010946"
+        },
+        {
+          "diem": "2",
+          "lat": "21.31824738",
+          "lng": "107.50013275",
+          "google_maps_url": "https://www.google.com/maps?q=21.31824738,107.50013275"
+        },
+        {
+          "diem": "2",
+          "lat": "21.31841828",
+          "lng": "107.50014075",
+          "google_maps_url": "https://www.google.com/maps?q=21.31841828,107.50014075"
+        },
+        {
+          "diem": "2",
+          "lat": "21.31823700",
+          "lng": "107.50014154",
+          "google_maps_url": "https://www.google.com/maps?q=21.318237,107.50014154"
+        },
+        {
+          "diem": "2",
+          "lat": "21.31838556",
+          "lng": "107.50018766",
+          "google_maps_url": "https://www.google.com/maps?q=21.31838556,107.50018766"
+        },
+        {
+          "diem": "2",
+          "lat": "21.31849019",
+          "lng": "107.49978503",
+          "google_maps_url": "https://www.google.com/maps?q=21.31849019,107.49978503"
+        },
+        {
+          "diem": "2",
+          "lat": "21.31820969",
+          "lng": "107.50018217",
+          "google_maps_url": "https://www.google.com/maps?q=21.31820969,107.50018217"
+        },
+        {
+          "diem": "2",
+          "lat": "21.31833176",
+          "lng": "107.50026814",
+          "google_maps_url": "https://www.google.com/maps?q=21.31833176,107.50026814"
+        },
+        {
+          "diem": "2",
+          "lat": "21.31810579",
+          "lng": "107.50010369",
+          "google_maps_url": "https://www.google.com/maps?q=21.31810579,107.50010369"
+        },
+        {
+          "diem": "2",
+          "lat": "21.31832037",
+          "lng": "107.50026180",
+          "google_maps_url": "https://www.google.com/maps?q=21.31832037,107.5002618"
+        },
+        {
+          "diem": "2",
+          "lat": "21.31851612",
+          "lng": "107.49984610",
+          "google_maps_url": "https://www.google.com/maps?q=21.31851612,107.4998461"
+        },
+        {
+          "diem": "2",
+          "lat": "21.31831106",
+          "lng": "107.50025699",
+          "google_maps_url": "https://www.google.com/maps?q=21.31831106,107.50025699"
+        },
+        {
+          "diem": "2",
+          "lat": "21.31819263",
+          "lng": "107.49988491",
+          "google_maps_url": "https://www.google.com/maps?q=21.31819263,107.49988491"
+        },
+        {
+          "diem": "2",
+          "lat": "21.31829659",
+          "lng": "107.49985900",
+          "google_maps_url": "https://www.google.com/maps?q=21.31829659,107.499859"
+        },
+        {
+          "diem": "12",
+          "lat": "21.31824239",
+          "lng": "107.49981677",
+          "google_maps_url": "https://www.google.com/maps?q=21.31824239,107.49981677"
+        },
+        {
+          "diem": "2",
+          "lat": "21.31828636",
+          "lng": "107.50022966",
+          "google_maps_url": "https://www.google.com/maps?q=21.31828636,107.50022966"
+        },
+        {
+          "diem": "13",
+          "lat": "20.21361069",
+          "lng": "107.50159386",
+          "google_maps_url": "https://www.google.com/maps?q=20.21361069,107.50159386"
+        },
+        {
+          "diem": "2",
+          "lat": "21.31826664",
+          "lng": "107.50021321",
+          "google_maps_url": "https://www.google.com/maps?q=21.31826664,107.50021321"
+        }
+      ]
+    },
+    "lich_su_bien_dong": [
+      {
+        "ngay_ky": null,
+        "noi_dung": "Thế chấp tại nông thôn: 200"
+      },
+      {
+        "ngay_ky": "01/05/2024",
+        "noi_dung": "Xóa nội dung thế chấp/ngăn chặn không hợp lệ liên quan đăng ký ngày 08/05/2023; mã OCR: 0862 11.000777.XC VP, ngày 01/05/2024."
+      }
+    ],
+    "consultation_summary": "Sổ đỏ số DB 308707. Chủ sở hữu: ĐỖ THANH DIỆN & NGUYỄN THỊ MINH. Thửa 666, diện tích 1657,2 m2. Tình trạng: Cleared. Biến động gần nhất: Xóa nội dung thế chấp/ngăn chặn không hợp lệ liên quan đăng ...",
+    "mortgage_status": "Đã xóa nội dung thế chấp/ngăn chặn theo biến động ngày 01/05/2024"
+  },
+  "vector_point_ids": [
+    "0e402bf1-5ef1-41d9-93d8-19ece817699f"
+  ],
+  "processing_time": 203.05754000000002,
+  "latency_breakdown_ms": {
+    "preprocessing": 12599.29,
+    "classification": 0.0,
+    "ocr_engine": 165907.11,
+    "refinement": 0.0,
+    "field_extraction": 22394.65,
+    "ai_fallback": 0.0,
+    "ocr_detail": {
+      "crops": [
+        {
+          "cluster_index": 0,
+          "section": "raw",
+          "vlm_calls": 0,
+          "status": "skipped_not_required",
+          "elapsed_ms": 0.0
+        },
+        {
+          "cluster_index": 1,
+          "section": "HEADER",
+          "vlm_calls": 0,
+          "status": "skipped_not_required",
+          "elapsed_ms": 0.0
+        },
+        {
+          "cluster_index": 2,
+          "section": "HEADER",
+          "vlm_calls": 0,
+          "status": "skipped_not_required",
+          "elapsed_ms": 0.0
+        },
+        {
+          "cluster_index": 3,
+          "section": "raw",
+          "vlm_calls": 0,
+          "status": "skipped_not_required",
+          "elapsed_ms": 0.0
+        },
+        {
+          "cluster_index": 4,
+          "section": "HEADER",
+          "vlm_calls": 0,
+          "status": "skipped_not_required",
+          "elapsed_ms": 0.0
+        },
+        {
+          "cluster_index": 5,
+          "section": "SECTION_I",
+          "vlm_calls": 1,
+          "status": "refined",
+          "elapsed_ms": 15096.63
+        },
+        {
+          "cluster_index": 6,
+          "section": "raw",
+          "vlm_calls": 0,
+          "status": "skipped_not_required",
+          "elapsed_ms": 0.0
+        },
+        {
+          "cluster_index": 7,
+          "section": "SECTION_II",
+          "vlm_calls": 2,
+          "status": "rejected:numerical_hallucination_detected (New number: 2064)",
+          "elapsed_ms": 60112.11
+        },
+        {
+          "cluster_index": 8,
+          "section": "SIGNATORY",
+          "vlm_calls": 1,
+          "status": "refined",
+          "elapsed_ms": 10648.55
+        },
+        {
+          "cluster_index": 9,
+          "section": "raw",
+          "vlm_calls": 0,
+          "status": "skipped_not_required",
+          "elapsed_ms": 0.0
+        },
+        {
+          "cluster_index": 10,
+          "section": "raw",
+          "vlm_calls": 0,
+          "status": "skipped_not_required",
+          "elapsed_ms": 0.0
+        },
+        {
+          "cluster_index": 11,
+          "section": "COORD_TABLE",
+          "vlm_calls": 0,
+          "status": "easyocr_table",
+          "elapsed_ms": 20577.46
+        },
+        {
+          "cluster_index": 12,
+          "section": "SECTION_IV",
+          "vlm_calls": 1,
+          "status": "refined",
+          "elapsed_ms": 36635.12
+        }
+      ],
+      "vlm_calls": [
+        {
+          "phase": "crop_refine",
+          "cluster_index": 5,
+          "section": "SECTION_I",
+          "crop_part": 0,
+          "max_num": 3,
+          "elapsed_ms": 15054.92,
+          "status": "ok"
+        },
+        {
+          "phase": "crop_refine",
+          "cluster_index": 7,
+          "section": "SECTION_II",
+          "crop_part": 0,
+          "max_num": 3,
+          "elapsed_ms": 47304.77,
+          "status": "ok"
+        },
+        {
+          "phase": "crop_refine",
+          "cluster_index": 7,
+          "section": "SECTION_II",
+          "crop_part": 1,
+          "max_num": 3,
+          "elapsed_ms": 11779.18,
+          "status": "ok"
+        },
+        {
+          "phase": "crop_refine",
+          "cluster_index": 8,
+          "section": "SIGNATORY",
+          "crop_part": 0,
+          "max_num": 3,
+          "elapsed_ms": 10633.22,
+          "status": "ok"
+        },
+        {
+          "phase": "crop_refine",
+          "cluster_index": 12,
+          "section": "SECTION_IV",
+          "crop_part": 0,
+          "max_num": 1,
+          "elapsed_ms": 36543.94,
+          "status": "ok"
+        },
+        {
+          "phase": "json_pass",
+          "cluster_index": null,
+          "section": "FULL_IMAGE",
+          "crop_part": null,
+          "max_num": 4,
+          "elapsed_ms": 12966.24,
+          "status": "ok"
+        }
+      ],
+      "vlm_call_total": 134282.27,
+      "skipped_cadastral_sections": [
+        "HEADER",
+        "raw"
+      ]
+    },
+    "total": 203057.54
+  }
+}

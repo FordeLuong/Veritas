@@ -1,0 +1,242 @@
+{
+  "sample_id": "CN_737_CD",
+  "source_file": "CN-737_CD.pdf",
+  "document_type": "CADASTRAL",
+  "prediction_source": "hybrid_api",
+  "engine": "hybrid",
+  "extracted_data": {
+    "thong_tin_gcn": {
+      "so_phat_hanh": "BA 350137",
+      "so_vao_so_cap": null,
+      "ngay_ky_cap": null,
+      "co_quan_cap": "huyện Tiên Yên"
+    },
+    "chu_so_huu": [
+      {
+        "ho_ten": "VŨ THỊ HÀ",
+        "nam_sinh": 1972,
+        "cmnd_so": "100960656",
+        "dia_chi_thuong_tru": "Thôn Đông Ngũ, xã Đông Ngũ, huyện Tiên Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_goc": "Thôn Đông Ngũ, xã Đông Ngũ, huyện Tiên Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_moi": "Thôn Đông Ngũ, xã Đông Ngũ, huyện Tiên Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_normalized": false
+      }
+    ],
+    "thua_dat": {
+      "thua_dat_so": null,
+      "to_ban_do_so": null,
+      "dia_chi": "Thôn Đông Ngũ, xã Đông Ngũ, Huyện Tiên Yên",
+      "dien_tich_phap_ly": "79 m2",
+      "dien_tich_do_dac_moi": null,
+      "hinh_thuc_su_dung": "Riêng: 79 m2 Đất ở; chung: Không",
+      "chi_tiet_su_dung": [
+        {
+          "muc_dich": "Đất ở",
+          "dien_tich": "79 m2",
+          "thoi_han": "Lâu dài"
+        }
+      ],
+      "nguon_goc": "Nhận chuyển nhượng quyền sử dụng đất",
+      "dia_chi_goc": "Thôn Đông Ngũ, xã Đông Ngũ, Huyện Tiên Yên",
+      "dia_chi_moi": "Thôn Đông Ngũ, Xã Tiên Yên, Tỉnh Quảng Ninh"
+    },
+    "nha_o": {
+      "loai_nha": null,
+      "dia_chi": "Thôn Đông Ngũ, xã Đông Ngũ, Huyện Tiên Yên",
+      "dien_tich_xay_dung_cu": null,
+      "dien_tich_san_cu": null,
+      "dien_tich_xay_dung_moi": null,
+      "dien_tich_san_moi": null,
+      "cap_hang": null,
+      "hinh_thuc_so_huu": null,
+      "dia_chi_goc": "Thôn Đông Ngũ, xã Đông Ngũ, Huyện Tiên Yên",
+      "dia_chi_moi": "Thôn Đông Ngũ, Xã Tiên Yên, Tỉnh Quảng Ninh"
+    },
+    "bang_toa_do_goc_ranh": {
+      "he_toa_do": null,
+      "diem_chi_tiet": [
+        {
+          "diem": null,
+          "x": null,
+          "y": null,
+          "canh": null
+        }
+      ]
+    },
+    "lich_su_bien_dong": [
+      {
+        "ngay_ky": null,
+        "noi_dung": "Lưu ý: 3. Tuyệt đối không được tóm tắt, không gộp các lần thay đổi, không tự giải thích. 4. Chép chính xác từng chữ số, tên người, ngày ký, cơ quan xác nhận. CHỨC THUYẾT 1. TRÍ CHƯA XUẤT ĐẦY ĐỦ VÀ NGUYÊN VĂN tất cả các lần thay đổi ghi trong ảnh (kể cả thế chấp đã xóa). 2. Tuyệt đối không được tóm tắt, không gộp các lần thay đổi, không tự giải thích. 3. Chép chính xác từng chữ số, tên người, ngày ký, cơ quan xác nhận."
+      },
+      {
+        "ngay_ky": "01/05/2024",
+        "noi_dung": "Xóa nội dung thế chấp/ngăn chặn không hợp lệ liên quan đăng ký ngày 08/05/2023; mã OCR: 0862 11.000777.XC VP, ngày 01/05/2024."
+      },
+      {
+        "ngay_ky": "11/04/2025",
+        "noi_dung": "Thu hồi toàn bộ quyền sử dụng đất của Lý Thị Lan, CCCD: 022167003600. Mã hồ sơ 000419.1.K.001."
+      }
+    ],
+    "mortgage_status": "Đã xóa nội dung thế chấp/ngăn chặn"
+  },
+  "_meta": {
+    "status": "success",
+    "api_status": "success",
+    "vector_point_ids": [
+      "15d72535-b8f6-4215-bb5f-b69a4d22d7a0"
+    ],
+    "processing_time": 66.99683999999999,
+    "latency_breakdown_ms": {
+      "preprocessing": 9466.05,
+      "classification": 0.0,
+      "ocr_engine": 55894.94,
+      "refinement": 0.0,
+      "field_extraction": 653.83,
+      "ai_fallback": 0.0,
+      "ocr_detail": {
+        "crops": [
+          {
+            "cluster_index": 0,
+            "section": "raw",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          },
+          {
+            "cluster_index": 1,
+            "section": "SECTION_IV",
+            "vlm_calls": 1,
+            "status": "refined",
+            "elapsed_ms": 13315.32
+          },
+          {
+            "cluster_index": 2,
+            "section": "raw",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          },
+          {
+            "cluster_index": 3,
+            "section": "HEADER",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          },
+          {
+            "cluster_index": 4,
+            "section": "SECTION_I",
+            "vlm_calls": 1,
+            "status": "refined",
+            "elapsed_ms": 9161.25
+          },
+          {
+            "cluster_index": 5,
+            "section": "raw",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          },
+          {
+            "cluster_index": 6,
+            "section": "SECTION_II",
+            "vlm_calls": 2,
+            "status": "rejected:section_ii_descriptive_output",
+            "elapsed_ms": 20564.18
+          },
+          {
+            "cluster_index": 7,
+            "section": "raw",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          },
+          {
+            "cluster_index": 8,
+            "section": "SECTION_II",
+            "vlm_calls": 1,
+            "status": "rejected:MISSING: Mục đích sử dụng (mục đ)",
+            "elapsed_ms": 3734.45
+          },
+          {
+            "cluster_index": 9,
+            "section": "raw",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          },
+          {
+            "cluster_index": 10,
+            "section": "HEADER",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          }
+        ],
+        "vlm_calls": [
+          {
+            "phase": "crop_refine",
+            "cluster_index": 1,
+            "section": "SECTION_IV",
+            "crop_part": 0,
+            "max_num": 1,
+            "elapsed_ms": 13295.05,
+            "status": "ok"
+          },
+          {
+            "phase": "crop_refine",
+            "cluster_index": 4,
+            "section": "SECTION_I",
+            "crop_part": 0,
+            "max_num": 3,
+            "elapsed_ms": 9140.39,
+            "status": "ok"
+          },
+          {
+            "phase": "crop_refine",
+            "cluster_index": 6,
+            "section": "SECTION_II",
+            "crop_part": 0,
+            "max_num": 3,
+            "elapsed_ms": 11059.67,
+            "status": "ok"
+          },
+          {
+            "phase": "crop_refine",
+            "cluster_index": 6,
+            "section": "SECTION_II",
+            "crop_part": 1,
+            "max_num": 3,
+            "elapsed_ms": 9433.3,
+            "status": "ok"
+          },
+          {
+            "phase": "crop_refine",
+            "cluster_index": 8,
+            "section": "SECTION_II",
+            "crop_part": 0,
+            "max_num": 3,
+            "elapsed_ms": 3727.74,
+            "status": "ok"
+          },
+          {
+            "phase": "json_pass",
+            "cluster_index": null,
+            "section": "FULL_IMAGE",
+            "crop_part": null,
+            "max_num": 4,
+            "elapsed_ms": 3187.97,
+            "status": "ok"
+          }
+        ],
+        "vlm_call_total": 49844.12,
+        "skipped_cadastral_sections": [
+          "HEADER",
+          "raw"
+        ]
+      },
+      "total": 66996.84
+    },
+    "raw_response_file": "candidates_raw/CN_737_CD.raw.json"
+  }
+}

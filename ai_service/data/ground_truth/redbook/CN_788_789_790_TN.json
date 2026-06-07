@@ -1,0 +1,217 @@
+{
+  "sample_id": "CN_788_789_790_TN",
+  "source_file": "CN-788-789-790_TN.pdf",
+  "document_type": "CADASTRAL",
+  "label_status": "manual_checked_draft",
+  "label_source": "user_supplied_ocr_text",
+  "quality_tags": [
+    "has_diagram_edges",
+    "change_history",
+    "land_use_conversion_history",
+    "road_corridor_note",
+    "noisy_ocr_history"
+  ],
+  "ground_truth": {
+    "thong_tin_gcn": {
+      "so_phat_hanh": "CH 486113",
+      "so_vao_so_cap": "CH-02821",
+      "ngay_ky_cap": "15/11/2017",
+      "co_quan_cap": "ỦY BAN NHÂN DÂN HUYỆN TIÊN YÊN"
+    },
+    "chu_so_huu": [
+      {
+        "ho_ten": "PHẠM ĐỨC VĂN",
+        "nam_sinh": "1983",
+        "cmnd_so": "037083002034",
+        "dia_chi_thuong_tru": "Thôn Trường Tiến, xã Hải Lạng, huyện Tiên Yên, tỉnh Quảng Ninh"
+      },
+      {
+        "ho_ten": "TRẦN THỊ TUYẾT",
+        "nam_sinh": "1985",
+        "cmnd_so": "022183002444",
+        "dia_chi_thuong_tru": "Thôn Trường Tiến, xã Hải Lạng, huyện Tiên Yên, tỉnh Quảng Ninh"
+      }
+    ],
+    "thua_dat": {
+      "thua_dat_so": "67",
+      "to_ban_do_so": "107",
+      "dia_chi": "Thôn Trường Tiến, xã Hải Lạng, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dien_tich_phap_ly": "598,5 m2",
+      "dien_tich_do_dac_moi": null,
+      "hinh_thuc_su_dung": "Riêng: đất ở 69 m2; đất trồng cây hàng năm khác 529,5 m2; chung: Không",
+      "chi_tiet_su_dung": [
+        {
+          "muc_dich": "Đất ở tại nông thôn",
+          "dien_tich": "69 m2",
+          "thoi_han": "Lâu dài"
+        },
+        {
+          "muc_dich": "Đất trồng cây hàng năm khác",
+          "dien_tich": "529,5 m2",
+          "thoi_han": "30/12/2053"
+        }
+      ],
+      "nguon_goc": "Công nhận QSDĐ như giao đất không thu tiền sử dụng đất"
+    },
+    "nha_o": {
+      "loai_nha": "-/-",
+      "dia_chi": null,
+      "dien_tich_xay_dung_cu": null,
+      "dien_tich_san_cu": null,
+      "dien_tich_xay_dung_moi": null,
+      "dien_tich_san_moi": null,
+      "cap_hang": null,
+      "hinh_thuc_so_huu": null
+    },
+    "bang_toa_do_goc_ranh": {
+      "he_toa_do": null,
+      "diem_chi_tiet": [
+        {
+          "diem": "1",
+          "x": null,
+          "y": null,
+          "canh": "1.40"
+        },
+        {
+          "diem": "2",
+          "x": null,
+          "y": null,
+          "canh": "2.52"
+        },
+        {
+          "diem": "3",
+          "x": null,
+          "y": null,
+          "canh": "5.40"
+        },
+        {
+          "diem": "4",
+          "x": null,
+          "y": null,
+          "canh": "4.72"
+        },
+        {
+          "diem": "5",
+          "x": null,
+          "y": null,
+          "canh": "1.45"
+        },
+        {
+          "diem": "6",
+          "x": null,
+          "y": null,
+          "canh": "1.28"
+        },
+        {
+          "diem": "7",
+          "x": null,
+          "y": null,
+          "canh": "2.23"
+        },
+        {
+          "diem": "8",
+          "x": null,
+          "y": null,
+          "canh": "9.53"
+        },
+        {
+          "diem": "9",
+          "x": null,
+          "y": null,
+          "canh": "2.96"
+        },
+        {
+          "diem": "10",
+          "x": null,
+          "y": null,
+          "canh": "1.68"
+        },
+        {
+          "diem": "11",
+          "x": null,
+          "y": null,
+          "canh": "1.80"
+        },
+        {
+          "diem": "12",
+          "x": null,
+          "y": null,
+          "canh": "3.91"
+        },
+        {
+          "diem": "13",
+          "x": null,
+          "y": null,
+          "canh": "16.51"
+        },
+        {
+          "diem": "14",
+          "x": null,
+          "y": null,
+          "canh": "17.92"
+        },
+        {
+          "diem": "15",
+          "x": null,
+          "y": null,
+          "canh": "12.62"
+        },
+        {
+          "diem": "16",
+          "x": null,
+          "y": null,
+          "canh": "9.56"
+        },
+        {
+          "diem": "17",
+          "x": null,
+          "y": null,
+          "canh": "4.59"
+        },
+        {
+          "diem": "18",
+          "x": null,
+          "y": null,
+          "canh": "7.67"
+        }
+      ]
+    },
+    "lich_su_bien_dong": [
+      {
+        "ngay_ky": "16/06/2015",
+        "noi_dung": "Chuyển mục đích theo OCR: '2AC, đơn đất trồng cỏ sang năm sang A1NHD' theo Quyết định số 03/160-UBND ngày 16/04/2015. Nguồn gốc: A1NHD. Thời hạn sử dụng lâu dài. Diện tích hiện tại là 305,1 m2 đất ở; 289,7 m2 đất trồng cây hàng năm. Mã số: 003486. Cơ sở: 001. Xác nhận: GIÁM ĐỐC Nguyễn Ngọc Toàn."
+      }
+    ],
+    "mortgage_status": null
+  },
+  "_review": {
+    "required": true,
+    "notes": "Created from user-supplied OCR text. Diagram table contains edge lengths only; x/y are left null.",
+    "fields": {
+      "signer": {
+        "issue_signer": "Lương Ái Phát",
+        "position": "PHÓ CHỦ TỊCH"
+      },
+      "ghi_chu": [
+        "Có 291,2 m2 đất trồng cây hàng năm khác thuộc hành lang giao thông QL 18A.",
+        "Tổng diện tích xin cấp đổi theo hiện trạng sử dụng đất: 598,5 m2 đất.",
+        "Diện tích thửa đất giới hạn bởi các điểm: 1,2,3,4..18.",
+        "Thửa 67 tờ bản đồ số 107 theo bản đồ địa chính."
+      ],
+      "post_conversion_area": {
+        "ngay_ky": "16/06/2015",
+        "dat_o": "305,1 m2",
+        "dat_trong_cay_hang_nam": "289,7 m2",
+        "nguon_goc": "A1NHD",
+        "thoi_han": "Lâu dài"
+      },
+      "ocr_uncertain_text": {
+        "so_phat_hanh": "Không thấy số phát hành trong OCR text người dùng gửi.",
+        "so_vao_so_cap": "OCR ghi 'CH...2.2.2.4.'; giữ nguyên vì số bị nhiễu.",
+        "co_quan_cap": "OCR ghi 'HUYỆN TIÊN YẾN'; chuẩn hóa theo ngữ cảnh bộ mẫu thành 'HUYỆN TIÊN YÊN'.",
+        "area_in_words": "OCR bằng chữ ghi 'Năm trăm chín mươi tám mét vuông năm mét vuông', nhiễu so với diện tích số 598,5 m2.",
+        "history_16_06_2015": "Dòng biến động chuyển mục đích rất nhiễu; giữ các cụm OCR chính trong lich_su_bien_dong."
+      }
+    }
+  }
+}

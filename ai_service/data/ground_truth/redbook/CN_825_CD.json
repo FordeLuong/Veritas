@@ -1,0 +1,120 @@
+{
+  "sample_id": "CN_825_CD",
+  "source_file": "CN-825_CD.pdf",
+  "document_type": "CADASTRAL",
+  "label_status": "manual_checked_draft",
+  "label_source": "user_supplied_ocr_text",
+  "quality_tags": [
+    "change_history",
+    "inheritance_history",
+    "land_term_extension_history",
+    "land_use_conversion_history",
+    "gift_history",
+    "noisy_ocr_history"
+  ],
+  "ground_truth": {
+    "thong_tin_gcn": {
+      "so_phat_hanh": "BQ576632",
+      "so_vao_so_cap": "CH 00731",
+      "ngay_ky_cap": "09/10/2013",
+      "co_quan_cap": "ỦY BAN NHÂN DÂN HUYỆN TIÊN YÊN"
+    },
+    "chu_so_huu": [
+      {
+        "ho_ten": "LÊ THỊ SẢN",
+        "nam_sinh": "1930",
+        "cmnd_so": null,
+        "dia_chi_thuong_tru": "Thôn Thác Bưởi 1, xã Tiên Lãng, huyện Tiên Yên, tỉnh Quảng Ninh"
+      }
+    ],
+    "thua_dat": {
+      "thua_dat_so": "51",
+      "to_ban_do_so": "39",
+      "dia_chi": "Thôn Thác Bưởi 1, xã Tiên Lãng, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dien_tich_phap_ly": "1209,6 m2",
+      "dien_tich_do_dac_moi": null,
+      "hinh_thuc_su_dung": "Riêng: 1209,6 m2; chung: không m2",
+      "chi_tiet_su_dung": [
+        {
+          "muc_dich": "Đất trồng cây hàng năm khác",
+          "dien_tich": "1209,6 m2",
+          "thoi_han": "Sử dụng đến 25/06/2017"
+        }
+      ],
+      "nguon_goc": "Công nhận QSDĐ như giao đất không thu tiền sử dụng đất"
+    },
+    "nha_o": {
+      "loai_nha": "-/-",
+      "dia_chi": null,
+      "dien_tich_xay_dung_cu": null,
+      "dien_tich_san_cu": null,
+      "dien_tich_xay_dung_moi": null,
+      "dien_tich_san_moi": null,
+      "cap_hang": null,
+      "hinh_thuc_so_huu": null
+    },
+    "bang_toa_do_goc_ranh": {
+      "he_toa_do": "VN-2000",
+      "diem_chi_tiet": []
+    },
+    "lich_su_bien_dong": [
+      {
+        "ngay_ky": "12/08/2022",
+        "noi_dung": "Để thừa kế toàn bộ quyền sử dụng đất cho bà Vi Thị Gái, sinh năm 1962, số CMND 100167745, trú tại thôn Thác Bưởi II, xã Tiên Lãng, huyện Tiên Yên, tỉnh Quảng Ninh theo Văn bản phân chia di sản thừa kế số chứng thực 418 được UBND xã Tiên Lãng chứng thực ngày 03/08/2022. Xác nhận: PHÓ GIÁM ĐỐC Nguyễn Kim Hồi."
+      },
+      {
+        "ngay_ky": "07/09/2022",
+        "noi_dung": "Tiếp tục sử dụng đất đến ngày 25/06/2067 theo quy định tại khoản 1 điều 126, khoản 3 điều 210 của Luật đất đai năm 2013 theo hồ sơ có mã số 000.00.33.H49-220906-0015. Xác nhận: PHÓ GIÁM ĐỐC Lương Ngọc Toàn."
+      },
+      {
+        "ngay_ky": "05/06/2025",
+        "noi_dung": "OCR nhiễu: Thu hồi đất tích thửa cũ (chuẩn: 54251). Chuyển mục đích sử dụng theo điều lệ số 542, diện tích 609,9 m2 từ đất bằng thửa cũ sang đất ở theo giấy chứng nhận số 1801.1/09-UĐAD ngày 22/01/2025 của UBND huyện Tiên Yên. Đất dùng cho thời hạn sử dụng lâu dài, chu kỳ/hạn 70 năm, hồ sơ 000049474.CU.004. Điều kiện còn lại tại thửa 51: 605,7 m2 ở thửa/thách, cây hàng năm khác. Xác nhận: GIÁM ĐỐC Nguyễn Kim Hân."
+      },
+      {
+        "ngay_ky": "19/12/2025",
+        "noi_dung": "Tặng cho ông Hoàng Tuấn Huy, CCCD số 02088C02520, tại thôn Thác Bưởi 2, xã Tiên Lãng, huyện Tiên Yên, tỉnh Quảng Ninh theo hồ sơ số 000037441.TA.003. Xác nhận: GIÁM ĐỐC Lương Ngọc Toàn."
+      }
+    ],
+    "mortgage_status": null
+  },
+  "_review": {
+    "required": true,
+    "notes": "Created from user-supplied OCR text. Coordinate table is present but contains no coordinate rows in the provided OCR.",
+    "fields": {
+      "signer": {
+        "issue_signer": "Vũ Hùng Thắng",
+        "position": "PHÓ CHỦ TỊCH"
+      },
+      "ghi_chu": [
+        "Cấp lại GCNQSD đất theo số liệu đo đạc chính quy."
+      ],
+      "post_transfer_parties": {
+        "inheritance_2022": {
+          "ho_ten": "VI THỊ GÁI",
+          "nam_sinh": "1962",
+          "cmnd_so": "100167745",
+          "dia_chi_thuong_tru": "Thôn Thác Bưởi II, xã Tiên Lãng, huyện Tiên Yên, tỉnh Quảng Ninh"
+        },
+        "gift_2025": {
+          "ho_ten": "HOÀNG TUẤN HUY",
+          "cmnd_so": "02088C02520",
+          "dia_chi": "Thôn Thác Bưởi 2, xã Tiên Lãng, huyện Tiên Yên, tỉnh Quảng Ninh"
+        }
+      },
+      "post_conversion_area": {
+        "ngay_ky": "05/06/2025",
+        "dien_tich_chuyen_muc_dich": "609,9 m2",
+        "dien_tich_con_lai": "605,7 m2",
+        "ho_so": "000049474.CU.004"
+      },
+      "ocr_uncertain_text": {
+        "so_phat_hanh": "Không thấy số phát hành trong OCR text người dùng gửi.",
+        "owner_cmnd": "OCR có 'Số CMND:' nhưng không có số, để null.",
+        "co_quan_cap": "OCR dòng cơ quan chỉ ghi 'ỦY BAN NHÂN DÂN HUYỆN'; chuẩn hóa theo ngữ cảnh bộ mẫu thành 'ỦY BAN NHÂN DÂN HUYỆN TIÊN YÊN'.",
+        "coordinates": "Bảng kê tọa độ có tiêu đề nhưng không có dòng tọa độ, để diem_chi_tiet rỗng.",
+        "history_05_06_2025": "Biến động ngày 05/06/2025 rất nhiễu; giữ phần lớn nội dung OCR trong lich_su_bien_dong để review.",
+        "gift_2025_id": "CCCD '02088C02520' chứa chữ C theo OCR, giữ nguyên."
+      }
+    }
+  }
+}

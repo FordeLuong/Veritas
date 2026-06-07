@@ -1,0 +1,378 @@
+{
+  "status": "success",
+  "document_type": "CADASTRAL",
+  "type_confidence": 1.0,
+  "extracted_data": {
+    "thong_tin_gcn": {
+      "so_phat_hanh": "DD 267723",
+      "so_vao_so_cap": null,
+      "ngay_ky_cap": "18/05/2024",
+      "co_quan_cap": "ỦY BAN NHÂN DÂN HUYỆN TIÊN YÊN"
+    },
+    "chu_so_huu": [
+      {
+        "ho_ten": "NGÔ THỊ NÀNG",
+        "nam_sinh": 1963,
+        "cmnd_so": "022163006809",
+        "dia_chi_thuong_tru": "thường trú: thôn Đông Dương, xã Đồng Ngũ, huyện Tiên Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_goc": "thường trú: thôn Đông Dương, xã Đồng Ngũ, huyện Tiên Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_moi": "thường trú: thôn Đông Dương, xã Đồng Ngũ, huyện Tiên Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_normalized": false
+      }
+    ],
+    "thua_dat": {
+      "thua_dat_so": "148",
+      "to_ban_do_so": "148",
+      "dia_chi": "thôn Đông Dương, xã Đồng Ngũ, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dia_chi_goc": "thôn Đông Dương, xã Đồng Ngũ, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dia_chi_moi": "thôn Đông Dương, xã Đồng Ngũ, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dien_tich_phap_ly": "2046,9 m2",
+      "dien_tich_do_dac_moi": null,
+      "hinh_thuc_su_dung": "Riêng: 2046,9 m2; chung: Không",
+      "chi_tiet_su_dung": [
+        {
+          "muc_dich": "Đất ở tại nông thôn",
+          "dien_tich": null,
+          "thoi_han": "Lâu dài"
+        },
+        {
+          "muc_dich": "Đất trồng cây hàng năm",
+          "dien_tich": null,
+          "thoi_han": "01/7/2064"
+        }
+      ],
+      "nguon_goc": "Nhận thừa kế đất được Nhà nước CNQSDĐ như giao đất không thu tiền",
+      "wgs84_pos": null
+    },
+    "debug_field_trace": {
+      "thua_dat.to_ban_do_so": {
+        "raw_ocr": {
+          "raw_section_ii_candidate": "148"
+        },
+        "section_ii_crop": {
+          "regex_candidate": "148"
+        },
+        "post_process": {
+          "final": "148"
+        },
+        "issue_phase": "ok"
+      },
+      "thua_dat.dia_chi": {
+        "raw_ocr": {
+          "raw_section_ii_regex": "thôn Đông Dương, xã Đồng Ngũ, huyện Tiên Yên, tỉnh Quảng Ninh",
+          "raw_section_ii_text_preview": "[RAW_SECTION_II]\nThửa đất, nhà ở và tài   khác gắn liên   đất"
+        },
+        "section_ii_crop": {
+          "section_ii_crop_preview": null,
+          "rejected_section_ii_preview": "Thửa đất số: 148\nĐịa chỉ: thôn Đông Dương, xã Đồng Ngũ, huyện Tiên Yên, tỉnh Quảng Ninh\nDiện tích: 2046.9 m (Bằng chữ: Hai nghìn không trăm bốn mươi sáu phẩy chín mét vuông)\nHai nghìn không trăm bốn mươi sáu phẩy chín mét vuông\n320 mđây ở t...",
+          "parcel_regex_candidate": "thôn Đône Dương Đông Ngũ, huyện Tiên Yên, tỉnh Quảng Ninh",
+          "merged_candidate": "thôn Đông Dương, xã Đồng Ngũ, huyện Tiên Yên, tỉnh Quảng Ninh"
+        },
+        "post_process": {
+          "dia_chi_goc": "thôn Đông Dương, xã Đồng Ngũ, huyện Tiên Yên, tỉnh Quảng Ninh",
+          "dia_chi_moi": "thôn Đông Dương, xã Đồng Ngũ, huyện Tiên Yên, tỉnh Quảng Ninh",
+          "final": "thôn Đông Dương, xã Đồng Ngũ, huyện Tiên Yên, tỉnh Quảng Ninh"
+        },
+        "issue_phase": "ok"
+      },
+      "thua_dat.dien_tich_phap_ly": {
+        "raw_ocr": {
+          "raw_section_ii_regex": "2046,9 m2",
+          "raw_section_ii_text_preview": "[RAW_SECTION_II]\nThửa đất, nhà ở và tài   khác gắn liên   đất"
+        },
+        "section_ii_crop": {
+          "section_ii_crop_preview": null,
+          "regex_candidate": "2046.9 m2",
+          "chi_tiet_area_candidates": [
+            null,
+            null
+          ]
+        },
+        "post_process": {
+          "sum_from_chi_tiet": null,
+          "final": "2046,9 m2"
+        },
+        "issue_phase": "ok"
+      },
+      "thua_dat.hinh_thuc_su_dung": {
+        "raw_ocr": {
+          "raw_section_ii_regex": null,
+          "raw_section_ii_text_preview": "[RAW_SECTION_II]\nThửa đất, nhà ở và tài   khác gắn liên   đất"
+        },
+        "section_ii_crop": {
+          "section_ii_crop_preview": null,
+          "regex_candidate": "Sử dụng riêng"
+        },
+        "post_process": {
+          "normalized": "Riêng: 2046,9 m2; chung: Không",
+          "final": "Riêng: 2046,9 m2; chung: Không"
+        },
+        "issue_phase": "ok"
+      },
+      "thua_dat.chi_tiet_su_dung[0].muc_dich": {
+        "raw_ocr": {
+          "raw_section_ii_regex": "Đất ở tại nông thôn",
+          "raw_section_ii_text_preview": "[RAW_SECTION_II]\nThửa đất, nhà ở và tài   khác gắn liên   đất"
+        },
+        "section_ii_crop": {
+          "section_ii_crop_preview": null,
+          "u_type_candidate": "Mục đích sử dụng đất: Đất ở tai nông thôn; đất trồng cây hàng năm khác\n-",
+          "split_parser_details": [],
+          "first_detail_candidate": "Đất ở tại nông thôn"
+        },
+        "post_process": {
+          "selection_reason": "legacy_parser",
+          "final_primary_purpose": "Đất ở tại nông thôn",
+          "final_details": [
+            {
+              "muc_dich": "Đất ở tại nông thôn",
+              "dien_tich": null,
+              "thoi_han": "Lâu dài"
+            },
+            {
+              "muc_dich": "Đất trồng cây hàng năm",
+              "dien_tich": null,
+              "thoi_han": "01/7/2064"
+            }
+          ]
+        },
+        "issue_phase": "ok"
+      },
+      "thua_dat.chi_tiet_su_dung[0].dien_tich": {
+        "raw_ocr": {
+          "raw_section_ii_legal_area": "2046,9 m2",
+          "raw_section_ii_detail_areas": [
+            "2046,9 m2"
+          ]
+        },
+        "section_ii_crop": {
+          "legal_area_candidate": "2046,9 m2",
+          "first_detail_area_candidate": null
+        },
+        "post_process": {
+          "single_purpose_area_inferred": false,
+          "final": null
+        },
+        "issue_phase": "post_process_merge"
+      },
+      "thua_dat.nguon_goc": {
+        "raw_ocr": {
+          "raw_section_ii_candidate": "Nhận thừa kế đất được Nhà nước CNQSDĐ như giao đất không thu tiền"
+        },
+        "section_ii_crop": {
+          "vlm_label_raw": "Nhận thừa kế đất được Nhà nước CNQSDĐ như giao đất không thu tiền",
+          "vlm_label_candidate": "Nhận thừa kế đất được Nhà nước CNQSDĐ như giao đất không thu tiền",
+          "vlm_label_reject_reason": null,
+          "vlm_after_term_raw": null,
+          "vlm_after_term_candidate": null,
+          "vlm_after_term_reject_reason": "missing",
+          "regex_candidate": "Nhận thừa kế đất được Nhà nước CNQSDĐ như giao đất không thu tiền"
+        },
+        "post_process": {
+          "selection_reason": "section_ii_vlm_labeled_origin",
+          "final": "Nhận thừa kế đất được Nhà nước CNQSDĐ như giao đất không thu tiền"
+        },
+        "issue_phase": "ok"
+      },
+      "nha_o.cap_hang": {
+        "section_ii_crop": {
+          "house_empty_marker": true,
+          "grade_candidate": null
+        },
+        "post_process": {
+          "final": null
+        },
+        "issue_phase": "empty_house_section"
+      }
+    },
+    "nha_o": {
+      "loai_nha": "-/-",
+      "dia_chi": null,
+      "dia_chi_goc": null,
+      "dia_chi_moi": null,
+      "dien_tich_xay_dung_cu": null,
+      "dien_tich_san_cu": null,
+      "dien_tich_xay_dung_moi": null,
+      "dien_tich_san_moi": null,
+      "cap_hang": null,
+      "hinh_thuc_so_huu": null
+    },
+    "bang_toa_do_goc_ranh": {
+      "he_toa_do": null,
+      "diem_chi_tiet": []
+    },
+    "lich_su_bien_dong": [
+      {
+        "ngay_ky": "21/05/2025",
+        "noi_dung": "Thừa kế toàn bộ quyền sử dụng đất cho bà Nhà nước mở rộng đườug dân sinh làm lối đi chung"
+      }
+    ],
+    "consultation_summary": "Sổ đỏ số DD 267723. Chủ sở hữu: NGÔ THỊ NÀNG. Thửa 148, diện tích 2046,9 m2. Tình trạng: Cleared. Biến động gần nhất: Thừa kế toàn bộ quyền sử dụng đất cho bà Nhà nước mở rộng đư...",
+    "mortgage_status": "None"
+  },
+  "vector_point_ids": [
+    "f52184d0-2200-4fb3-bfe5-cec2409df9a3"
+  ],
+  "processing_time": 163.37417000000002,
+  "latency_breakdown_ms": {
+    "preprocessing": 10049.89,
+    "classification": 0.0,
+    "ocr_engine": 149056.37,
+    "refinement": 0.0,
+    "field_extraction": 3072.23,
+    "ai_fallback": 0.0,
+    "ocr_detail": {
+      "crops": [
+        {
+          "cluster_index": 0,
+          "section": "SUPPLEMENT",
+          "vlm_calls": 0,
+          "status": "skipped_not_required",
+          "elapsed_ms": 0.0
+        },
+        {
+          "cluster_index": 1,
+          "section": "HEADER",
+          "vlm_calls": 0,
+          "status": "skipped_not_required",
+          "elapsed_ms": 0.0
+        },
+        {
+          "cluster_index": 2,
+          "section": "HEADER",
+          "vlm_calls": 0,
+          "status": "skipped_not_required",
+          "elapsed_ms": 0.0
+        },
+        {
+          "cluster_index": 3,
+          "section": "raw",
+          "vlm_calls": 0,
+          "status": "skipped_not_required",
+          "elapsed_ms": 0.0
+        },
+        {
+          "cluster_index": 4,
+          "section": "SECTION_I",
+          "vlm_calls": 1,
+          "status": "refined",
+          "elapsed_ms": 8372.57
+        },
+        {
+          "cluster_index": 5,
+          "section": "raw",
+          "vlm_calls": 0,
+          "status": "skipped_not_required",
+          "elapsed_ms": 0.0
+        },
+        {
+          "cluster_index": 6,
+          "section": "SECTION_II",
+          "vlm_calls": 2,
+          "status": "rejected:WARNING: Mục đích sử dụng (mục đ) thiếu số diện tích m²",
+          "elapsed_ms": 43692.23
+        },
+        {
+          "cluster_index": 7,
+          "section": "SIGNATORY",
+          "vlm_calls": 1,
+          "status": "refined",
+          "elapsed_ms": 8060.96
+        },
+        {
+          "cluster_index": 8,
+          "section": "raw",
+          "vlm_calls": 0,
+          "status": "skipped_not_required",
+          "elapsed_ms": 0.0
+        },
+        {
+          "cluster_index": 9,
+          "section": "SIGNATORY",
+          "vlm_calls": 1,
+          "status": "refined",
+          "elapsed_ms": 22819.28
+        },
+        {
+          "cluster_index": 10,
+          "section": "SECTION_IV",
+          "vlm_calls": 1,
+          "status": "refined",
+          "elapsed_ms": 18035.86
+        }
+      ],
+      "vlm_calls": [
+        {
+          "phase": "crop_refine",
+          "cluster_index": 4,
+          "section": "SECTION_I",
+          "crop_part": 0,
+          "max_num": 3,
+          "elapsed_ms": 8331.5,
+          "status": "ok"
+        },
+        {
+          "phase": "crop_refine",
+          "cluster_index": 6,
+          "section": "SECTION_II",
+          "crop_part": 0,
+          "max_num": 3,
+          "elapsed_ms": 22623.41,
+          "status": "ok"
+        },
+        {
+          "phase": "crop_refine",
+          "cluster_index": 6,
+          "section": "SECTION_II",
+          "crop_part": 1,
+          "max_num": 3,
+          "elapsed_ms": 20952.92,
+          "status": "ok"
+        },
+        {
+          "phase": "crop_refine",
+          "cluster_index": 7,
+          "section": "SIGNATORY",
+          "crop_part": 0,
+          "max_num": 3,
+          "elapsed_ms": 8035.66,
+          "status": "ok"
+        },
+        {
+          "phase": "crop_refine",
+          "cluster_index": 9,
+          "section": "SIGNATORY",
+          "crop_part": 0,
+          "max_num": 3,
+          "elapsed_ms": 22770.9,
+          "status": "ok"
+        },
+        {
+          "phase": "crop_refine",
+          "cluster_index": 10,
+          "section": "SECTION_IV",
+          "crop_part": 0,
+          "max_num": 1,
+          "elapsed_ms": 18002.32,
+          "status": "ok"
+        },
+        {
+          "phase": "json_pass",
+          "cluster_index": null,
+          "section": "FULL_IMAGE",
+          "crop_part": null,
+          "max_num": 4,
+          "elapsed_ms": 22044.2,
+          "status": "ok"
+        }
+      ],
+      "vlm_call_total": 122760.91,
+      "skipped_cadastral_sections": [
+        "HEADER",
+        "SUPPLEMENT",
+        "raw"
+      ]
+    },
+    "total": 163374.17
+  }
+}

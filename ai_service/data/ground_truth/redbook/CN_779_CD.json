@@ -1,0 +1,132 @@
+{
+  "sample_id": "CN_779_CD",
+  "source_file": "CN-779_CD.pdf",
+  "document_type": "CADASTRAL",
+  "label_status": "manual_checked_draft",
+  "label_source": "user_supplied_ocr_text",
+  "quality_tags": [
+    "has_diagram_edges",
+    "gift_origin_note",
+    "noisy_ocr_text"
+  ],
+  "ground_truth": {
+    "thong_tin_gcn": {
+      "so_phat_hanh": "BQ 609399",
+      "so_vao_so_cap": "CH 00255",
+      "ngay_ky_cap": "17/12/2016",
+      "co_quan_cap": "ỦY BAN NHÂN DÂN HUYỆN TIÊN YÊN"
+    },
+    "chu_so_huu": [
+      {
+        "ho_ten": "NGUYỄN VĂN THANH",
+        "nam_sinh": "1985",
+        "cmnd_so": "101002891",
+        "dia_chi_thuong_tru": "Thôn Đầm Đề, xã Đông Ngũ, huyện Tiên Yên, Quảng Ninh"
+      },
+      {
+        "ho_ten": "VƯƠNG THỊ TÚ",
+        "nam_sinh": null,
+        "cmnd_so": null,
+        "dia_chi_thuong_tru": "Thôn Đầm Đề, xã Đông Ngũ, huyện Tiên Yên, Quảng Ninh"
+      }
+    ],
+    "thua_dat": {
+      "thua_dat_so": null,
+      "to_ban_do_so": null,
+      "dia_chi": "Thôn Đầm Đề, xã Đông Ngũ, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dien_tich_phap_ly": "140 m2",
+      "dien_tich_do_dac_moi": null,
+      "hinh_thuc_su_dung": "Riêng: 140 m2; chung: không m2",
+      "chi_tiet_su_dung": [
+        {
+          "muc_dich": "Đất ở",
+          "dien_tich": "100 m2",
+          "thoi_han": "Lâu dài"
+        },
+        {
+          "muc_dich": "Đất vườn",
+          "dien_tich": "40 m2",
+          "thoi_han": "Lâu dài"
+        }
+      ],
+      "nguon_goc": "Nhận tặng cho quyền sử dụng đất"
+    },
+    "nha_o": {
+      "loai_nha": "-/-",
+      "dia_chi": null,
+      "dien_tich_xay_dung_cu": null,
+      "dien_tich_san_cu": null,
+      "dien_tich_xay_dung_moi": null,
+      "dien_tich_san_moi": null,
+      "cap_hang": null,
+      "hinh_thuc_so_huu": null
+    },
+    "bang_toa_do_goc_ranh": {
+      "he_toa_do": null,
+      "diem_chi_tiet": [
+        {
+          "diem": "1",
+          "x": null,
+          "y": null,
+          "canh": "28.00"
+        },
+        {
+          "diem": "2",
+          "x": null,
+          "y": null,
+          "canh": "5.00"
+        },
+        {
+          "diem": "3",
+          "x": null,
+          "y": null,
+          "canh": "28.00"
+        },
+        {
+          "diem": "4",
+          "x": null,
+          "y": null,
+          "canh": "5.00"
+        }
+      ]
+    },
+    "lich_su_bien_dong": [],
+    "mortgage_status": null
+  },
+  "_review": {
+    "required": true,
+    "notes": "Created from user-supplied OCR text. Several leading characters in section II are missing/noisy in OCR; uncertain fields are left null.",
+    "fields": {
+      "signer": {
+        "issue_signer": "Lương Ái Phật",
+        "position": "PHÓ CHỦ TỊCH"
+      },
+      "cmnd_issue_info": [
+        {
+          "ho_ten": "NGUYỄN VĂN THANH",
+          "cmnd_so": "101002891",
+          "noi_cap": "CA Quảng Ninh"
+        }
+      ],
+      "ghi_chu": [
+        "Nhận tặng cho một phần diện tích từ ông Báu.",
+        "NQSDĐ số S 594243."
+      ],
+      "adjacent_or_diagram_labels": [
+        "Đường",
+        "Đất màu",
+        "Ông Tần",
+        "Ông Báu",
+        "Vườn tạp"
+      ],
+      "ocr_uncertain_text": {
+        "so_phat_hanh": "Không thấy số phát hành trong OCR text người dùng gửi.",
+        "so_vao_so_cap": "Không thấy số vào sổ cấp GCN trong OCR text người dùng gửi.",
+        "thua_dat_so": "OCR dòng 'Thửa đất số' bị trống, không có số thửa.",
+        "to_ban_do_so": "Không thấy tờ bản đồ số trong OCR text người dùng gửi.",
+        "owner_address": "OCR chỉ nêu địa chỉ thường trú sau tên bà Vương Thị Tú; gán cùng địa chỉ cho cả hai chủ sở hữu theo ngữ cảnh.",
+        "signer": "OCR ghi 'Lương Ái Phật'; các mẫu khác thường là 'Lương Ái Phát', nhưng giữ đúng OCR."
+      }
+    }
+  }
+}

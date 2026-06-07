@@ -1,0 +1,187 @@
+{
+  "sample_id": "CN_723_TA",
+  "source_file": "CN-723_TA.pdf",
+  "document_type": "CADASTRAL",
+  "label_status": "manual_checked_draft",
+  "label_source": "user_supplied_ocr_text",
+  "quality_tags": [
+    "multi_parcel_summary",
+    "parcel_table",
+    "change_history",
+    "id_update_history",
+    "land_term_extension_history"
+  ],
+  "ground_truth": {
+    "thong_tin_gcn": {
+      "so_phat_hanh": "BQ 604964",
+      "so_vao_so_cap": "CH00594",
+      "ngay_ky_cap": "06/12/2013",
+      "co_quan_cap": "ỦY BAN NHÂN DÂN HUYỆN TIÊN YÊN"
+    },
+    "chu_so_huu": [
+      {
+        "ho_ten": "PHẠM GIA TƯỜNG",
+        "nam_sinh": "1955",
+        "cmnd_so": "100567731",
+        "dia_chi_thuong_tru": "Hồng Thạch A, phường Cẩm Thạch, thành phố Cẩm Phả, tỉnh Quảng Ninh"
+      },
+      {
+        "ho_ten": "VŨ THỊ HẰNG",
+        "nam_sinh": "1960",
+        "cmnd_so": "100475425",
+        "dia_chi_thuong_tru": "Hồng Thạch A, phường Cẩm Thạch, thành phố Cẩm Phả, tỉnh Quảng Ninh"
+      }
+    ],
+    "thua_dat": {
+      "thua_dat_so": "7 thửa",
+      "to_ban_do_so": "48",
+      "dia_chi": "Thôn Bốn",
+      "dien_tich_phap_ly": "2168,0 m2",
+      "dien_tich_do_dac_moi": null,
+      "hinh_thuc_su_dung": "Riêng: 2168,0 m2; chung: không",
+      "chi_tiet_su_dung": [
+        {
+          "muc_dich": "LUC",
+          "dien_tich": "2168,0 m2",
+          "thoi_han": "10/2016"
+        }
+      ],
+      "nguon_goc": "CN-KTT"
+    },
+    "nha_o": {
+      "loai_nha": "-/-",
+      "dia_chi": null,
+      "dien_tich_xay_dung_cu": null,
+      "dien_tich_san_cu": null,
+      "dien_tich_xay_dung_moi": null,
+      "dien_tich_san_moi": null,
+      "cap_hang": null,
+      "hinh_thuc_so_huu": null
+    },
+    "bang_toa_do_goc_ranh": {
+      "he_toa_do": null,
+      "diem_chi_tiet": []
+    },
+    "lich_su_bien_dong": [
+      {
+        "ngay_ky": "30/05/2022",
+        "noi_dung": "Đăng ký biến động theo mã biên nhận hồ sơ 2219900401725. Gia hạn thời gian sử dụng đất đến 10/2066 theo khoản 1, Điều 126, Luật Đất đai số 45/2013/QH13. Ông Phạm Gia Trường có CCCD mới: 022055001569. Bà Vũ Thị Hằng có CCCD mới: 033160004451. Xác nhận: Nguyễn Kim Khôi."
+      }
+    ],
+    "mortgage_status": null
+  },
+  "_review": {
+    "required": true,
+    "notes": "Created from user-supplied OCR text. The document summarizes seven parcels and provides a parcel table instead of coordinate rows.",
+    "fields": {
+      "signer": {
+        "issue_signer": "Vũ Hùng Thắng",
+        "position": "PHÓ CHỦ TỊCH"
+      },
+      "cmnd_issue_info": [
+        {
+          "ho_ten": "PHẠM GIA TƯỜNG",
+          "cmnd_so": "100567731",
+          "ngay_cap": "02/11/2006",
+          "noi_cap": "Công an Quảng Ninh"
+        },
+        {
+          "ho_ten": "VŨ THỊ HẰNG",
+          "cmnd_so": "100475425",
+          "ngay_cap": null,
+          "noi_cap": "Công an Quảng Ninh"
+        }
+      ],
+      "bang_ke_thua_dat": [
+        {
+          "to_ban_do": "48",
+          "thua_dat_so": "222",
+          "dia_chi": "Thôn Bốn",
+          "dien_tich_rieng": "297.6 m2",
+          "dien_tich_chung": "không",
+          "muc_dich": "LUC",
+          "thoi_han": "10/2016",
+          "nguon_goc": "CN-KTT"
+        },
+        {
+          "to_ban_do": "48",
+          "thua_dat_so": "237",
+          "dia_chi": "Thôn Bốn",
+          "dien_tich_rieng": "256.5 m2",
+          "dien_tich_chung": "không",
+          "muc_dich": "LUC",
+          "thoi_han": "10/2016",
+          "nguon_goc": "CN-KTT"
+        },
+        {
+          "to_ban_do": "48",
+          "thua_dat_so": "239",
+          "dia_chi": "Thôn Bốn",
+          "dien_tich_rieng": "891.3 m2",
+          "dien_tich_chung": "không",
+          "muc_dich": "LUC",
+          "thoi_han": "10/2016",
+          "nguon_goc": "CN-KTT"
+        },
+        {
+          "to_ban_do": "48",
+          "thua_dat_so": "241",
+          "dia_chi": "Thôn Bốn",
+          "dien_tich_rieng": "256.7 m2",
+          "dien_tich_chung": "không",
+          "muc_dich": "LUC",
+          "thoi_han": "10/2016",
+          "nguon_goc": "CN-KTT"
+        },
+        {
+          "to_ban_do": "48",
+          "thua_dat_so": "263",
+          "dia_chi": "Thôn Bốn",
+          "dien_tich_rieng": "149.8 m2",
+          "dien_tich_chung": "không",
+          "muc_dich": "LUC",
+          "thoi_han": "10/2016",
+          "nguon_goc": "CN-KTT"
+        },
+        {
+          "to_ban_do": "48",
+          "thua_dat_so": "272",
+          "dia_chi": "Thôn Bốn",
+          "dien_tich_rieng": "179.1 m2",
+          "dien_tich_chung": "không",
+          "muc_dich": "LUC",
+          "thoi_han": "10/2016",
+          "nguon_goc": "CN-KTT"
+        },
+        {
+          "to_ban_do": "48",
+          "thua_dat_so": "273",
+          "dia_chi": "Thôn Bốn",
+          "dien_tich_rieng": "137 m2",
+          "dien_tich_chung": "không",
+          "muc_dich": "LUC",
+          "thoi_han": "10/2016",
+          "nguon_goc": "CN-KTT"
+        }
+      ],
+      "updated_identity_after_change": [
+        {
+          "ho_ten": "PHẠM GIA TRƯỜNG",
+          "cmnd_so": "022055001569",
+          "ngay_cap_nhat": "30/05/2022"
+        },
+        {
+          "ho_ten": "VŨ THỊ HẰNG",
+          "cmnd_so": "033160004451",
+          "ngay_cap_nhat": "30/05/2022"
+        }
+      ],
+      "ocr_uncertain_text": {
+        "so_phat_hanh": "Không thấy số phát hành trong OCR text người dùng gửi.",
+        "co_quan_cap": "OCR ghi 'Tiền Yên' và 'ỦY BAN NHÂN DÂN HUYỆN' không có tên huyện ở dòng cơ quan; chuẩn hóa theo ngữ cảnh mẫu thành 'ỦY BAN NHÂN DÂN HUYỆN TIÊN YÊN'.",
+        "owner_name_change": "Tên chủ ban đầu OCR ghi 'Phạm Gia Tường', biến động ghi 'Phạm Gia Trường'; giữ theo từng đoạn OCR.",
+        "so_vao_so_cap": "OCR ghi 'S5 vào sổ cấp GCN'; hiểu là 'Số vào sổ cấp GCN'."
+      }
+    }
+  }
+}

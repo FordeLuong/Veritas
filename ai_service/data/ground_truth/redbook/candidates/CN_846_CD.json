@@ -1,0 +1,331 @@
+{
+  "sample_id": "CN_846_CD",
+  "source_file": "CN-846_CD.pdf",
+  "document_type": "CADASTRAL",
+  "prediction_source": "hybrid_api",
+  "engine": "hybrid",
+  "extracted_data": {
+    "thong_tin_gcn": {
+      "so_phat_hanh": "CH 372589",
+      "so_vao_so_cap": null,
+      "ngay_ky_cap": "20/10/2019",
+      "co_quan_cap": "UỶ BAN NHÂN DÂN HUYỆN TIÊN YÊY TICH"
+    },
+    "chu_so_huu": [
+      {
+        "ho_ten": "TRẦN XUÂN TIÊN",
+        "nam_sinh": 1972,
+        "cmnd_so": "100629068",
+        "dia_chi_thuong_tru": "Thôn Sán Xế Nam Ngũ, xã Đông Ngũ, huyện Tiên Yên, T, Quảng Ninh",
+        "dia_chi_thuong_tru_goc": "Thôn Sán Xế Nam Ngũ, xã Đông Ngũ, huyện Tiên Yên, T, Quảng Ninh",
+        "dia_chi_thuong_tru_moi": "Thôn Sán Xế Nam Ngũ, xã Đông Ngũ, huyện Tiên Yên, T, Quảng Ninh",
+        "dia_chi_thuong_tru_normalized": false
+      },
+      {
+        "ho_ten": "BÙI THỊ CHỦ",
+        "nam_sinh": 1973,
+        "cmnd_so": null,
+        "dia_chi_thuong_tru": "Thôn Sân Xế Nam, xã Đông Ngũ, huyện Tiêr TQuảng Ninh",
+        "dia_chi_thuong_tru_goc": "Thôn Sân Xế Nam, xã Đông Ngũ, huyện Tiêr TQuảng Ninh",
+        "dia_chi_thuong_tru_moi": "Thôn Sân Xế Nam, xã Đông Ngũ, huyện Tiêr TQuảng Ninh",
+        "dia_chi_thuong_tru_normalized": false
+      }
+    ],
+    "thua_dat": {
+      "thua_dat_so": "136",
+      "to_ban_do_so": "162",
+      "dia_chi": "Thôn Sán Nam, xã Đông Ngũ, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dien_tich_phap_ly": "1309,2 m2",
+      "dien_tich_do_dac_moi": null,
+      "hinh_thuc_su_dung": "Riêng: 400 m2 Đất; 909,2 m2 Đất trồng cây lâu năm; chung: Không",
+      "chi_tiet_su_dung": [
+        {
+          "muc_dich": "Đất",
+          "dien_tich": "400 m2",
+          "thoi_han": "Lâu dài"
+        },
+        {
+          "muc_dich": "Đất trồng cây lâu năm",
+          "dien_tich": "909,2 m2",
+          "thoi_han": "Lâu dài"
+        }
+      ],
+      "nguon_goc": "Đất ở được nhà nước công nhận quyền dụng đất như giao đất thu tiền",
+      "dia_chi_goc": "Thôn Sán Nam, xã Đông Ngũ, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dia_chi_moi": "Thôn Sán Nam, xã Đông Ngũ, huyện Tiên Yên, tỉnh Quảng Ninh"
+    },
+    "nha_o": {
+      "loai_nha": "-/-",
+      "dia_chi": null,
+      "dien_tich_xay_dung_cu": null,
+      "dien_tich_san_cu": null,
+      "dien_tich_xay_dung_moi": null,
+      "dien_tich_san_moi": null,
+      "cap_hang": null,
+      "hinh_thuc_so_huu": null,
+      "dia_chi_goc": null,
+      "dia_chi_moi": null
+    },
+    "bang_toa_do_goc_ranh": {
+      "he_toa_do": "VN-2000",
+      "diem_chi_tiet": [
+        {
+          "diem": "1",
+          "x": "2357811.118",
+          "y": "471498.381",
+          "canh": "23.74",
+          "canh_source": "ocr"
+        },
+        {
+          "diem": "2",
+          "x": "2357822.964",
+          "y": "471518.958",
+          "canh": "6.87",
+          "canh_source": "ocr"
+        },
+        {
+          "diem": "1",
+          "x": "2357827.120",
+          "y": "471524.300",
+          "canh": "5.26",
+          "canh_source": "ocr"
+        },
+        {
+          "diem": "1",
+          "x": "2357822.352",
+          "y": "471528.479",
+          "canh": "6.70",
+          "canh_source": "ocr"
+        },
+        {
+          "diem": "4",
+          "x": "2357816.198",
+          "y": "471531.501",
+          "canh": "7.14",
+          "canh_source": "ocr"
+        },
+        {
+          "diem": "5",
+          "x": "2357810.380",
+          "y": "471535.639",
+          "canh": "37.27",
+          "canh_source": "calculated"
+        }
+      ]
+    },
+    "lich_su_bien_dong": [
+      {
+        "ngay_ky": null,
+        "noi_dung": "chuyển nhượng quyền sử dụng một phần diện tích là 281m ẳất (5Omỉ đất ở 23lm đât trông Trần Ouố năm) Tuấ thôn: Sán Xế Nam. năm: 1995; CMND số:101238353) Đông Ngũ cho ông cung ' là bà Lộc Thị Cúc (Sinh năm: 1997; CMND số:101312980 địa chỉ tại thôn Sán Xê xã Đòn Ngũ huyên Tiên Yên, tỉnh Quảng Ninh theo Hơp đỗng chuvển nhưon: quvền dung đât và TSGLVĐ đươc UBND Đông Ngã cỈiứng ihực ngày 16/11/2020 Tổng diện tích dụng còn lại của ống Tiền; bà Chủ 350m' đất 678,2mỉ uất trềng cê; !x nn) Yong @Nooc Bhamk #4s/Ae (Jo1: B'+s chop basj7 9w8 Su Ounq Nga; Xang Dog \"gfêp Phex bte5 m2) HHPons Vo vlail Juug Z4 Yê Cuc PG-d PvJ @gu `+&ee Ro - g0 86 ' 0019 906 ,40 290? &uơa Ngpc B&rnk d3/44 | 20vs Ph' x ' Hke ehat' Jo) GIAM ĐỐC A ~ho &M - tio @ 55 H49\"7*4 %esâwo 5am) 00ob quYIN 41 Zuong %Ngpc BRank --- Tiên Yên; ngày %0 tháng/0 2019 TM. UỶ BAN NHÂN DÂN HUYỆN TIÊN YÊY CHỦ TICH HQ CHỦ TICH vàG cap GCN: CH (Qx9s Lương Phật --- IV hững thay đổi khi cấp giấy chíng nhân Nội dung thay đổi cO pháp Xác nhân của cơ..."
+      },
+      {
+        "ngay_ky": "07/12/2020",
+        "noi_dung": "Nội dung thay đổi cO pháp thâm quyên 4hr/ % A9 Th' ehai? 4u 0vy tai nay Pmlvn P%, 441 olâp U6) 20/9r [pxchònc B8Ỷ DụNeJ 4/4/0 @ SHim %Bal trong chứng Dq0E Enong2y= 5444 khudan_Cu _ Cổng Trong trổng chíng 9\" €n gecp (U?-hao /p60 cfàL AS7Ì Thửa đất số 136 tờ bản đồ số: 162, địa chỉ Thôn Sán Nam; xã Đông Ngũ, huyện Tiên Yên, tỉnh Quảng Ninh. Diện tích 1309,2m² (Bằng chữ: Một nghìn ba trăm linh chín phẩv hai mét vuông). Hình thức sử dụng riêng: [309,2 m chung: Không Muc đích dùngz] 400 m đất 909,2 m2 trồng cây lâu năm sử dụng có thời hạn đến ngày 31/12/2053. Thời hạn sử dụng: Đất ở lâu dài, Đất trồng cây lâu năm được Nhà nước giao dất không thu tiền sử dụng trổng câj [nâm đắc ] 2. Nhà ở -/. Cây lâu năm: Ghi chú: Cấp đổi lai"
+      },
+      {
+        "ngay_ky": "07/12/2020",
+        "noi_dung": "chuyển nhượng quyền sử dụng một phần diện tích là 281m ẳất (5Omỉ đất ở 23lm đât trông Trần Ouố năm) Tuấ thôn: Sán Xế Nam. năm: 1995; CMND số:101238353) Đông Ngũ cho ông cung ' là bà Lộc Thị Cúc (Sinh năm: 1997; CMND số:101312980 địa chỉ tại thôn Sán Xê xã Đòn Ngũ huyên Tiên Yên, tỉnh Quảng Ninh theo Hơp đỗng chuvển nhưon: quvền dung đât và TSGLVĐ đươc UBND Đông Ngã cỈiứng ihực ngày 16/11/2020 Tổng diện tích dụng còn lại của ống Tiền; bà Chủ 350m' đất 678,2mỉ uất trềng cê; !x nn) Yong @Nooc Bhamk #4s/Ae (Jo1: B'+s chop basj7 9w8 Su Ounq Nga; Xang Dog \"gfêp Phex bte5 m2) HHPons Vo vlail Juug Z4 Yê Cuc PG-d PvJ @gu `+&ee Ro - g0 86 ' 0019 906 ,40 290? &uơa Ngpc B&rnk d3/44 | 20vs Ph' x ' Hke ehat' Jo) GIAM ĐỐC A ~ho &M - tio @ 55 H49\"7*4 %esâwo 5am) 00ob quYIN 41 IV hững thay đổi khi cấp giấy chíng nhân Nội dung thay đổi cO pháp Xác nhân của cơ quan thâm quyên 4hr/ % A9 Th' ehai? 9\" €n 4u 0vy tai nay gecp Pmlvn /p60 P%, (U?-hao 441 olâp U6) cfàL AS7Ì 20/9r [pxchònc B8Ỷ DụNeJ 4/4/0 @ SHim..."
+      }
+    ],
+    "mortgage_status": "None"
+  },
+  "_meta": {
+    "status": "success",
+    "api_status": "success",
+    "vector_point_ids": [
+      "98ef6b2b-bd85-4723-b1bf-3d7e7f330197"
+    ],
+    "processing_time": 152.91305,
+    "latency_breakdown_ms": {
+      "preprocessing": 7545.87,
+      "classification": 0.0,
+      "ocr_engine": 127162.14,
+      "refinement": 0.0,
+      "field_extraction": 16782.01,
+      "ai_fallback": 0.0,
+      "ocr_detail": {
+        "crops": [
+          {
+            "cluster_index": 0,
+            "section": "raw",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          },
+          {
+            "cluster_index": 1,
+            "section": "SIGNATORY",
+            "vlm_calls": 1,
+            "status": "refined",
+            "elapsed_ms": 24918.04
+          },
+          {
+            "cluster_index": 2,
+            "section": "HEADER",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          },
+          {
+            "cluster_index": 3,
+            "section": "HEADER",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          },
+          {
+            "cluster_index": 4,
+            "section": "raw",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          },
+          {
+            "cluster_index": 5,
+            "section": "SECTION_I",
+            "vlm_calls": 1,
+            "status": "refined",
+            "elapsed_ms": 9577.43
+          },
+          {
+            "cluster_index": 6,
+            "section": "raw",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          },
+          {
+            "cluster_index": 7,
+            "section": "SECTION_II",
+            "vlm_calls": 2,
+            "status": "rejected:placeholder_detected_in_section_ii",
+            "elapsed_ms": 29871.33
+          },
+          {
+            "cluster_index": 8,
+            "section": "SIGNATORY",
+            "vlm_calls": 1,
+            "status": "refined",
+            "elapsed_ms": 5696.31
+          },
+          {
+            "cluster_index": 9,
+            "section": "raw",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          },
+          {
+            "cluster_index": 10,
+            "section": "COORD_TABLE",
+            "vlm_calls": 0,
+            "status": "easyocr_table",
+            "elapsed_ms": 12061.83
+          },
+          {
+            "cluster_index": 11,
+            "section": "raw",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          },
+          {
+            "cluster_index": 12,
+            "section": "SECTION_IV",
+            "vlm_calls": 1,
+            "status": "empty_vlm_output",
+            "elapsed_ms": 8744.29
+          },
+          {
+            "cluster_index": 13,
+            "section": "SIGNATORY",
+            "vlm_calls": 1,
+            "status": "empty_vlm_output",
+            "elapsed_ms": 17812.54
+          }
+        ],
+        "vlm_calls": [
+          {
+            "phase": "crop_refine",
+            "cluster_index": 1,
+            "section": "SIGNATORY",
+            "crop_part": 0,
+            "max_num": 3,
+            "elapsed_ms": 24843.43,
+            "status": "ok"
+          },
+          {
+            "phase": "crop_refine",
+            "cluster_index": 5,
+            "section": "SECTION_I",
+            "crop_part": 0,
+            "max_num": 3,
+            "elapsed_ms": 9550.62,
+            "status": "ok"
+          },
+          {
+            "phase": "crop_refine",
+            "cluster_index": 7,
+            "section": "SECTION_II",
+            "crop_part": 0,
+            "max_num": 3,
+            "elapsed_ms": 19892.59,
+            "status": "ok"
+          },
+          {
+            "phase": "crop_refine",
+            "cluster_index": 7,
+            "section": "SECTION_II",
+            "crop_part": 1,
+            "max_num": 3,
+            "elapsed_ms": 9903.53,
+            "status": "ok"
+          },
+          {
+            "phase": "crop_refine",
+            "cluster_index": 8,
+            "section": "SIGNATORY",
+            "crop_part": 0,
+            "max_num": 3,
+            "elapsed_ms": 5680.34,
+            "status": "ok"
+          },
+          {
+            "phase": "crop_refine",
+            "cluster_index": 12,
+            "section": "SECTION_IV",
+            "crop_part": 0,
+            "max_num": 1,
+            "elapsed_ms": 8705.53,
+            "status": "ok"
+          },
+          {
+            "phase": "crop_refine",
+            "cluster_index": 13,
+            "section": "SIGNATORY",
+            "crop_part": 0,
+            "max_num": 3,
+            "elapsed_ms": 17784.73,
+            "status": "ok"
+          },
+          {
+            "phase": "json_pass",
+            "cluster_index": null,
+            "section": "FULL_IMAGE",
+            "crop_part": null,
+            "max_num": 4,
+            "elapsed_ms": 11684.18,
+            "status": "ok"
+          }
+        ],
+        "vlm_call_total": 108044.95,
+        "skipped_cadastral_sections": [
+          "HEADER",
+          "raw"
+        ]
+      },
+      "total": 152913.05
+    },
+    "raw_response_file": "candidates_raw/CN_846_CD.raw.json"
+  }
+}

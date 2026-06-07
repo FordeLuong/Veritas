@@ -1,0 +1,167 @@
+{
+  "sample_id": "CN_736_CD",
+  "source_file": "CN-736_CD.pdf",
+  "document_type": "CADASTRAL",
+  "label_status": "manual_checked_draft",
+  "label_source": "user_supplied_first_two_pages_text",
+  "quality_tags": [
+    "first_two_pages_only",
+    "has_diagram_edges",
+    "transfer_history",
+    "mortgage_history",
+    "revocation_or_recovery_history"
+  ],
+  "ground_truth": {
+    "thong_tin_gcn": {
+      "so_phat_hanh": "CH 475012",
+      "so_vao_so_cap": "CH-00331",
+      "ngay_ky_cap": "29/03/2018",
+      "co_quan_cap": "ỦY BAN NHÂN DÂN HUYỆN TIÊN YÊN"
+    },
+    "chu_so_huu": [
+      {
+        "ho_ten": "BÙI XUÂN PA",
+        "nam_sinh": "1968",
+        "cmnd_so": "100474774",
+        "dia_chi_thuong_tru": "Phố Lý Thường Kiệt, thị trấn Tiên Yên, huyện Tiên Yên, tỉnh Quảng Ninh"
+      },
+      {
+        "ho_ten": "TÔ HỒNG NHUNG",
+        "nam_sinh": "1971",
+        "cmnd_so": "100629276",
+        "dia_chi_thuong_tru": "Phố Lý Thường Kiệt, thị trấn Tiên Yên, huyện Tiên Yên, tỉnh Quảng Ninh"
+      }
+    ],
+    "thua_dat": {
+      "thua_dat_so": "Ô đất số 01",
+      "to_ban_do_so": "Khu quy hoạch khu dân cư sau Chi cục thuế",
+      "dia_chi": "Phố Lý Thường Kiệt, thị trấn Tiên Yên, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dien_tich_phap_ly": "70 m2",
+      "dien_tich_do_dac_moi": null,
+      "hinh_thuc_su_dung": "Riêng: 70 m2; chung: Không",
+      "chi_tiet_su_dung": [
+        {
+          "muc_dich": "Đất ở tại đô thị",
+          "dien_tich": "70 m2",
+          "thoi_han": "Lâu dài"
+        }
+      ],
+      "nguon_goc": "Nhà nước giao đất có thu tiền sử dụng đất"
+    },
+    "nha_o": {
+      "loai_nha": "-/-",
+      "dia_chi": null,
+      "dien_tich_xay_dung_cu": null,
+      "dien_tich_san_cu": null,
+      "dien_tich_xay_dung_moi": null,
+      "dien_tich_san_moi": null,
+      "cap_hang": null,
+      "hinh_thuc_so_huu": null
+    },
+    "bang_toa_do_goc_ranh": {
+      "he_toa_do": null,
+      "diem_chi_tiet": [
+        {
+          "diem": "1",
+          "x": null,
+          "y": null,
+          "canh": "14.00"
+        },
+        {
+          "diem": "2",
+          "x": null,
+          "y": null,
+          "canh": "5.00"
+        },
+        {
+          "diem": "3",
+          "x": null,
+          "y": null,
+          "canh": "14.00"
+        },
+        {
+          "diem": "4",
+          "x": null,
+          "y": null,
+          "canh": "5.00"
+        }
+      ]
+    },
+    "lich_su_bien_dong": [
+      {
+        "ngay_ky": "09/06/2022",
+        "noi_dung": "Đã chuyển nhượng toàn bộ quyền sử dụng đất cho ông Lưu Đức Huy, sinh năm 1996, CCCD số 022096068793, và bà Phạm Thùy Trang, sinh năm 1996, CMND số 101239735, thường trú tổ 3 phố Long Tiên, thị trấn Tiên Yên, huyện Tiên Yên, tỉnh Quảng Ninh. Theo HĐCN số công chứng 854, quyển số 01/2022-TP/CC-SCC/HGDĐ, được Văn phòng công chứng Vũ Thị Hiền công chứng ngày 24/05/2022."
+      },
+      {
+        "ngay_ky": "08/05/2023",
+        "noi_dung": "Đăng ký thế chấp bằng quyền sử dụng đất tại ngân hàng/đơn vị theo OCR: 'Ngã hàng Chùa sách xã Tiến Yên huyện Tiên Yên', mã tham chiếu 85 000.00.35.149 - 1305/08 - 0002."
+      },
+      {
+        "ngay_ky": "24/04/2024",
+        "noi_dung": "Tặng cho 50% quyền sử dụng đất cho bà Phạm Thị Thủy Trang, sinh năm 1996, CCCD: 022196007633, địa chỉ phố Lý Thường Kiệt, thị trấn Tiên Yên, huyện Tiên Yên, tỉnh Quảng Ninh, theo HĐTC số 153 được UBND thị trấn Tiên Yên chứng thực ngày 15/04/2024."
+      },
+      {
+        "ngay_ky": "24/04/2024",
+        "noi_dung": "Cung cấp thông tin về quyền sử dụng cho ông Chân Chân Vũ, sinh năm 1965, CCCD: G2208-902954, địa chỉ thôn Công Tô, xã Tiên Lãng, huyện Tiên Yên, tỉnh Quảng Ninh, theo HĐTC 740 được VPCC Nguyễn Bá Sơn chứng nhận ngày 06/06/2024."
+      },
+      {
+        "ngay_ky": "01/05/2024",
+        "noi_dung": "Xóa nội dung thế chấp/ngăn chặn không hợp lệ liên quan đăng ký ngày 08/05/2023; mã OCR: 0862 11.000777.XC VP, ngày 01/05/2024."
+      },
+      {
+        "ngay_ky": "11/04/2025",
+        "noi_dung": "Thu hồi toàn bộ quyền sử dụng đất của Lý Thị Lan, CCCD: 022167003600. Mã hồ sơ 000419.1.K.001."
+      }
+    ],
+    "mortgage_status": "Đã xóa nội dung thế chấp/ngăn chặn theo biến động ngày 01/05/2024"
+  },
+  "_review": {
+    "required": true,
+    "notes": "Created from user-supplied first-two-pages text only. Some change-history lines contain noisy OCR and are preserved with review notes.",
+    "fields": {
+      "signer": {
+        "issue_signer": "Lương Ái Phát",
+        "position": "PHÓ CHỦ TỊCH",
+        "change_confirmation_signers": [
+          "Nguyễn Hoàn Hồi",
+          "Lương Ngọc Thanh"
+        ]
+      },
+      "ghi_chu": [
+        "Không.",
+        "Tổng diện tích đất: 70 m2 đất ở.",
+        "Giới hạn bởi các điểm 1,2,3,4,1."
+      ],
+      "post_transfer_parties": {
+        "transferees_2022": [
+          {
+            "ho_ten": "LƯU ĐỨC HUY",
+            "nam_sinh": "1996",
+            "cmnd_so": "022096068793"
+          },
+          {
+            "ho_ten": "PHẠM THÙY TRANG",
+            "nam_sinh": "1996",
+            "cmnd_so": "101239735"
+          }
+        ],
+        "gift_2024": {
+          "ho_ten": "PHẠM THỊ THỦY TRANG",
+          "nam_sinh": "1996",
+          "cmnd_so": "022196007633",
+          "ty_le": "50%"
+        },
+        "recovered_2025": {
+          "ho_ten": "LÝ THỊ LAN",
+          "cmnd_so": "022167003600"
+        }
+      },
+      "ocr_uncertain_text": {
+        "mortgage_08_05_2023": "OCR text is noisy: 'Đổi tên chấp bằng tại sau là quyền sử dụng đất tại Ngã hàng Chùa sách...'; interpreted as a mortgage/encumbrance registration.",
+        "release_01_05_2024": "OCR text is noisy: 'Xóa nội dung không hợp lệ chấp ngày 08/05/2023...'; interpreted as release/delete of the prior mortgage/encumbrance.",
+        "person_24_04_2024_second": "Name 'Chân Chân Vũ' and CCCD 'G2208-902954' are kept exactly from OCR text but need review.",
+        "so_vao_so_cap": "OCR text 'CH-.0033.1.' normalized to CH-0033.1."
+      }
+    }
+  }
+}

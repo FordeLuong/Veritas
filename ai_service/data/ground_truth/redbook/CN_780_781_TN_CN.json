@@ -1,0 +1,136 @@
+{
+  "sample_id": "CN_780_781_TN_CN",
+  "source_file": "CN-780-781_TN_CN.pdf",
+  "document_type": "CADASTRAL",
+  "label_status": "manual_checked_draft",
+  "label_source": "user_supplied_first_two_pages_text",
+  "quality_tags": [
+    "first_two_pages_only",
+    "cap_doi_gcn",
+    "land_use_conversion",
+    "split_transfer_history",
+    "lease_history"
+  ],
+  "ground_truth": {
+    "thong_tin_gcn": {
+      "so_phat_hanh": "CH 486126",
+      "so_vao_so_cap": "CH-78",
+      "ngay_ky_cap": "23/04/2018",
+      "co_quan_cap": "ỦY BAN NHÂN DÂN HUYỆN TIÊN YÊN"
+    },
+    "chu_so_huu": [
+      {
+        "ho_ten": "TĂNG VĂN HOÀNG",
+        "nam_sinh": "1977",
+        "cmnd_so": "100636217",
+        "dia_chi_thuong_tru": "Thôn Hà Đông Nam, xã Hải Lạng, huyện Tiên Yên, tỉnh Quảng Ninh"
+      },
+      {
+        "ho_ten": "HOÀNG THỊ PHÙNG",
+        "nam_sinh": "1977",
+        "cmnd_so": "101047862",
+        "dia_chi_thuong_tru": "Thôn Hà Đông Nam, xã Hải Lạng, huyện Tiên Yên, tỉnh Quảng Ninh"
+      }
+    ],
+    "thua_dat": {
+      "thua_dat_so": "43",
+      "to_ban_do_so": "59",
+      "dia_chi": "Thôn Hà Đông Nam, xã Hải Lạng, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dien_tich_phap_ly": "964,63 m2",
+      "dien_tich_do_dac_moi": null,
+      "hinh_thuc_su_dung": "Riêng: đất ở 400 m2; đất trồng cây hàng năm khác 564,63 m2; chung: Không",
+      "chi_tiet_su_dung": [
+        {
+          "muc_dich": "Đất ở tại nông thôn",
+          "dien_tich": "400 m2",
+          "thoi_han": "Lâu dài"
+        },
+        {
+          "muc_dich": "Đất trồng cây hàng năm khác",
+          "dien_tich": "564,63 m2",
+          "thoi_han": "Đến tháng 06/2062"
+        }
+      ],
+      "nguon_goc": "Công nhận quyền sử dụng đất như giao đất có thu tiền sử dụng đất"
+    },
+    "nha_o": {
+      "loai_nha": "-/-",
+      "dia_chi": null,
+      "dien_tich_xay_dung_cu": null,
+      "dien_tich_san_cu": null,
+      "dien_tich_xay_dung_moi": null,
+      "dien_tich_san_moi": null,
+      "cap_hang": null,
+      "hinh_thuc_so_huu": null
+    },
+    "bang_toa_do_goc_ranh": {
+      "he_toa_do": null,
+      "diem_chi_tiet": [
+        {
+          "diem": null,
+          "x": null,
+          "y": null,
+          "canh": null
+        }
+      ]
+    },
+    "lich_su_bien_dong": [
+      {
+        "ngay_ky": "29/08/2018",
+        "noi_dung": "Xét duyệt cấp lại giấy chứng nhận quyền sử dụng đất."
+      },
+      {
+        "ngay_ky": "08/09/2019",
+        "noi_dung": "Ông Tăng Văn Hoàng, bà Hoàng Thị Phùng được phép chuyển mục đích sử dụng 300 m2 từ đất trồng cây hàng năm khác thành đất ở ổn định lâu dài theo Quyết định số 3348/QĐ-UBND của UBND huyện Tiên Yên ngày 26/09/2019. Diện tích sử dụng hiện tại: 700 m2 đất ở và 264,65 m2 đất BHK."
+      },
+      {
+        "ngay_ky": "28/10/2019",
+        "noi_dung": "Đã tách thửa để chuyển nhượng một phần diện tích 623,7 m2, gồm 400 m2 đất ở và 223,7 m2 đất trồng cây hàng năm, theo HĐCN số 119/dt-UBND xã Hải Lạng chứng thực ngày 11/10/2019 cho ông Lộc Văn Sinh, sinh năm 1972, CMND số 100675200, và vợ là bà Nguyễn Thị An, sinh năm 1971, CMND số 100509131, thường trú thôn Thống Nhất, xã Hải Lạng, huyện Tiên Yên, tỉnh Quảng Ninh. Diện tích còn lại: 300 m2 đất ở và 242,95 m2 đất trồng cây hàng năm."
+      },
+      {
+        "ngay_ky": "04/11/2019",
+        "noi_dung": "Ông Tăng Văn Hoàng (CCCD số 03167700625) và bà Hoàng Thị Phùng (CCCD số 02241700197) ký hợp đồng thuê đất với Nguyễn Ngọc Hùng, Nguyễn Ngọc Nghĩa và Phạm Tiến Yến theo hợp đồng thuê đất có thời hạn 14/12/2020; ký ngày 05/11/2019."
+      },
+      {
+        "ngay_ky": "03/03/2025",
+        "noi_dung": "Xóa đăng ký liên quan Công ty TNHH Chấp 1."
+      }
+    ],
+    "mortgage_status": null
+  },
+  "_review": {
+    "required": true,
+    "notes": "Mapped strictly from the user-supplied first-two-pages text only. No later-page/current-certificate fields were used.",
+    "fields": {
+      "replaced_certificate": {
+        "so_phat_hanh": "BI 438722",
+        "ngay_cap": "07/06/2012"
+      },
+      "signer": {
+        "position": "PHÓ CHỦ TỊCH",
+        "name": "Lương Ái Phát"
+      },
+      "so_vao_so_cap_raw": "CH-...ch",
+      "ghi_chu": [
+        "Cấp đổi thay giấy chứng nhận quyền sử dụng đất số BI 438722 cấp ngày 07/06/2012.",
+        "Tổng diện tích xin cấp đổi theo hiện trạng sử dụng đất: 964,63 m2 đất.",
+        "Diện tích thửa đất giới hạn bởi các điểm: 1,2,3,4,5,6,1."
+      ],
+      "post_conversion_area": {
+        "after_2019_conversion": {
+          "dat_o": "700 m2",
+          "dat_bhk": "264,65 m2"
+        },
+        "after_2019_transfer": {
+          "dat_o": "300 m2",
+          "dat_trong_cay_hang_nam": "242,95 m2"
+        }
+      },
+      "ocr_uncertain_text": {
+        "so_vao_so_cap": "OCR text gives incomplete value 'CH-...ch', so core field is null and raw value is preserved.",
+        "ngay_bien_dong_08_09_2019": "Text says '(Ngày 08/9/2019)' while referenced decision is dated 26/09/2019; event date kept as supplied.",
+        "xoa_dang_ky_03_03_2025": "OCR text 'Đất xóa, Công ty TNHH Chấp 1' is unclear; preserved as a normalized but review-required history entry."
+      }
+    }
+  }
+}

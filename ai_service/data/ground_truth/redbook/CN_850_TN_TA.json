@@ -1,0 +1,231 @@
+{
+  "sample_id": "CN_850_TN_TA",
+  "source_file": "CN-850_TN_TA.pdf",
+  "document_type": "CADASTRAL",
+  "label_status": "manual_checked_draft",
+  "label_source": "user_supplied_ocr_text",
+  "quality_tags": [
+    "revoked_or_recovered_mark",
+    "legacy_certificate_replacement_note",
+    "has_coordinate_table",
+    "change_history",
+    "land_use_conversion_history",
+    "invalid_ocr_date"
+  ],
+  "ground_truth": {
+    "thong_tin_gcn": {
+      "so_phat_hanh": "DB 308702",
+      "so_vao_so_cap": "CH 00125",
+      "ngay_ky_cap": "31/04/2020",
+      "co_quan_cap": "ỦY BAN NHÂN DÂN HUYỆN TIÊN YÊN"
+    },
+    "chu_so_huu": [
+      {
+        "ho_ten": "ĐÀO VĂN HUỲNH",
+        "nam_sinh": "1966",
+        "cmnd_so": "100445862",
+        "dia_chi_thuong_tru": "Thôn Hội Phố, xã Đông Hải, huyện Tiên Yên, tỉnh Quảng Ninh"
+      },
+      {
+        "ho_ten": "ĐÀO THỊ CÚC",
+        "nam_sinh": "1968",
+        "cmnd_so": "100513463",
+        "dia_chi_thuong_tru": "Thôn Hội Phố, xã Đông Hải, huyện Tiên Yên, tỉnh Quảng Ninh"
+      }
+    ],
+    "thua_dat": {
+      "thua_dat_so": "555",
+      "to_ban_do_so": "113",
+      "dia_chi": "Thôn Hội Phố, xã Đông Hải, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dien_tich_phap_ly": "729,0 m2",
+      "dien_tich_do_dac_moi": null,
+      "hinh_thuc_su_dung": "Sử dụng riêng",
+      "chi_tiet_su_dung": [
+        {
+          "muc_dich": "Đất ở tại nông thôn",
+          "dien_tich": "300,0 m2",
+          "thoi_han": "Lâu dài"
+        },
+        {
+          "muc_dich": "Đất trồng cây lâu năm",
+          "dien_tich": "429,0 m2",
+          "thoi_han": "01/07/2064"
+        }
+      ],
+      "nguon_goc": "Công nhận QSDĐ như giao đất không thu tiền sử dụng đất"
+    },
+    "nha_o": {
+      "loai_nha": "-/-",
+      "dia_chi": null,
+      "dien_tich_xay_dung_cu": null,
+      "dien_tich_san_cu": null,
+      "dien_tich_xay_dung_moi": null,
+      "dien_tich_san_moi": null,
+      "cap_hang": null,
+      "hinh_thuc_so_huu": null
+    },
+    "bang_toa_do_goc_ranh": {
+      "he_toa_do": "VN-2000",
+      "diem_chi_tiet": [
+        {
+          "diem": "1",
+          "x": "2,354,053,57",
+          "y": "473,661,76",
+          "canh": "7,42"
+        },
+        {
+          "diem": "2",
+          "x": "2,354,046,86",
+          "y": "473,664,07",
+          "canh": "4,31"
+        },
+        {
+          "diem": "3",
+          "x": "2,354,044,68",
+          "y": "473,666,12",
+          "canh": "5,19"
+        },
+        {
+          "diem": "4",
+          "x": "2,354,050,64",
+          "y": "473,677,37",
+          "canh": "7,63"
+        },
+        {
+          "diem": "5",
+          "x": "2,354,071,01",
+          "y": "473,667,01",
+          "canh": "9,08"
+        },
+        {
+          "diem": "6",
+          "x": "2,354,009,92",
+          "y": "473,660,01",
+          "canh": null
+        },
+        {
+          "diem": "7",
+          "x": "2,354,029,15",
+          "y": "473,658,17",
+          "canh": "1,99"
+        },
+        {
+          "diem": "8",
+          "x": "2,354,027,79",
+          "y": "473,657,37",
+          "canh": "1,58"
+        },
+        {
+          "diem": "9",
+          "x": "2,354,004,51",
+          "y": "473,654,23",
+          "canh": "4,54"
+        },
+        {
+          "diem": "10",
+          "x": "2,354,022,75",
+          "y": "473,656,89",
+          "canh": "3,78"
+        },
+        {
+          "diem": "11",
+          "x": "2,354,025,48",
+          "y": "473,639,58",
+          "canh": "12,68"
+        },
+        {
+          "diem": "12",
+          "x": "2,354,027,44",
+          "y": "473,655,33",
+          "canh": "4,71"
+        },
+        {
+          "diem": "13",
+          "x": "2,354,027,48",
+          "y": "473,632,26",
+          "canh": "3,24"
+        },
+        {
+          "diem": "14",
+          "x": "2,354,043,42",
+          "y": "473,633,69",
+          "canh": "6,84"
+        },
+        {
+          "diem": "15",
+          "x": "2,354,038,78",
+          "y": "473,630,92",
+          "canh": "8,00"
+        },
+        {
+          "diem": "16",
+          "x": "2,354,043,38",
+          "y": "473,637,16",
+          "canh": "8,35"
+        },
+        {
+          "diem": "17",
+          "x": "2,354,048,45",
+          "y": "473,646,00",
+          "canh": "9,75"
+        },
+        {
+          "diem": "18",
+          "x": "2,354,049,95",
+          "y": "473,649,68",
+          "canh": "3,97"
+        },
+        {
+          "diem": "19",
+          "x": "2,354,053,00",
+          "y": "473,656,32",
+          "canh": "7,30"
+        },
+        {
+          "diem": "1",
+          "x": "2,354,055,57",
+          "y": "473,601,76",
+          "canh": "5,82"
+        }
+      ]
+    },
+    "lich_su_bien_dong": [
+      {
+        "ngay_ky": "23/05/2025",
+        "noi_dung": "Chuyển mục đích 100 m2 đất trồng cây lâu năm sang thành đất ở theo Quyết định số 919/QĐ-UBND ngày 16/04/2025. Nguồn gốc thành đất: Nhà nước giao đất có thu tiền sử dụng đất, thời hạn sử dụng đất lâu dài, diện tích hiện tại là 400 m2 đất ở; 329 m2 đất trồng cây lâu năm. Mã hồ sơ: 000166/005...001.005. Xác nhận: Nguyễn Ngọc Thanh."
+      }
+    ],
+    "mortgage_status": null
+  },
+  "_review": {
+    "required": true,
+    "notes": "Created from user-supplied OCR text. Issue date in OCR is invalid calendar date and is preserved for review.",
+    "fields": {
+      "signer": {
+        "issue_signer": "Vi Quốc Phương",
+        "position": "PHÓ CHỦ TỊCH"
+      },
+      "cover_mark": "Đã thu hồi",
+      "ghi_chu": [
+        "Cấp đổi giấy chứng nhận QSD đất này thay thế cho giấy chứng nhận QSD đất số S 594689 cấp ngày 25/02/2003.",
+        "Được giới hạn bởi các điểm 1,2,........,19,1."
+      ],
+      "post_conversion_area": {
+        "ngay_ky": "23/05/2025",
+        "dat_o": "400 m2",
+        "dat_trong_cay_lau_nam": "329 m2",
+        "dien_tich_chuyen_muc_dich": "100 m2",
+        "quyet_dinh": "919/QĐ-UBND ngày 16/04/2025",
+        "ho_so": "000166/005...001.005"
+      },
+      "ocr_uncertain_text": {
+        "ngay_ky_cap": "OCR ghi ngày 31/04/2020, đây là ngày không hợp lệ; giữ nguyên dạng 31/04/2020 để review.",
+        "co_quan_cap": "OCR bị cắt 'HUYỆN TIÊN Y'; chuẩn hóa theo ngữ cảnh bộ mẫu thành 'HUYỆN TIÊN YÊN'.",
+        "signer": "OCR ghi 'Vi Quốc Phương'; các mẫu khác thường là 'Vì Quốc Phương', nhưng giữ đúng OCR.",
+        "coordinate_format": "Tọa độ OCR dùng nhiều dấu phẩy như '2,354,053,57'; giữ nguyên chuỗi OCR thay vì tự chuẩn hóa số.",
+        "coordinate_row_6": "Dòng điểm 6 trong bảng bị lệch cột: giá trị chiều dài có thể bị OCR thành điểm 16 ở nửa phải; để canh null cho điểm 6.",
+        "coordinate_closing_point": "Dòng cuối là điểm 1 khép thửa, giữ nguyên theo OCR."
+      }
+    }
+  }
+}

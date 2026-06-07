@@ -1,0 +1,362 @@
+{
+  "sample_id": "CN_697_CD",
+  "source_file": "CN-697_CD.pdf",
+  "document_type": "CADASTRAL",
+  "prediction_source": "hybrid_api",
+  "engine": "hybrid",
+  "extracted_data": {
+    "thong_tin_gcn": {
+      "so_phat_hanh": "CX 447200",
+      "so_vao_so_cap": null,
+      "ngay_ky_cap": null,
+      "co_quan_cap": "tỉnh Quảng Ninh\nBà Lương Thị Rỗi\nSi"
+    },
+    "chu_so_huu": [
+      {
+        "ho_ten": "PHẠM VĂN ĐIÊU",
+        "nam_sinh": 1971,
+        "cmnd_so": "100513757",
+        "dia_chi_thuong_tru": "thường trú: Thôn Hạ, Đông huyện Tiên Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_goc": "thường trú: Thôn Hạ, Đông huyện Tiên Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_moi": "thường trú: Thôn Hạ, Đông huyện Tiên Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_normalized": false
+      }
+    ],
+    "thua_dat": {
+      "thua_dat_so": "50",
+      "to_ban_do_so": "56",
+      "dia_chi": "Thôn Ha, xã Đông Rui, huyện Tiên Yên, tỉnh Quảng Ninh Diện 653.7 (bằng chữ: Sáu trăm năm mươi ba phấy 'mét vuông)",
+      "dien_tich_phap_ly": "653,7 m2",
+      "dien_tich_do_dac_moi": null,
+      "hinh_thuc_su_dung": "Riêng: 399,0 m2 Đất ở tại nông thôn; 399,0 m2 Đất trông cây năm; 254,7 m2 Đất trông cây năm; chung: Không",
+      "chi_tiet_su_dung": [
+        {
+          "muc_dich": "Đất ở tại nông thôn",
+          "dien_tich": "399,0 m2",
+          "thoi_han": "Lâu dài"
+        },
+        {
+          "muc_dich": "Đất trông cây năm",
+          "dien_tich": "399,0 m2",
+          "thoi_han": "Đến ngày 31/12/2069"
+        },
+        {
+          "muc_dich": "Đất trông cây năm",
+          "dien_tich": "254,7 m2",
+          "thoi_han": "Đến ngày 31/12/2069"
+        }
+      ],
+      "nguon_goc": "Công nhân QSDĐ như giao đất không thu tiền sử dụng đất Nhà &",
+      "dia_chi_goc": "Thôn Ha, xã Đông Rui, huyện Tiên Yên, tỉnh Quảng Ninh Diện 653.7 (bằng chữ: Sáu trăm năm mươi ba phấy 'mét vuông)",
+      "dia_chi_moi": "Thôn Ha, xã Đông Rui, huyện Tiên Yên, tỉnh Quảng Ninh Diện 653.7 (bằng chữ: Sáu trăm năm mươi ba phấy 'mét vuông)"
+    },
+    "nha_o": {
+      "loai_nha": null,
+      "dia_chi": "Thôn Ha, xã Đông Rui, huyện Tiên Yên, tỉnh Quảng Ninh Diện 653.7 (bằng chữ: Sáu trăm năm mươi ba phấy 'mét vuông)",
+      "dien_tich_xay_dung_cu": null,
+      "dien_tich_san_cu": null,
+      "dien_tich_xay_dung_moi": null,
+      "dien_tich_san_moi": null,
+      "cap_hang": null,
+      "hinh_thuc_so_huu": null,
+      "dia_chi_goc": "Thôn Ha, xã Đông Rui, huyện Tiên Yên, tỉnh Quảng Ninh Diện 653.7 (bằng chữ: Sáu trăm năm mươi ba phấy 'mét vuông)",
+      "dia_chi_moi": "Thôn Ha, xã Đông Rui, huyện Tiên Yên, tỉnh Quảng Ninh Diện 653.7 (bằng chữ: Sáu trăm năm mươi ba phấy 'mét vuông)"
+    },
+    "bang_toa_do_goc_ranh": {
+      "he_toa_do": "VN-2000",
+      "diem_chi_tiet": [
+        {
+          "diem": "1",
+          "x": "2347959.000",
+          "y": "462685.000",
+          "canh": "12.65",
+          "canh_source": "calculated"
+        },
+        {
+          "diem": "2",
+          "x": "2347955.000",
+          "y": "462673.000",
+          "canh": "0.15",
+          "canh_source": "calculated"
+        },
+        {
+          "diem": "3",
+          "x": "2347955.000",
+          "y": "462672.850",
+          "canh": "7.14",
+          "canh_source": "calculated"
+        },
+        {
+          "diem": "4",
+          "x": "2347953.000",
+          "y": "462666.000",
+          "canh": "19.07",
+          "canh_source": "calculated"
+        },
+        {
+          "diem": "5",
+          "x": "2347971.000",
+          "y": "462659.700",
+          "canh": "890.01",
+          "canh_source": "calculated"
+        },
+        {
+          "diem": "6",
+          "x": "2347081.000",
+          "y": "462655.000",
+          "canh": "906.61",
+          "canh_source": "calculated"
+        },
+        {
+          "diem": "7",
+          "x": "2347987.350",
+          "y": "462676.890",
+          "canh": "27.88",
+          "canh_source": "calculated"
+        },
+        {
+          "diem": "8",
+          "x": "2347961.000",
+          "y": "462686.000",
+          "canh": "2.17",
+          "canh_source": "calculated"
+        },
+        {
+          "diem": "9",
+          "x": "2347959.000",
+          "y": "462686.850",
+          "canh": "13.55",
+          "canh_source": "calculated"
+        },
+        {
+          "diem": "10",
+          "x": "2347955.400",
+          "y": "462673.790",
+          "canh": "7.91",
+          "canh_source": "calculated"
+        },
+        {
+          "diem": "12",
+          "x": "2347953.190",
+          "y": "462666.190",
+          "canh": "28.89",
+          "canh_source": "calculated"
+        },
+        {
+          "diem": "13",
+          "x": "2347981.360",
+          "y": "462659.790",
+          "canh": "33.38",
+          "canh_source": "calculated"
+        },
+        {
+          "diem": "15",
+          "x": "2347961.290",
+          "y": "462686.460",
+          "canh": "1.93",
+          "canh_source": "calculated"
+        },
+        {
+          "diem": "16",
+          "x": "2347959.400",
+          "y": "462686.850",
+          "canh": "1.89",
+          "canh_source": "calculated"
+        }
+      ]
+    },
+    "lich_su_bien_dong": [
+      {
+        "ngay_ky": "26/07/2022",
+        "noi_dung": "Nội dung thay đổi cơ sở pháp lý Xác nhận của quan thẩm"
+      },
+      {
+        "ngay_ky": "26/07/2022",
+        "noi_dung": "Đã chuyển nhượng một phần QSDĐ UÒnC _ 181 m2 (100 m2技术研发) ở - 81.,9 m2 đât TCLN) cho ông Vũ Xuân Thao (SN: 1983, CCCD: 022083005911 tai thôn Thác Bưởi 1. xã Tiên Lãng huyện Tiên Yên tỉnb Quảng Ninh Theo mã biên nhân hồ sơ số: Diện tích còn lại là: 471,8 m2 (299 đât ở 72,8 m2技术研发) Kết quả (Fixed Text): Nội dung thay đổi cơ sở pháp lý Xác nhận của quan thẩm Ngày 26/7/2022: Đã chuyển nhượng một phần QSDĐ UÒnC _ 181 m2 (100 m2技术研发) ở - 81.,9 m2 đât TCLN) cho ông Vũ Xuân Thao (SN: 1983, CCCD: 022083005911 tai thôn Thác Bưởi 1. xã Tiên Lãng huyện Tiên Yên tỉnb Quảng Ninh Theo mã biên nhân hồ sơ số: Diện tích còn lại là: 471,8 m2 (299 đât ở 72,8 m2技术研发) Kết quả (Fixed Text): Người được câp Giây chứng nhận không được sửa chữa, tây xóa hoặc bô sung bât dung Giây chứng nhận; khi bị mât hoặc hư 1Ỏng Giây chứng nhận phảikhai báo ngay vớicơ quan câp Giây CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập Tự do Hanh phúc ĐẰ THU HỒI Ông: Phạm Văn Điêu Sinh năm 1971, số giấy CMND: 100513757 Địa chỉ thường trú..."
+      }
+    ],
+    "mortgage_status": "None"
+  },
+  "_meta": {
+    "status": "success",
+    "api_status": "success",
+    "vector_point_ids": [
+      "8d706ee5-671d-4d94-95b9-297b43a05957"
+    ],
+    "processing_time": 128.63685,
+    "latency_breakdown_ms": {
+      "preprocessing": 8548.13,
+      "classification": 0.0,
+      "ocr_engine": 110379.55,
+      "refinement": 0.0,
+      "field_extraction": 8711.06,
+      "ai_fallback": 0.0,
+      "ocr_detail": {
+        "crops": [
+          {
+            "cluster_index": 0,
+            "section": "SUPPLEMENT",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          },
+          {
+            "cluster_index": 1,
+            "section": "raw",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          },
+          {
+            "cluster_index": 2,
+            "section": "raw",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          },
+          {
+            "cluster_index": 3,
+            "section": "HEADER",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          },
+          {
+            "cluster_index": 4,
+            "section": "raw",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          },
+          {
+            "cluster_index": 5,
+            "section": "SECTION_I",
+            "vlm_calls": 1,
+            "status": "refined",
+            "elapsed_ms": 10331.61
+          },
+          {
+            "cluster_index": 6,
+            "section": "raw",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          },
+          {
+            "cluster_index": 7,
+            "section": "SECTION_II",
+            "vlm_calls": 2,
+            "status": "refined",
+            "elapsed_ms": 27154.68
+          },
+          {
+            "cluster_index": 8,
+            "section": "SIGNATORY",
+            "vlm_calls": 1,
+            "status": "refined",
+            "elapsed_ms": 6404.2
+          },
+          {
+            "cluster_index": 9,
+            "section": "raw",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          },
+          {
+            "cluster_index": 10,
+            "section": "COORD_TABLE",
+            "vlm_calls": 0,
+            "status": "easyocr_table",
+            "elapsed_ms": 12789.72
+          },
+          {
+            "cluster_index": 11,
+            "section": "SECTION_IV",
+            "vlm_calls": 1,
+            "status": "refined",
+            "elapsed_ms": 14494.17
+          },
+          {
+            "cluster_index": 12,
+            "section": "SUPPLEMENT",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 1.06
+          },
+          {
+            "cluster_index": 13,
+            "section": "SUPPLEMENT",
+            "vlm_calls": 0,
+            "status": "skipped_not_required",
+            "elapsed_ms": 0.0
+          }
+        ],
+        "vlm_calls": [
+          {
+            "phase": "crop_refine",
+            "cluster_index": 5,
+            "section": "SECTION_I",
+            "crop_part": 0,
+            "max_num": 3,
+            "elapsed_ms": 10287.53,
+            "status": "ok"
+          },
+          {
+            "phase": "crop_refine",
+            "cluster_index": 7,
+            "section": "SECTION_II",
+            "crop_part": 0,
+            "max_num": 3,
+            "elapsed_ms": 21192.15,
+            "status": "ok"
+          },
+          {
+            "phase": "crop_refine",
+            "cluster_index": 7,
+            "section": "SECTION_II",
+            "crop_part": 1,
+            "max_num": 3,
+            "elapsed_ms": 5883.02,
+            "status": "ok"
+          },
+          {
+            "phase": "crop_refine",
+            "cluster_index": 8,
+            "section": "SIGNATORY",
+            "crop_part": 0,
+            "max_num": 3,
+            "elapsed_ms": 6380.89,
+            "status": "ok"
+          },
+          {
+            "phase": "crop_refine",
+            "cluster_index": 11,
+            "section": "SECTION_IV",
+            "crop_part": 0,
+            "max_num": 1,
+            "elapsed_ms": 14419.13,
+            "status": "ok"
+          },
+          {
+            "phase": "json_pass",
+            "cluster_index": null,
+            "section": "FULL_IMAGE",
+            "crop_part": null,
+            "max_num": 4,
+            "elapsed_ms": 33335.69,
+            "status": "ok"
+          }
+        ],
+        "vlm_call_total": 91498.41,
+        "skipped_cadastral_sections": [
+          "HEADER",
+          "SUPPLEMENT",
+          "raw"
+        ]
+      },
+      "total": 128636.85
+    },
+    "raw_response_file": "candidates_raw/CN_697_CD.raw.json"
+  }
+}

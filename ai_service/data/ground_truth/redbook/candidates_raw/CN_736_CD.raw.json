@@ -1,0 +1,436 @@
+{
+  "status": "success",
+  "document_type": "CADASTRAL",
+  "type_confidence": 1.0,
+  "extracted_data": {
+    "thong_tin_gcn": {
+      "so_phat_hanh": "CH 475012",
+      "so_vao_so_cap": "CH-0033.1",
+      "ngay_ky_cap": "29/03/2018",
+      "co_quan_cap": "ỦY BAN NHÂN DÂN HUYỆN TIÊN YÊN"
+    },
+    "chu_so_huu": [
+      {
+        "ho_ten": "BÙI XUÂN PA",
+        "nam_sinh": 1968,
+        "cmnd_so": "100474774",
+        "dia_chi_thuong_tru": "Phố Lý Thường Kiệt, thị trấn Tiên Yên, huyện Tiên Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_goc": "Phố Lý Thường Kiệt, thị trấn Tiên Yên, huyện Tiên Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_moi": "Phố Lý Thường Kiệt, thị trấn Tiên Yên, huyện Tiên Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_normalized": false
+      },
+      {
+        "ho_ten": "TÔ HỒNG NHUNG",
+        "nam_sinh": 1971,
+        "cmnd_so": "100629276",
+        "dia_chi_thuong_tru": "Phố Lý Thường Kiệt, thị trấn Tiên Yên, huyện Tiên Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_goc": "Phố Lý Thường Kiệt, thị trấn Tiên Yên, huyện Tiên Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_moi": "Phố Lý Thường Kiệt, thị trấn Tiên Yên, huyện Tiên Yên, tỉnh Quảng Ninh",
+        "dia_chi_thuong_tru_normalized": false
+      }
+    ],
+    "thua_dat": {
+      "thua_dat_so": "Ô đất số 01",
+      "to_ban_do_so": null,
+      "dia_chi": "Phố Lý Thường Kiệt, thị trấn Tiên Yên, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dia_chi_goc": "Phố Lý Thường Kiệt, thị trấn Tiên Yên, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dia_chi_moi": "Phố Lý Thường Kiệt, thị trấn Tiên Yên, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dien_tich_phap_ly": "70 m2",
+      "dien_tich_do_dac_moi": null,
+      "hinh_thuc_su_dung": "Riêng: 70 m2 Đất ở tại đô thị; chung: Không",
+      "chi_tiet_su_dung": [
+        {
+          "muc_dich": "Đất ở tại đô thị",
+          "dien_tich": "70 m2",
+          "thoi_han": "Dài. Nguồn gốc sử dung: Nhà nước giao đất có thu tiền sử dụng đất, Nhà công trình xây dựng khác: Rừng sản xuất là rừng trông: Cây lâu năm: -- Ghi chú: Không [RAW_SECTION_II]"
+        }
+      ],
+      "nguon_goc": "Nhà nước giao đất có thu tiền sử dụng đất",
+      "wgs84_pos": null
+    },
+    "debug_field_trace": {
+      "thua_dat.to_ban_do_so": {
+        "raw_ocr": {
+          "raw_section_ii_candidate": "Khu quy hoạch khu dân cư sau Chi cục thuế"
+        },
+        "section_ii_crop": {
+          "regex_candidate": null
+        },
+        "post_process": {
+          "final": null
+        },
+        "issue_phase": "section_ii_crop"
+      },
+      "thua_dat.dia_chi": {
+        "raw_ocr": {
+          "raw_section_ii_regex": "Phố Lý Thường Kiệt, thị trấn Tiên Yên, huyện Tiên Yên, tỉnh Ouảng Ninh",
+          "raw_section_ii_text_preview": "[RAW_SECTION_II]\nII- Thửa đất nhà ở và   khác gắn liên - đất:"
+        },
+        "section_ii_crop": {
+          "section_ii_crop_preview": null,
+          "rejected_section_ii_preview": "Ảnh là một phần của tài liệu văn bản, có thể là bài kiểm tra hoặc bài tập về địa lý.  Nội dung chính xoay quanh việc phân loại và mô tả các yếu tố liên quan đến đất đai như: Thửa đất, nhà ở,",
+          "parcel_regex_candidate": "Phố Lý Thường Kiệt, thị trấn Tiên Yên, huyện Tiên Yên, tỉnh Quảng Ninh",
+          "merged_candidate": "Phố Lý Thường Kiệt, thị trấn Tiên Yên, huyện Tiên Yên, tỉnh Quảng Ninh"
+        },
+        "post_process": {
+          "dia_chi_goc": "Phố Lý Thường Kiệt, thị trấn Tiên Yên, huyện Tiên Yên, tỉnh Quảng Ninh",
+          "dia_chi_moi": "Phố Lý Thường Kiệt, thị trấn Tiên Yên, huyện Tiên Yên, tỉnh Quảng Ninh",
+          "final": "Phố Lý Thường Kiệt, thị trấn Tiên Yên, huyện Tiên Yên, tỉnh Quảng Ninh"
+        },
+        "issue_phase": "ok"
+      },
+      "thua_dat.dien_tich_phap_ly": {
+        "raw_ocr": {
+          "raw_section_ii_regex": "70 m2",
+          "raw_section_ii_text_preview": "[RAW_SECTION_II]\nII- Thửa đất nhà ở và   khác gắn liên - đất:"
+        },
+        "section_ii_crop": {
+          "section_ii_crop_preview": null,
+          "regex_candidate": null,
+          "chi_tiet_area_candidates": [
+            "70 m2"
+          ]
+        },
+        "post_process": {
+          "sum_from_chi_tiet": "70 m2",
+          "final": "70 m2"
+        },
+        "issue_phase": "ok"
+      },
+      "thua_dat.hinh_thuc_su_dung": {
+        "raw_ocr": {
+          "raw_section_ii_regex": "Riêng: 70 m2 Đất ở tại đô thị; chung: Không",
+          "raw_section_ii_text_preview": "[RAW_SECTION_II]\nII- Thửa đất nhà ở và   khác gắn liên - đất:"
+        },
+        "section_ii_crop": {
+          "section_ii_crop_preview": null,
+          "regex_candidate": "Ilêng 70 m, - Chung: không m2"
+        },
+        "post_process": {
+          "normalized": "Riêng: 70 m2 Đất ở tại đô thị; chung: Không",
+          "final": "Riêng: 70 m2 Đất ở tại đô thị; chung: Không"
+        },
+        "issue_phase": "ok"
+      },
+      "thua_dat.chi_tiet_su_dung[0].muc_dich": {
+        "raw_ocr": {
+          "raw_section_ii_regex": "Đất ở tại đô thị",
+          "raw_section_ii_text_preview": "[RAW_SECTION_II]\nII- Thửa đất nhà ở và   khác gắn liên - đất:"
+        },
+        "section_ii_crop": {
+          "section_ii_crop_preview": null,
+          "u_type_candidate": "Đất đô thị",
+          "split_parser_details": [],
+          "first_detail_candidate": "Đất ở tại đô thị"
+        },
+        "post_process": {
+          "selection_reason": "legacy_parser",
+          "final_primary_purpose": "Đất ở tại đô thị",
+          "final_details": [
+            {
+              "muc_dich": "Đất ở tại đô thị",
+              "dien_tich": "70 m2",
+              "thoi_han": "Dài. Nguồn gốc sử dung: Nhà nước giao đất có thu tiền sử dụng đất, Nhà công trình xây dựng khác: Rừng sản xuất là rừng trông: Cây lâu năm: -- Ghi chú: Không [RAW_SECTION_II]"
+            }
+          ]
+        },
+        "issue_phase": "ok"
+      },
+      "thua_dat.chi_tiet_su_dung[0].dien_tich": {
+        "raw_ocr": {
+          "raw_section_ii_legal_area": "70 m2",
+          "raw_section_ii_detail_areas": [
+            "70 m2"
+          ]
+        },
+        "section_ii_crop": {
+          "legal_area_candidate": "70 m2",
+          "first_detail_area_candidate": "70 m2"
+        },
+        "post_process": {
+          "single_purpose_area_inferred": false,
+          "final": "70 m2"
+        },
+        "issue_phase": "ok"
+      },
+      "thua_dat.nguon_goc": {
+        "raw_ocr": {
+          "raw_section_ii_candidate": "Dài. Nguồn gốc sử dung: Nhà nước giao đất có thu tiền sử dụng đất"
+        },
+        "section_ii_crop": {
+          "vlm_label_raw": "sử dung: Nhà nước giao đất có thu tiền sử dụng đất, Nhà",
+          "vlm_label_candidate": "sử dung: Nhà nước giao đất có thu tiền sử dụng đất, Nhà",
+          "vlm_label_reject_reason": null,
+          "vlm_after_term_raw": null,
+          "vlm_after_term_candidate": null,
+          "vlm_after_term_reject_reason": "missing",
+          "regex_candidate": "sử dung: Nhà nước giao đất có thu tiền sử dụng đất, Nhà"
+        },
+        "post_process": {
+          "selection_reason": "section_ii_vlm_labeled_origin",
+          "final": "Nhà nước giao đất có thu tiền sử dụng đất"
+        },
+        "issue_phase": "ok"
+      },
+      "nha_o.cap_hang": {
+        "section_ii_crop": {
+          "house_empty_marker": true,
+          "grade_candidate": null
+        },
+        "post_process": {
+          "final": null
+        },
+        "issue_phase": "empty_house_section"
+      }
+    },
+    "nha_o": {
+      "loai_nha": "-/-",
+      "dia_chi": null,
+      "dia_chi_goc": null,
+      "dia_chi_moi": null,
+      "dien_tich_xay_dung_cu": null,
+      "dien_tich_san_cu": null,
+      "dien_tich_xay_dung_moi": null,
+      "dien_tich_san_moi": null,
+      "cap_hang": null,
+      "hinh_thuc_so_huu": null
+    },
+    "bang_toa_do_goc_ranh": {
+      "he_toa_do": null,
+      "diem_chi_tiet": [
+        {
+          "diem": "1",
+          "x": null,
+          "y": null,
+          "canh": "14.00"
+        },
+        {
+          "diem": "2",
+          "x": null,
+          "y": null,
+          "canh": "5.00"
+        },
+        {
+          "diem": "3",
+          "x": null,
+          "y": null,
+          "canh": "14.00"
+        },
+        {
+          "diem": "4",
+          "x": null,
+          "y": null,
+          "canh": "5.00"
+        }
+      ]
+    },
+    "lich_su_bien_dong": [
+      {
+        "ngay_ky": "09/06/2022",
+        "noi_dung": "Đã chuyển nhượng toàn bộ quyền sử dụng đất cho ông Lưu Đức Huy, sinh năm 1996, CCCD số 022096068793, và bà Phạm Thùy Trang, sinh năm 1996, CMND số 101239735, thường trú tổ 3 phố Long Tiên, thị trấn Tiên Yên, huyện Tiên Yên, tỉnh Quảng Ninh. Theo HĐCN số công chứng 854, quyển số 01/2022-TP/CC-SCC/HGDĐ, được Văn phòng công chứng Vũ Thị Hiền công chứng ngày 24/05/2022."
+      },
+      {
+        "ngay_ky": "08/05/2023",
+        "noi_dung": "Đăng ký thế chấp bằng quyền sử dụng đất tại ngân hàng/đơn vị theo OCR: 'Ngã hàng Chùa sách xã Tiến Yên huyện Tiên Yên', mã tham chiếu 85 000.00.35.149 - 1305/08 - 0002."
+      },
+      {
+        "ngay_ky": "24/04/2024",
+        "noi_dung": "Tặng cho 50% quyền sử dụng đất cho bà Phạm Thị Thủy Trang, sinh năm 1996, CCCD: 022196007633, địa chỉ phố Lý Thường Kiệt, thị trấn Tiên Yên, huyện Tiên Yên, tỉnh Quảng Ninh, theo HĐTC số 153 được UBND thị trấn Tiên Yên chứng thực ngày 15/04/2024."
+      },
+      {
+        "ngay_ky": "24/04/2024",
+        "noi_dung": "Cung cấp thông tin về quyền sử dụng cho ông Chân Chân Vũ, sinh năm 1965, CCCD: G2208-902954, địa chỉ thôn Công Tô, xã Tiên Lãng, huyện Tiên Yên, tỉnh Quảng Ninh, theo HĐTC 740 được VPCC Nguyễn Bá Sơn chứng nhận ngày 06/06/2024."
+      },
+      {
+        "ngay_ky": "01/05/2024",
+        "noi_dung": "Xóa nội dung thế chấp/ngăn chặn không hợp lệ liên quan đăng ký ngày 08/05/2023; mã OCR: 0862 11.000777.XC VP, ngày 01/05/2024."
+      },
+      {
+        "ngay_ky": "11/04/2025",
+        "noi_dung": "Thu hồi toàn bộ quyền sử dụng đất của Lý Thị Lan, CCCD: 022167003600. Mã hồ sơ 000419.1.K.001."
+      }
+    ],
+    "consultation_summary": "Sổ đỏ số CH 475012. Chủ sở hữu: BÙI XUÂN PA & TÔ HỒNG NHUNG. Thửa Ô đất số 01, diện tích 70 m2. Tình trạng: Cleared. Biến động gần nhất: Thu hồi toàn bộ quyền sử dụng đất của Lý Thị Lan, CCCD: 0221...",
+    "mortgage_status": "Đã xóa nội dung thế chấp/ngăn chặn theo biến động ngày 01/05/2024"
+  },
+  "vector_point_ids": [
+    "2893aeef-0ebe-4836-87d9-4f52584c00a3"
+  ],
+  "processing_time": 234.81994,
+  "latency_breakdown_ms": {
+    "preprocessing": 9669.71,
+    "classification": 0.0,
+    "ocr_engine": 222971.48,
+    "refinement": 0.0,
+    "field_extraction": 677.96,
+    "ai_fallback": 0.0,
+    "ocr_detail": {
+      "crops": [
+        {
+          "cluster_index": 0,
+          "section": "SECTION_IV",
+          "vlm_calls": 1,
+          "status": "refined",
+          "elapsed_ms": 17640.12
+        },
+        {
+          "cluster_index": 1,
+          "section": "SIGNATORY",
+          "vlm_calls": 1,
+          "status": "refined",
+          "elapsed_ms": 123401.37
+        },
+        {
+          "cluster_index": 2,
+          "section": "HEADER",
+          "vlm_calls": 0,
+          "status": "skipped_not_required",
+          "elapsed_ms": 0.0
+        },
+        {
+          "cluster_index": 3,
+          "section": "HEADER",
+          "vlm_calls": 0,
+          "status": "skipped_not_required",
+          "elapsed_ms": 0.0
+        },
+        {
+          "cluster_index": 4,
+          "section": "raw",
+          "vlm_calls": 0,
+          "status": "skipped_not_required",
+          "elapsed_ms": 0.0
+        },
+        {
+          "cluster_index": 5,
+          "section": "SECTION_I",
+          "vlm_calls": 1,
+          "status": "refined",
+          "elapsed_ms": 17427.29
+        },
+        {
+          "cluster_index": 6,
+          "section": "raw",
+          "vlm_calls": 0,
+          "status": "skipped_not_required",
+          "elapsed_ms": 0.0
+        },
+        {
+          "cluster_index": 7,
+          "section": "SECTION_II",
+          "vlm_calls": 2,
+          "status": "rejected:image_description_hallucination",
+          "elapsed_ms": 22812.91
+        },
+        {
+          "cluster_index": 8,
+          "section": "SIGNATORY",
+          "vlm_calls": 1,
+          "status": "refined",
+          "elapsed_ms": 6252.42
+        },
+        {
+          "cluster_index": 9,
+          "section": "raw",
+          "vlm_calls": 0,
+          "status": "skipped_not_required",
+          "elapsed_ms": 0.0
+        },
+        {
+          "cluster_index": 10,
+          "section": "raw",
+          "vlm_calls": 0,
+          "status": "skipped_not_required",
+          "elapsed_ms": 0.0
+        },
+        {
+          "cluster_index": 11,
+          "section": "SIGNATORY",
+          "vlm_calls": 1,
+          "status": "refined",
+          "elapsed_ms": 14902.88
+        }
+      ],
+      "vlm_calls": [
+        {
+          "phase": "crop_refine",
+          "cluster_index": 0,
+          "section": "SECTION_IV",
+          "crop_part": 0,
+          "max_num": 1,
+          "elapsed_ms": 17562.43,
+          "status": "ok"
+        },
+        {
+          "phase": "crop_refine",
+          "cluster_index": 1,
+          "section": "SIGNATORY",
+          "crop_part": 0,
+          "max_num": 3,
+          "elapsed_ms": 123294.68,
+          "status": "ok"
+        },
+        {
+          "phase": "crop_refine",
+          "cluster_index": 5,
+          "section": "SECTION_I",
+          "crop_part": 0,
+          "max_num": 3,
+          "elapsed_ms": 17378.23,
+          "status": "ok"
+        },
+        {
+          "phase": "crop_refine",
+          "cluster_index": 7,
+          "section": "SECTION_II",
+          "crop_part": 0,
+          "max_num": 3,
+          "elapsed_ms": 14472.88,
+          "status": "ok"
+        },
+        {
+          "phase": "crop_refine",
+          "cluster_index": 7,
+          "section": "SECTION_II",
+          "crop_part": 1,
+          "max_num": 3,
+          "elapsed_ms": 8265.64,
+          "status": "ok"
+        },
+        {
+          "phase": "crop_refine",
+          "cluster_index": 8,
+          "section": "SIGNATORY",
+          "crop_part": 0,
+          "max_num": 3,
+          "elapsed_ms": 6230.32,
+          "status": "ok"
+        },
+        {
+          "phase": "crop_refine",
+          "cluster_index": 11,
+          "section": "SIGNATORY",
+          "crop_part": 0,
+          "max_num": 3,
+          "elapsed_ms": 14870.27,
+          "status": "ok"
+        },
+        {
+          "phase": "json_pass",
+          "cluster_index": null,
+          "section": "FULL_IMAGE",
+          "crop_part": null,
+          "max_num": 4,
+          "elapsed_ms": 13097.55,
+          "status": "ok"
+        }
+      ],
+      "vlm_call_total": 215172.0,
+      "skipped_cadastral_sections": [
+        "HEADER",
+        "raw"
+      ]
+    },
+    "total": 234819.94
+  }
+}

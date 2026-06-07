@@ -1,0 +1,149 @@
+name: veritas
+
+services:
+  mongodb:
+    image: mongo:7
+    container_name: veritas-mongodb
+    restart: unless-stopped
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo-data:/data/db
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping').ok"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+    networks:
+      - veritas-net
+
+  redis:
+    image: redis:7-alpine
+    container_name: veritas-redis
+    restart: unless-stopped
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis-data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+    networks:
+      - veritas-net
+
+  ai-service:
+    build:
+      context: .
+      dockerfile: ai_service/Dockerfile
+    container_name: veritas-ai-service
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    environment:
+      PROJECT_NAME: "Veritas AI Service"
+      API_V1_STR: "/api/v1"
+      QDRANT_URL: "${QDRANT_URL:-}"
+      QDRANT_API_KEY: "${QDRANT_API_KEY:-}"
+      QDRANT_COLLECTION_NAME: "${QDRANT_COLLECTION_NAME:-veritas_documents}"
+      ADDRESS_API_URL: "${ADDRESS_API_URL:-https://vn-ward-migration.vercel.app/api}"
+      ADDRESS_API_KEY: "${ADDRESS_API_KEY:-}"
+      HUGGINGFACE_TOKEN: "${HUGGINGFACE_TOKEN:-}"
+      CHANDRA_API_KEY: "${CHANDRA_API_KEY:-}"
+      CUDA_VISIBLE_DEVICES: "${CUDA_VISIBLE_DEVICES:-}"
+    volumes:
+      - ./ai_service/data:/app/ai_service/data
+      - ./ai_service/models:/app/ai_service/models
+      - ./debug_logs:/app/debug_logs
+    healthcheck:
+      test: ["CMD-SHELL", "python -c \"import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/', timeout=3)\""]
+      interval: 30s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+    networks:
+      - veritas-net
+
+  backend-bff:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: veritas-backend-bff
+    restart: unless-stopped
+    ports:
+      - "5000:5000"
+    environment:
+      NODE_ENV: "production"
+      PORT: "5000"
+      MONGO_URI: "mongodb://mongodb:27017/veritas"
+      DB_NAME: "veritas"
+      REDIS_URL: "redis://redis:6379"
+      AI_SERVICE_URL: "http://ai-service:8000"
+      FRONTEND_URL: "http://localhost:3000"
+      BACKEND_URL: "http://localhost:5000"
+      JWT_SECRET: "${JWT_SECRET:-change-me-access-secret}"
+      JWT_REFRESH_SECRET: "${JWT_REFRESH_SECRET:-change-me-refresh-secret}"
+      JWT_ACCESS_EXPIRATION: "${JWT_ACCESS_EXPIRATION:-900}"
+      JWT_REFRESH_EXPIRATION: "${JWT_REFRESH_EXPIRATION:-604800}"
+      GOOGLE_API_KEY: "${GOOGLE_API_KEY:-docker-placeholder}"
+      HUGGINGFACE_TOKEN: "${HUGGINGFACE_TOKEN:-}"
+      UPLOAD_STORAGE_MODE: "${UPLOAD_STORAGE_MODE:-local}"
+      ENABLE_CLEANUP_JOB: "${ENABLE_CLEANUP_JOB:-false}"
+      ENABLE_CLEANUP_DB_BACKUP: "${ENABLE_CLEANUP_DB_BACKUP:-false}"
+    volumes:
+      - ./backend/public:/server/public
+      - ./debug_logs:/debug_logs
+    depends_on:
+      mongodb:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+      ai-service:
+        condition: service_started
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- http://127.0.0.1:5000/healthz >/dev/null 2>&1"]
+      interval: 30s
+      timeout: 5s
+      retries: 10
+      start_period: 20s
+    networks:
+      - veritas-net
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+      args:
+        NEXT_PUBLIC_API_URL: "${NEXT_PUBLIC_API_URL:-http://localhost:5000/api}"
+        NEXT_PUBLIC_APP_MODE: "${NEXT_PUBLIC_APP_MODE:-veritas}"
+        NEXT_PUBLIC_AILOGY_CHAT_URL: "${NEXT_PUBLIC_AILOGY_CHAT_URL:-}"
+        NEXT_PUBLIC_AILOGY_CHANDRA_URL: "${NEXT_PUBLIC_AILOGY_CHANDRA_URL:-}"
+    container_name: veritas-frontend
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    environment:
+      NEXT_PUBLIC_API_URL: "${NEXT_PUBLIC_API_URL:-http://localhost:5000/api}"
+      NEXT_PUBLIC_APP_MODE: "${NEXT_PUBLIC_APP_MODE:-veritas}"
+      NEXT_PUBLIC_AILOGY_CHAT_URL: "${NEXT_PUBLIC_AILOGY_CHAT_URL:-}"
+      NEXT_PUBLIC_AILOGY_CHANDRA_URL: "${NEXT_PUBLIC_AILOGY_CHANDRA_URL:-}"
+    depends_on:
+      backend-bff:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD-SHELL", "node -e \"fetch('http://127.0.0.1:3000').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))\""]
+      interval: 30s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+    networks:
+      - veritas-net
+
+networks:
+  veritas-net:
+    driver: bridge
+
+volumes:
+  mongo-data:
+  redis-data:

@@ -1,0 +1,164 @@
+{
+  "sample_id": "CN_697_CD",
+  "source_file": "CN-697_CD.pdf",
+  "document_type": "CADASTRAL",
+  "label_status": "manual_checked_draft",
+  "label_source": "user_supplied_ocr_text",
+  "quality_tags": [
+    "legacy_certificate_replacement_note",
+    "has_coordinate_table",
+    "change_history",
+    "partial_transfer_history"
+  ],
+  "ground_truth": {
+    "thong_tin_gcn": {
+      "so_phat_hanh": "CX447200",
+      "so_vao_so_cap": "CH00205",
+      "ngay_ky_cap": "24/12/2019",
+      "co_quan_cap": "ỦY BAN NHÂN DÂN HUYỆN TIÊN YÊN"
+    },
+    "chu_so_huu": [
+      {
+        "ho_ten": "PHẠM VĂN ĐIỀU",
+        "nam_sinh": "1971",
+        "cmnd_so": "100513757",
+        "dia_chi_thuong_tru": "Thôn Hạ, xã Đồng Rui, huyện Tiên Yên, tỉnh Quảng Ninh"
+      },
+      {
+        "ho_ten": "LƯƠNG THỊ RỐI",
+        "nam_sinh": "1970",
+        "cmnd_so": "100513688",
+        "dia_chi_thuong_tru": "Thôn Hạ, xã Đồng Rui, huyện Tiên Yên, tỉnh Quảng Ninh"
+      }
+    ],
+    "thua_dat": {
+      "thua_dat_so": "50",
+      "to_ban_do_so": "56",
+      "dia_chi": "Thôn Hạ, xã Đồng Rui, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dien_tich_phap_ly": "653,7 m2",
+      "dien_tich_do_dac_moi": null,
+      "hinh_thuc_su_dung": "Riêng: 653,7 m2; chung: không m2",
+      "chi_tiet_su_dung": [
+        {
+          "muc_dich": "Đất ở tại nông thôn",
+          "dien_tich": "399,0 m2",
+          "thoi_han": "Lâu dài"
+        },
+        {
+          "muc_dich": "Đất trồng cây lâu năm",
+          "dien_tich": "254,7 m2",
+          "thoi_han": "Đến 31/12/2069"
+        }
+      ],
+      "nguon_goc": "Công nhận QSDĐ như giao đất không thu tiền sử dụng đất"
+    },
+    "nha_o": {
+      "loai_nha": "-/-",
+      "dia_chi": null,
+      "dien_tich_xay_dung_cu": null,
+      "dien_tich_san_cu": null,
+      "dien_tich_xay_dung_moi": null,
+      "dien_tich_san_moi": null,
+      "cap_hang": null,
+      "hinh_thuc_so_huu": null
+    },
+    "bang_toa_do_goc_ranh": {
+      "he_toa_do": "VN-2000",
+      "diem_chi_tiet": [
+        {
+          "diem": "1",
+          "x": "2347959,40",
+          "y": "462686,83",
+          "canh": "1,11"
+        },
+        {
+          "diem": "2",
+          "x": "2347959,13",
+          "y": "462688,77",
+          "canh": "12,55"
+        },
+        {
+          "diem": "3",
+          "x": "2347959,13",
+          "y": "462679,39",
+          "canh": "1,01"
+        },
+        {
+          "diem": "4",
+          "x": "2347955,02",
+          "y": "462672,85",
+          "canh": "5,91"
+        },
+        {
+          "diem": "5",
+          "x": "2347953,19",
+          "y": "462666,19",
+          "canh": "0,29"
+        },
+        {
+          "diem": "6",
+          "x": "2347971,36",
+          "y": "462659,70",
+          "canh": "10,99"
+        },
+        {
+          "diem": "7",
+          "x": "2347981,49",
+          "y": "462655,43",
+          "canh": "22,25"
+        },
+        {
+          "diem": "8",
+          "x": "2347961,29",
+          "y": "462648,46",
+          "canh": "27,76"
+        },
+        {
+          "diem": "9",
+          "x": "2347959,40",
+          "y": "462686,83",
+          "canh": "1,93"
+        }
+      ]
+    },
+    "lich_su_bien_dong": [
+      {
+        "ngay_ky": "26/07/2022",
+        "noi_dung": "Đã chuyển nhượng một phần QSDĐ là 181,9 m2, gồm 100 m2 đất ở và 81,9 m2 đất trồng cây lâu năm, cho ông Vũ Xuân Thao, sinh năm 1983, CCCD số 022083005911, trú tại thôn Thác Bưởi 1, xã Tiên Lãng, huyện Tiên Yên, tỉnh Quảng Ninh. Theo mã biên nhận hồ sơ số 2219900402630. Diện tích còn lại là 471,8 m2, gồm 299 m2 đất ở và 172,8 m2 đất trồng cây lâu năm."
+      }
+    ],
+    "mortgage_status": null
+  },
+  "_review": {
+    "required": true,
+    "notes": "Created from user-supplied OCR text. Values are normalized where the OCR clearly indicates abbreviations such as QSDD/QSDĐ and m²/m2.",
+    "fields": {
+      "signer": {
+        "issue_signer": "Lương Ái Phát",
+        "position": "PHÓ CHỦ TỊCH"
+      },
+      "ghi_chu": [
+        "Cấp đổi từ GCNQSD đất số T 968122, cấp ngày 26/12/2003; số vào sổ: 416 QSDĐ 07."
+      ],
+      "post_transfer_parties": {
+        "transferee_2022": {
+          "ho_ten": "VŨ XUÂN THAO",
+          "nam_sinh": "1983",
+          "cmnd_so": "022083005911",
+          "dia_chi_thuong_tru": "Thôn Thác Bưởi 1, xã Tiên Lãng, huyện Tiên Yên, tỉnh Quảng Ninh",
+          "dien_tich_nhan_chuyen_nhuong": "181,9 m2"
+        }
+      },
+      "remaining_area_after_change": {
+        "ngay_ky": "26/07/2022",
+        "tong_dien_tich": "471,8 m2",
+        "dat_o": "299 m2",
+        "dat_trong_cay_lau_nam": "172,8 m2"
+      },
+      "ocr_uncertain_text": {
+        "so_phat_hanh": "Không thấy số phát hành trong OCR text người dùng gửi.",
+        "history_confirmation": "OCR chỉ có tiêu đề 'Xác nhận của cơ quan có thẩm quyền' nhưng không có tên/chức danh xác nhận cho biến động."
+      }
+    }
+  }
+}

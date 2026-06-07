@@ -1,0 +1,208 @@
+{
+  "sample_id": "CN_743_CD",
+  "source_file": "CN-743_CD.pdf",
+  "document_type": "CADASTRAL",
+  "label_status": "manual_checked_draft",
+  "label_source": "user_supplied_first_two_pages_text",
+  "quality_tags": [
+    "first_two_pages_only",
+    "revoked_certificate",
+    "cap_doi_gcn",
+    "has_coordinate_table"
+  ],
+  "ground_truth": {
+    "thong_tin_gcn": {
+      "so_phat_hanh": "DB 308442",
+      "so_vao_so_cap": "CH00172",
+      "ngay_ky_cap": "15/11/2021",
+      "co_quan_cap": "ỦY BAN NHÂN DÂN HUYỆN TIÊN YÊN"
+    },
+    "chu_so_huu": [
+      {
+        "ho_ten": "PHẠM VĂN MẠNH",
+        "nam_sinh": "1961",
+        "cmnd_so": "100217069",
+        "dia_chi_thuong_tru": "Thôn Đông Ngũ Hoa, xã Đông Ngũ, huyện Tiên Yên, tỉnh Quảng Ninh"
+      },
+      {
+        "ho_ten": "PHẠM THỊ MÃO",
+        "nam_sinh": "1963",
+        "cmnd_so": "100299271",
+        "dia_chi_thuong_tru": "Thôn Đông Ngũ Hoa, xã Đông Ngũ, huyện Tiên Yên, tỉnh Quảng Ninh"
+      }
+    ],
+    "thua_dat": {
+      "thua_dat_so": "520",
+      "to_ban_do_so": "130",
+      "dia_chi": "Thôn Đông Ngũ Hoa, xã Đông Ngũ, huyện Tiên Yên, tỉnh Quảng Ninh",
+      "dien_tich_phap_ly": "2651,9 m2",
+      "dien_tich_do_dac_moi": null,
+      "hinh_thuc_su_dung": "Sử dụng riêng",
+      "chi_tiet_su_dung": [
+        {
+          "muc_dich": "Đất ở tại nông thôn",
+          "dien_tich": "400,0 m2",
+          "thoi_han": "Lâu dài"
+        },
+        {
+          "muc_dich": "Đất trồng cây lâu năm",
+          "dien_tich": "2251,9 m2",
+          "thoi_han": "Đến ngày 01/07/2064"
+        }
+      ],
+      "nguon_goc": "Công nhận QSDĐ như giao đất không thu tiền sử dụng đất"
+    },
+    "nha_o": {
+      "loai_nha": "-/-",
+      "dia_chi": null,
+      "dien_tich_xay_dung_cu": null,
+      "dien_tich_san_cu": null,
+      "dien_tich_xay_dung_moi": null,
+      "dien_tich_san_moi": null,
+      "cap_hang": null,
+      "hinh_thuc_so_huu": null
+    },
+    "bang_toa_do_goc_ranh": {
+      "he_toa_do": "VN-2000",
+      "diem_chi_tiet": [
+        {
+          "diem": "1",
+          "x": "2359622.03",
+          "y": "471755.58",
+          "canh": "16.19"
+        },
+        {
+          "diem": "2",
+          "x": "2359613.22",
+          "y": "471769.16",
+          "canh": "3.40"
+        },
+        {
+          "diem": "3",
+          "x": "2359614.47",
+          "y": "471772.07",
+          "canh": "14.85"
+        },
+        {
+          "diem": "4",
+          "x": "2359613.22",
+          "y": "471786.44",
+          "canh": "0.26"
+        },
+        {
+          "diem": "5",
+          "x": "2359615.28",
+          "y": "471786.69",
+          "canh": "0.45"
+        },
+        {
+          "diem": "6",
+          "x": "2359611.53",
+          "y": "471787.14",
+          "canh": "0.45"
+        },
+        {
+          "diem": "7",
+          "x": "2359576.61",
+          "y": "471801.40",
+          "canh": "40.13"
+        },
+        {
+          "diem": "8",
+          "x": "2359597.94",
+          "y": "471805.12",
+          "canh": "10.39"
+        },
+        {
+          "diem": "9",
+          "x": "2359564.88",
+          "y": "471797.03",
+          "canh": "8.67"
+        },
+        {
+          "diem": "10",
+          "x": "2359564.55",
+          "y": "471796.29",
+          "canh": "0.79"
+        },
+        {
+          "diem": "11",
+          "x": "2359552.95",
+          "y": "471766.02",
+          "canh": "3.42"
+        },
+        {
+          "diem": "12",
+          "x": "2359565.10",
+          "y": "471760.23",
+          "canh": "13.46"
+        },
+        {
+          "diem": "13",
+          "x": "2359566.06",
+          "y": "471753.39",
+          "canh": "6.91"
+        },
+        {
+          "diem": "14",
+          "x": "2359578.38",
+          "y": "471753.89",
+          "canh": "12.33"
+        },
+        {
+          "diem": "15",
+          "x": "2359590.02",
+          "y": "471751.86",
+          "canh": "11.69"
+        },
+        {
+          "diem": "16",
+          "x": "2359591.94",
+          "y": "471736.15",
+          "canh": "15.83"
+        },
+        {
+          "diem": "17",
+          "x": "2359605.87",
+          "y": "471745.18",
+          "canh": "16.61"
+        },
+        {
+          "diem": "1",
+          "x": "2359622.03",
+          "y": "471755.58",
+          "canh": "19.21"
+        }
+      ]
+    },
+    "lich_su_bien_dong": [
+      {
+        "ngay_ky": null,
+        "noi_dung": null
+      }
+    ],
+    "mortgage_status": null
+  },
+  "_review": {
+    "required": true,
+    "notes": "Mapped strictly from the user-supplied first-two-pages text only. Later/current-certificate data was not used.",
+    "fields": {
+      "revoked_status": "ĐÃ THU HỒI",
+      "replaced_certificate": {
+        "so_phat_hanh": "574676",
+        "ngay_cap": "12/02/2004"
+      },
+      "signer": {
+        "position": "PHÓ CHỦ TỊCH",
+        "name": "Vi Quốc Phương"
+      },
+      "ghi_chu": [
+        "Cấp đổi giấy chứng nhận QSD đất này thay thế cho giấy chứng nhận QSD đất số 574676 cấp ngày 12/02/2004.",
+        "Thửa đất có 28,8 m2 đất trồng cây lâu năm nằm trong chỉ giới HLD thôn.",
+        "Được giới hạn bởi các điểm 1,2,...,17,1."
+      ],
+      "empty_change_table": true,
+      "coordinate_normalization": "Coordinate values were normalized from OCR form like '2,359,622,03' to decimal strings like '2359622.03'."
+    }
+  }
+}
